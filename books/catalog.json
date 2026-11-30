@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a-piece-of-red-calico",
+    "title": "A Piece of Red Calico",
+    "author": "Frank Stockton (VOA Special English)",
+    "year": 1879,
+    "levelTag": "4e / 3e · A2 Facile",
+    "levelGroup": "a2",
+    "genre": "Comédie · Quiproquo",
+    "readingTime": "7 min",
+    "wordCount": 1110,
+    "audioBadge": "Voix humaine lente · VOA",
+    "cover": "books/a-piece-of-red-calico/images/cover-red-calico.jpg",
+    "pitch": "Sa femme lui demande juste un petit morceau de tissu rouge en ville. Un achat tout simple ? C'était sans compter les grands magasins…",
+    "chaptersCount": 4
+  },
+  {
+    "id": "after-twenty-years",
+    "title": "After Twenty Years",
+    "author": "O. Henry",
+    "year": 1906,
+    "levelTag": "3e · A2+/B1",
+    "levelGroup": "3e",
+    "genre": "Polar · New York",
+    "readingTime": "8 min",
+    "wordCount": 1260,
+    "audioBadge": "Voix humaine · LibriVox (CC0)",
+    "cover": "books/after-twenty-years/images/cover-after-twenty-years.jpg",
+    "pitch": "New York, 22 h, sous la pluie. Un policier en ronde croise un inconnu qui attend son meilleur ami… vingt ans après leur promesse.",
+    "chaptersCount": 4
+  },
+  {
+    "id": "the-open-window",
+    "title": "The Open Window",
+    "author": "Saki (H. H. Munro)",
+    "year": 1914,
+    "levelTag": "3e+ / Lycée · B1+",
+    "levelGroup": "lycee",
+    "genre": "Humour noir · Frisson",
+    "readingTime": "9 min",
+    "wordCount": 1212,
+    "audioBadge": "Narration anglaise (en-GB)",
+    "cover": "books/the-open-window/images/cover-open-window.jpg",
+    "pitch": "Dans un salon anglais, une ado de 15 ans raconte à un visiteur nerveux pourquoi la grande porte-fenêtre reste ouverte chaque soir…",
+    "chaptersCount": 4
+  }
+]

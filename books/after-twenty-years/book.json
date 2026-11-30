@@ -1,0 +1,1111 @@
+{
+  "id": "after-twenty-years",
+  "title": "After Twenty Years",
+  "author": "O. Henry",
+  "year": 1906,
+  "levelTag": "3e · A2+/B1",
+  "levelGroup": "3e",
+  "genre": "Polar · New York",
+  "readingTime": "8 min",
+  "wordCount": 1260,
+  "audioBadge": "Voix humaine · LibriVox (CC0)",
+  "cover": "books/after-twenty-years/images/cover-after-twenty-years.jpg",
+  "pitch": "New York, 22 h, sous la pluie. Un policier en ronde croise un inconnu qui attend son meilleur ami… vingt ans après leur promesse.",
+  "credits": "Texte : O. Henry (1906), domaine public (Wikisource). Audio : lecture humaine LibriVox (CC0). Illustrations originales CC BY-SA 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "Ten O'Clock on the Avenue",
+      "image": "books/after-twenty-years/images/ny-ch1.jpg",
+      "audio": "books/after-twenty-years/audio/ch1.mp3",
+      "paragraphs": [
+        "The policeman on the beat moved up the avenue impressively. The impressiveness was habitual and not for show, for spectators were few. The time was barely 10 o’clock at night, but chilly gusts of wind with a taste of rain in them had well nigh depeopled the streets.",
+        "Trying doors as he went, twirling his club with many intricate and artful movements, turning now and then to cast his watchful eye adown the pacific thoroughfare, the officer, with his stalwart form and slight swagger, made a fine picture of a guardian of the peace. The vicinity was one that kept early hours. Now and then you might see the lights of a cigar store or of an all-night lunch counter; but the majority of the doors belonged to business places that had long since been closed.",
+        "When about midway of a certain block the policeman suddenly slowed his walk. In the doorway of a darkened hardware store a man leaned, with an unlighted cigar in his mouth. As the policeman walked up to him the man spoke up quickly.",
+        "“It’s all right, officer,” he said, reassuringly. “I’m just waiting for a friend. It’s an appointment made twenty years ago. Sounds a little funny to you, doesn’t it? Well, I’ll explain if you’d like to make certain it’s all straight. About that long ago there used to be a restaurant where this store stands—‘Big Joe’ Brady’s restaurant.”",
+        "“Until five years ago,” said the policeman. “It was torn down then.”"
+      ],
+      "glossary": [
+        [
+          "on the beat",
+          "on his patrol route"
+        ],
+        [
+          "barely",
+          "only just"
+        ],
+        [
+          "chilly gusts",
+          "cold bursts"
+        ],
+        [
+          "well nigh depeopled",
+          "almost emptied"
+        ],
+        [
+          "twirling his club",
+          "spinning his police stick"
+        ],
+        [
+          "intricate and artful",
+          "clever and skillful"
+        ],
+        [
+          "pacific thoroughfare",
+          "quiet main street"
+        ],
+        [
+          "stalwart form",
+          "strong, tall build"
+        ],
+        [
+          "slight swagger",
+          "confident walk"
+        ],
+        [
+          "vicinity",
+          "neighborhood"
+        ],
+        [
+          "hardware store",
+          "tool shop"
+        ],
+        [
+          "leaned",
+          "stood resting against the wall"
+        ],
+        [
+          "reassuringly",
+          "in a calm, friendly way"
+        ],
+        [
+          "appointment",
+          "planned meeting"
+        ],
+        [
+          "all straight",
+          "completely honest / legal"
+        ],
+        [
+          "torn down",
+          "demolished / destroyed"
+        ]
+      ],
+      "safetyRecap": "Il est presque 22 h dans une rue calme et pluvieuse de New York. Un policier en ronde aperçoit un homme dans l'embrasure d'une quincaillerie fermée. L'inconnu le rassure : il attend son meilleur ami pour un rendez-vous fixé exactement vingt ans plus tôt.",
+      "cultureNote": "En 1906, les policiers de New York patrouillaient à pied dans le même quartier (« their beat »), vérifiant les portes des boutiques fermées tout en faisant tournoyer leur matraque en bois (« club »).",
+      "cliffhanger": "L'inconnu frotte une allumette pour allumer son cigare… Que révèle soudain la flamme ?",
+      "challenge": {
+        "type": "fill",
+        "title": "Dévoile le vrai sens des 4 expressions du Chapitre 1",
+        "prompt": "Tape sur un mot en bas, puis sur le blanc où il va (ou clique sur le blanc pour le vider) :",
+        "words": [
+          "on the beat",
+          "appointment",
+          "torn down",
+          "reassuringly"
+        ],
+        "items": [
+          {
+            "before": "Every night, the officer walks ",
+            "answer": "on the beat",
+            "after": " along Main Street.",
+            "hint": "en patrouille dans son quartier"
+          },
+          {
+            "before": "Don't forget our ",
+            "answer": "appointment",
+            "after": " at the library at 4 o'clock!",
+            "hint": "rendez-vous fixé à l'avance"
+          },
+          {
+            "before": "The old cinema was ",
+            "answer": "torn down",
+            "after": " last year to build a park.",
+            "hint": "démoli"
+          },
+          {
+            "before": "“Everything is fine,” she smiled ",
+            "answer": "reassuringly",
+            "after": ".",
+            "hint": "d'un ton rassurant"
+          }
+        ]
+      },
+      "syncedParagraphs": [
+        [
+          {
+            "text": "The policeman on the beat moved up the avenue impressively.",
+            "start": 0.0,
+            "end": 3.71
+          },
+          {
+            "text": "The impressiveness was habitual and not for show, for spectators were few.",
+            "start": 3.71,
+            "end": 8.9
+          },
+          {
+            "text": "The time was barely 10 o’clock at night, but chilly gusts of wind with a taste of rain in them had well nigh depeopled the streets.",
+            "start": 8.9,
+            "end": 17.88
+          }
+        ],
+        [
+          {
+            "text": "Trying doors as he went, twirling his club with many intricate and artful movements, turning now and then to cast his watchful eye adown the pacific thoroughfare, the officer, with his stalwart form and slight swagger, made a fine picture of a guardian of the peace.",
+            "start": 17.88,
+            "end": 35.83
+          },
+          {
+            "text": "The vicinity was one that kept early hours.",
+            "start": 35.83,
+            "end": 39.26
+          },
+          {
+            "text": "Now and then you might see the lights of a cigar store or of an all-night lunch counter; but the majority of the doors belonged to business places that had long since been closed.",
+            "start": 39.26,
+            "end": 50.26
+          }
+        ],
+        [
+          {
+            "text": "When about midway of a certain block the policeman suddenly slowed his walk.",
+            "start": 50.26,
+            "end": 55.3
+          },
+          {
+            "text": "In the doorway of a darkened hardware store a man leaned, with an unlighted cigar in his mouth.",
+            "start": 55.3,
+            "end": 61.37
+          },
+          {
+            "text": "As the policeman walked up to him the man spoke up quickly.",
+            "start": 61.37,
+            "end": 65.16
+          }
+        ],
+        [
+          {
+            "text": "“It’s all right, officer,” he said, reassuringly.",
+            "start": 65.16,
+            "end": 68.41
+          },
+          {
+            "text": "“I’m just waiting for a friend.",
+            "start": 68.41,
+            "end": 70.22
+          },
+          {
+            "text": "It’s an appointment made twenty years ago.",
+            "start": 70.22,
+            "end": 72.89
+          },
+          {
+            "text": "Sounds a little funny to you, doesn’t it?",
+            "start": 72.89,
+            "end": 75.18
+          },
+          {
+            "text": "Well, I’ll explain if you’d like to make certain it’s all straight.",
+            "start": 75.18,
+            "end": 78.94
+          },
+          {
+            "text": "About that long ago there used to be a restaurant where this store stands—‘Big Joe’ Brady’s restaurant.”",
+            "start": 78.94,
+            "end": 85.98
+          }
+        ],
+        [
+          {
+            "text": "“Until five years ago,” said the policeman.",
+            "start": 85.98,
+            "end": 88.44
+          },
+          {
+            "text": "“It was torn down then.”",
+            "start": 88.44,
+            "end": 90.48
+          }
+        ]
+      ],
+      "audioDuration": 90.48
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "The Match & The Promise",
+      "image": "books/after-twenty-years/images/ny-ch2.jpg",
+      "audio": "books/after-twenty-years/audio/ch2.mp3",
+      "paragraphs": [
+        "The man in the doorway struck a match and lit his cigar. The light showed a pale, square-jawed face with keen eyes, and a little white scar near his right eyebrow. His scarfpin was a large diamond, oddly set.",
+        "“Twenty years ago to-night,” said the man. “I dined here at ‘Big Joe’ Brady’s with Jimmy Wells, my best chum, and the finest chap in the world. He and I were raised here in New York, just like two brothers, together. I was eighteen and Jimmy was twenty. The next morning I was to start for the West to make my fortune. You couldn’t have dragged Jimmy out of New York; he thought it was the only place on earth. Well, we agreed that night that we would meet here again exactly twenty years from that date and time, no matter what our conditions might be or from what distance we might have to come. We figured that in twenty years each of us ought to have our destiny worked out and our fortunes made, whatever they were going to be.”",
+        "“It sounds pretty interesting,” said the policeman. “Rather a long time between meets, though, it seems to me. Haven’t you heard from your friend since you left?”",
+        "“Well, yes, for a time we corresponded,” said the other. “But after a year or two we lost track of each other. You see, the West is a pretty big proposition, and I kept hustling around over it pretty lively. But I know Jimmy will meet me here if he’s alive, for he always was the truest, stanchest old chap in the world. He’ll never forget. I came a thousand miles to stand in this door tonight, and it’s worth it if my old partner turns up.”",
+        "The waiting man pulled out a handsome watch, the lids of it set with small diamonds.",
+        "“Three minutes to ten,” he announced. “It was exactly ten o’clock when we parted here at the restaurant door.”",
+        "“Did pretty well out West, didn’t you?” asked the policeman.",
+        "“You bet! I hope Jimmy has done half as well. He was a kind of plodder, though, good fellow as he was. I’ve had to compete with some of the sharpest wits going to get my pile. A man gets in a groove in New York. It takes the West to put a razor-edge on him.”",
+        "The policeman twirled his club and took a step or two.",
+        "“I’ll be on my way. Hope your friend comes around all right. Going to call time on him sharp?”",
+        "“I should say not!” said the other. “I’ll give him half an hour at least. If Jimmy is alive on earth he’ll be here by that time. So long, officer.”",
+        "“Good-night, sir,” said the policeman, passing on along his beat, trying doors as he went."
+      ],
+      "glossary": [
+        [
+          "struck a match",
+          "lit a wooden match"
+        ],
+        [
+          "keen eyes",
+          "sharp, alert eyes"
+        ],
+        [
+          "scar",
+          "old cut mark on the skin"
+        ],
+        [
+          "scarfpin",
+          "decorative tie pin"
+        ],
+        [
+          "oddly set",
+          "mounted in an unusual way"
+        ],
+        [
+          "chum",
+          "best friend / buddy"
+        ],
+        [
+          "finest chap",
+          "best guy"
+        ],
+        [
+          "raised",
+          "grew up"
+        ],
+        [
+          "dragged",
+          "pulled by force"
+        ],
+        [
+          "corresponded",
+          "wrote letters to each other"
+        ],
+        [
+          "lost track of",
+          "lost contact with"
+        ],
+        [
+          "hustling around",
+          "working hard and moving fast"
+        ],
+        [
+          "stanchest",
+          "most loyal and reliable"
+        ],
+        [
+          "turns up",
+          "arrives / shows up"
+        ],
+        [
+          "lids",
+          "watch covers"
+        ],
+        [
+          "parted",
+          "said goodbye and separated"
+        ],
+        [
+          "plodder",
+          "slow, steady worker"
+        ],
+        [
+          "sharpest wits",
+          "smartest people"
+        ],
+        [
+          "get my pile",
+          "make my fortune / money"
+        ],
+        [
+          "in a groove",
+          "stuck in a routine"
+        ],
+        [
+          "razor-edge",
+          "sharp, competitive spirit"
+        ],
+        [
+          "call time on him sharp",
+          "leave if he's even 1 minute late"
+        ]
+      ],
+      "safetyRecap": "En frottant son allumette, l'homme laisse voir une cicatrice au sourcil et des diamants. Il raconte sa promesse avec Jimmy Wells : il est parti faire fortune dans l'Ouest tandis que Jimmy restait à New York. À 21 h 57, le policier reprend sa ronde.",
+      "cultureNote": "Partir « out West » (Chicago, Denver, Californie…) symbolisait en 1906 la prise de risque et la fortune rapide, par opposition à la vie rangée de New York.",
+      "cliffhanger": "Le policier s'éloigne sous la pluie froide. Vingt minutes passent… Jimmy Wells va-t-il vraiment venir ?",
+      "challenge": {
+        "type": "quiz",
+        "title": "Démasque 4 expressions vivantes du Chapitre 2",
+        "questions": [
+          {
+            "q": "« Jimmy Wells, my best chum. » Que signifie chum ?",
+            "options": [
+              "Mon meilleur copain / ami proche",
+              "Mon ancien patron de restaurant",
+              "Mon cousin venu de Chicago"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "« After a year or two we lost track of each other. »",
+            "options": [
+              "Nous avons raté le même train",
+              "Nous nous sommes perdus de vue",
+              "Nous nous sommes disputés fort"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "« It's worth it if my old partner turns up. »",
+            "options": [
+              "Décide de changer de métier",
+              "Accepte de prêter son argent",
+              "Finit par arriver / se présenter"
+            ],
+            "correct": 2
+          },
+          {
+            "q": "« Did pretty well out West? » — « You bet! »",
+            "options": [
+              "Et comment ! / Tu peux parier !",
+              "Pas vraiment, c'était trop dur",
+              "Je préfère ne pas en parler"
+            ],
+            "correct": 0
+          }
+        ]
+      },
+      "syncedParagraphs": [
+        [
+          {
+            "text": "The man in the doorway struck a match and lit his cigar.",
+            "start": 0.0,
+            "end": 3.33
+          },
+          {
+            "text": "The light showed a pale, square-jawed face with keen eyes, and a little white scar near his right eyebrow.",
+            "start": 3.33,
+            "end": 10.68
+          },
+          {
+            "text": "His scarfpin was a large diamond, oddly set.",
+            "start": 10.68,
+            "end": 14.76
+          }
+        ],
+        [
+          {
+            "text": "“Twenty years ago to-night,” said the man.",
+            "start": 14.76,
+            "end": 17.8
+          },
+          {
+            "text": "“I dined here at ‘Big Joe’ Brady’s with Jimmy Wells, my best chum, and the finest chap in the world.",
+            "start": 17.8,
+            "end": 24.03
+          },
+          {
+            "text": "He and I were raised here in New York, just like two brothers, together.",
+            "start": 24.03,
+            "end": 28.04
+          },
+          {
+            "text": "I was eighteen and Jimmy was twenty.",
+            "start": 28.04,
+            "end": 31.31
+          },
+          {
+            "text": "The next morning I was to start for the West to make my fortune.",
+            "start": 31.31,
+            "end": 35.29
+          },
+          {
+            "text": "You couldn’t have dragged Jimmy out of New York; he thought it was the only place on earth.",
+            "start": 35.29,
+            "end": 40.86
+          },
+          {
+            "text": "Well, we agreed that night that we would meet here again exactly twenty years from that date and time, no matter what our conditions might be or from what distance we might have to come.",
+            "start": 40.86,
+            "end": 52.04
+          },
+          {
+            "text": "We figured that in twenty years each of us ought to have our destiny worked out and our fortunes made, whatever they were going to be.”",
+            "start": 52.04,
+            "end": 60.33
+          }
+        ],
+        [
+          {
+            "text": "“It sounds pretty interesting,” said the policeman.",
+            "start": 60.33,
+            "end": 63.1
+          },
+          {
+            "text": "“Rather a long time between meets, though, it seems to me.",
+            "start": 63.1,
+            "end": 67.02
+          },
+          {
+            "text": "Haven’t you heard from your friend since you left?”",
+            "start": 67.02,
+            "end": 69.5
+          }
+        ],
+        [
+          {
+            "text": "“Well, yes, for a time we corresponded,” said the other.",
+            "start": 69.5,
+            "end": 73.04
+          },
+          {
+            "text": "“But after a year or two we lost track of each other.",
+            "start": 73.04,
+            "end": 75.99
+          },
+          {
+            "text": "You see, the West is a pretty big proposition, and I kept hustling around over it pretty lively.",
+            "start": 75.99,
+            "end": 81.99
+          },
+          {
+            "text": "But I know Jimmy will meet me here if he’s alive, for he always was the truest, stanchest old chap in the world.",
+            "start": 81.99,
+            "end": 88.89
+          },
+          {
+            "text": "He’ll never forget.",
+            "start": 88.89,
+            "end": 90.43
+          },
+          {
+            "text": "I came a thousand miles to stand in this door tonight, and it’s worth it if my old partner turns up.”",
+            "start": 90.43,
+            "end": 97.22
+          }
+        ],
+        [
+          {
+            "text": "The waiting man pulled out a handsome watch, the lids of it set with small diamonds.",
+            "start": 97.22,
+            "end": 103.35
+          }
+        ],
+        [
+          {
+            "text": "“Three minutes to ten,” he announced.",
+            "start": 103.35,
+            "end": 106.02
+          },
+          {
+            "text": "“It was exactly ten o’clock when we parted here at the restaurant door.”",
+            "start": 106.02,
+            "end": 110.2
+          }
+        ],
+        [
+          {
+            "text": "“Did pretty well out West, didn’t you?” asked the policeman.",
+            "start": 110.2,
+            "end": 113.88
+          }
+        ],
+        [
+          {
+            "text": "“You bet!",
+            "start": 113.88,
+            "end": 115.18
+          },
+          {
+            "text": "I hope Jimmy has done half as well.",
+            "start": 115.18,
+            "end": 117.41
+          },
+          {
+            "text": "He was a kind of plodder, though, good fellow as he was.",
+            "start": 117.41,
+            "end": 120.87
+          },
+          {
+            "text": "I’ve had to compete with some of the sharpest wits going to get my pile.",
+            "start": 120.87,
+            "end": 125.08
+          },
+          {
+            "text": "A man gets in a groove in New York.",
+            "start": 125.08,
+            "end": 127.52
+          },
+          {
+            "text": "It takes the West to put a razor-edge on him.”",
+            "start": 127.52,
+            "end": 130.79
+          }
+        ],
+        [
+          {
+            "text": "The policeman twirled his club and took a step or two.",
+            "start": 130.79,
+            "end": 134.65
+          }
+        ],
+        [
+          {
+            "text": "“I’ll be on my way.",
+            "start": 134.65,
+            "end": 136.56
+          },
+          {
+            "text": "Hope your friend comes around all right.",
+            "start": 136.56,
+            "end": 139.01
+          },
+          {
+            "text": "Going to call time on him sharp?”",
+            "start": 139.01,
+            "end": 141.18
+          }
+        ],
+        [
+          {
+            "text": "“I should say not!” said the other.",
+            "start": 141.18,
+            "end": 143.71
+          },
+          {
+            "text": "“I’ll give him half an hour at least.",
+            "start": 143.71,
+            "end": 145.88
+          },
+          {
+            "text": "If Jimmy is alive on earth he’ll be here by that time.",
+            "start": 145.88,
+            "end": 149.16
+          },
+          {
+            "text": "So long, officer.”",
+            "start": 149.16,
+            "end": 150.48
+          }
+        ],
+        [
+          {
+            "text": "“Good-night, sir,” said the policeman, passing on along his beat, trying doors as he went.",
+            "start": 150.48,
+            "end": 157.62
+          }
+        ]
+      ],
+      "audioDuration": 157.62
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "The Tall Man in the Rain",
+      "image": "books/after-twenty-years/images/ny-ch3.jpg",
+      "audio": "books/after-twenty-years/audio/ch3.mp3",
+      "paragraphs": [
+        "There was now a fine, cold drizzle falling, and the wind had risen from its uncertain puffs into a steady blow. The few foot passengers astir in that quarter hurried dismally and silently along with coat collars turned high and pocketed hands. And in the door of the hardware store the man who had come a thousand miles to fill an appointment, uncertain almost to absurdity, with the friend of his youth, smoked his cigar and waited.",
+        "About twenty minutes he waited, and then a tall man in a long overcoat, with collar turned up to his ears, hurried across from the opposite side of the street. He went directly to the waiting man.",
+        "“Is that you, Bob?” he asked, doubtfully.",
+        "“Is that you, Jimmy Wells?” cried the man in the door.",
+        "“Bless my heart!” exclaimed the new arrival, grasping both the other’s hands with his own. “It’s Bob, sure as fate. I was certain I’d find you here if you were still in existence. Well, well, well!—twenty years is a long time. The old restaurant’s gone, Bob; I wish it had lasted, so we could have had another dinner there. How has the West treated you, old man?”",
+        "“Bully; it has given me everything I asked it for. You’ve changed lots, Jimmy. I never thought you were so tall by two or three inches.”",
+        "“Oh, I grew a bit after I was twenty.”",
+        "“Doing well in New York, Jimmy?”",
+        "“Moderately. I have a position in one of the city departments. Come on, Bob; we’ll go around to a place I know of, and have a good long talk about old times.”",
+        "The two men started up the street, arm in arm. The man from the West, his egotism enlarged by success, was beginning to outline the history of his career. The other, submerged in his overcoat, listened with interest.",
+        "At the corner stood a drug store, brilliant with electric lights. When they came into this glare each of them turned simultaneously to gaze upon the other’s face."
+      ],
+      "glossary": [
+        [
+          "cold drizzle",
+          "light cold rain"
+        ],
+        [
+          "steady blow",
+          "strong continuous wind"
+        ],
+        [
+          "astir",
+          "moving around outside"
+        ],
+        [
+          "dismally",
+          "sadly / gloomily"
+        ],
+        [
+          "doubtfully",
+          "unsure / hesitating"
+        ],
+        [
+          "Bless my heart!",
+          "Oh my goodness!"
+        ],
+        [
+          "grasping",
+          "holding tightly"
+        ],
+        [
+          "sure as fate",
+          "100% certain"
+        ],
+        [
+          "Bully",
+          "Great! / Fantastic!"
+        ],
+        [
+          "two or three inches",
+          "about 5 to 8 cm"
+        ],
+        [
+          "Moderately",
+          "Pretty well / okay"
+        ],
+        [
+          "egotism enlarged",
+          "pride made even bigger"
+        ],
+        [
+          "outline",
+          "summarize / tell"
+        ],
+        [
+          "submerged",
+          "hidden deep inside"
+        ],
+        [
+          "drug store",
+          "pharmacy / corner shop"
+        ],
+        [
+          "glare",
+          "very bright light"
+        ],
+        [
+          "gaze upon",
+          "look closely at"
+        ]
+      ],
+      "safetyRecap": "Vingt minutes plus tard, un grand homme en long manteau (col relevé) accourt : « C'est toi, Bob ? » Bob s'étonne que Jimmy ait grandi après 20 ans. Ils marchent bras dessus bras dessous jusqu'à la vitrine très éclairée d'un drugstore.",
+      "cultureNote": "En 1906 aux États-Unis (mot favori du président Theodore Roosevelt !), « Bully! » signifiait « Génial ! / Formidable ! » — rien à voir avec le sens moderne de harceleur.",
+      "cliffhanger": "La lumière électrique éclaire enfin le visage du grand homme… Qui est-il vraiment ?",
+      "challenge": {
+        "type": "spot",
+        "title": "Œil de détective : tape sur les 6 indices suspects",
+        "prompt": "Repère dans ce passage les 6 mots qui montrent que quelque chose cloche avant la révélation :",
+        "text": "Twenty minutes later, a *tall* man hurried across the street with his *collar* turned up to his ears. “Is that you, Bob?” he asked *doubtfully*. Bob noticed: “You have *changed* lots, Jimmy!” The stranger stayed *submerged* in his long overcoat until they walked into the bright *glare* of the drug store."
+      },
+      "syncedParagraphs": [
+        [
+          {
+            "text": "There was now a fine, cold drizzle falling, and the wind had risen from its uncertain puffs into a steady blow.",
+            "start": 0.0,
+            "end": 6.96
+          },
+          {
+            "text": "The few foot passengers astir in that quarter hurried dismally and silently along with coat collars turned high and pocketed hands.",
+            "start": 6.96,
+            "end": 15.6
+          },
+          {
+            "text": "And in the door of the hardware store the man who had come a thousand miles to fill an appointment, uncertain almost to absurdity, with the friend of his youth, smoked his cigar and waited.",
+            "start": 15.6,
+            "end": 26.93
+          }
+        ],
+        [
+          {
+            "text": "About twenty minutes he waited, and then a tall man in a long overcoat, with collar turned up to his ears, hurried across from the opposite side of the street.",
+            "start": 26.93,
+            "end": 36.47
+          },
+          {
+            "text": "He went directly to the waiting man.",
+            "start": 36.47,
+            "end": 38.83
+          }
+        ],
+        [
+          {
+            "text": "“Is that you, Bob?” he asked, doubtfully.",
+            "start": 38.83,
+            "end": 41.67
+          }
+        ],
+        [
+          {
+            "text": "“Is that you, Jimmy Wells?” cried the man in the door.",
+            "start": 41.67,
+            "end": 44.85
+          }
+        ],
+        [
+          {
+            "text": "“Bless my heart!” exclaimed the new arrival, grasping both the other’s hands with his own.",
+            "start": 44.85,
+            "end": 50.47
+          },
+          {
+            "text": "“It’s Bob, sure as fate.",
+            "start": 50.47,
+            "end": 52.43
+          },
+          {
+            "text": "I was certain I’d find you here if you were still in existence.",
+            "start": 52.43,
+            "end": 55.75
+          },
+          {
+            "text": "Well, well, well!—twenty years is a long time.",
+            "start": 55.75,
+            "end": 59.56
+          },
+          {
+            "text": "The old restaurant’s gone, Bob; I wish it had lasted, so we could have had another dinner there.",
+            "start": 59.56,
+            "end": 65.34
+          },
+          {
+            "text": "How has the West treated you, old man?”",
+            "start": 65.34,
+            "end": 67.93
+          }
+        ],
+        [
+          {
+            "text": "“Bully; it has given me everything I asked it for.",
+            "start": 67.93,
+            "end": 71.21
+          },
+          {
+            "text": "You’ve changed lots, Jimmy.",
+            "start": 71.21,
+            "end": 72.74
+          },
+          {
+            "text": "I never thought you were so tall by two or three inches.”",
+            "start": 72.74,
+            "end": 75.94
+          }
+        ],
+        [
+          {
+            "text": "“Oh, I grew a bit after I was twenty.”",
+            "start": 75.94,
+            "end": 78.68
+          }
+        ],
+        [
+          {
+            "text": "“Doing well in New York, Jimmy?”",
+            "start": 78.68,
+            "end": 80.75
+          }
+        ],
+        [
+          {
+            "text": "“Moderately.",
+            "start": 80.75,
+            "end": 81.97
+          },
+          {
+            "text": "I have a position in one of the city departments.",
+            "start": 81.97,
+            "end": 85.15
+          },
+          {
+            "text": "Come on, Bob; we’ll go around to a place I know of, and have a good long talk about old times.”",
+            "start": 85.15,
+            "end": 90.9
+          }
+        ],
+        [
+          {
+            "text": "The two men started up the street, arm in arm.",
+            "start": 90.9,
+            "end": 94.41
+          },
+          {
+            "text": "The man from the West, his egotism enlarged by success, was beginning to outline the history of his career.",
+            "start": 94.41,
+            "end": 101.13
+          },
+          {
+            "text": "The other, submerged in his overcoat, listened with interest.",
+            "start": 101.13,
+            "end": 105.07
+          }
+        ],
+        [
+          {
+            "text": "At the corner stood a drug store, brilliant with electric lights.",
+            "start": 105.07,
+            "end": 109.8
+          },
+          {
+            "text": "When they came into this glare each of them turned simultaneously to gaze upon the other’s face.",
+            "start": 109.8,
+            "end": 116.66
+          }
+        ]
+      ],
+      "audioDuration": 116.66
+    },
+    {
+      "id": "ch4",
+      "num": 4,
+      "title": "Under the Electric Light",
+      "image": "books/after-twenty-years/images/ny-ch4.jpg",
+      "audio": "books/after-twenty-years/audio/ch4.mp3",
+      "paragraphs": [
+        "The man from the West stopped suddenly and released his arm.",
+        "“You’re not Jimmy Wells,” he snapped. “Twenty years is a long time, but not long enough to change a man’s nose from a Roman to a pug.”",
+        "“It sometimes changes a good man into a bad one,” said the tall man. “You’ve been under arrest for ten minutes, ‘Silky’ Bob. Chicago thinks you may have dropped over our way and wires us she wants to have a chat with you. Going quietly, are you? That’s sensible. Now, before we go on to the station here’s a note I was asked to hand you. You may read it here at the window. It’s from Patrolman Wells.”",
+        "The man from the West unfolded the little piece of paper handed him. His hand was steady when he began to read, but it trembled a little by the time he had finished. The note was rather short."
+      ],
+      "noteParagraphs": [
+        "“Bob: I was at the appointed place on time. When you struck the match to light your cigar I saw it was the face of the man wanted in Chicago. Somehow I couldn’t do it myself, so I went around and got a plain clothes man to do the job.",
+        "“JIMMY.”"
+      ],
+      "glossary": [
+        [
+          "released his arm",
+          "let go of his arm"
+        ],
+        [
+          "snapped",
+          "said sharply and angrily"
+        ],
+        [
+          "Roman to a pug",
+          "long straight nose to a short flat nose"
+        ],
+        [
+          "under arrest",
+          "arrested by the police"
+        ],
+        [
+          "dropped over our way",
+          "come into our city"
+        ],
+        [
+          "wires us",
+          "sends us a telegram"
+        ],
+        [
+          "sensible",
+          "smart and reasonable"
+        ],
+        [
+          "Patrolman",
+          "street police officer"
+        ],
+        [
+          "unfolded",
+          "opened up"
+        ],
+        [
+          "steady",
+          "calm, not shaking"
+        ],
+        [
+          "trembled",
+          "shook"
+        ],
+        [
+          "appointed place",
+          "agreed meeting spot"
+        ],
+        [
+          "wanted in Chicago",
+          "searched by the Chicago police"
+        ],
+        [
+          "plain clothes man",
+          "undercover police detective"
+        ]
+      ],
+      "safetyRecap": "Sous la lumière du drugstore, Bob voit que l'homme n'est pas Jimmy : c'est un policier en civil qui l'arrête pour la police de Chicago (« Silky Bob »). Le billet signé JIMMY révèle que le policier du Chapitre 1 était Jimmy lui-même — il n'a pas eu le cœur d'arrêter son meilleur ami de ses propres mains.",
+      "cultureNote": "Attention au faux ami : « That's sensible » signifie « C'est raisonnable / malin » (pour « sensible », l'anglais dit « sensitive »).",
+      "cliffhanger": null,
+      "challenge": null,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "The man from the West stopped suddenly and released his arm.",
+            "start": 0.0,
+            "end": 3.68
+          }
+        ],
+        [
+          {
+            "text": "“You’re not Jimmy Wells,” he snapped.",
+            "start": 3.68,
+            "end": 6.01
+          },
+          {
+            "text": "“Twenty years is a long time, but not long enough to change a man’s nose from a Roman to a pug.”",
+            "start": 6.01,
+            "end": 12.28
+          }
+        ],
+        [
+          {
+            "text": "“It sometimes changes a good man into a bad one,” said the tall man.",
+            "start": 12.28,
+            "end": 16.87
+          },
+          {
+            "text": "“You’ve been under arrest for ten minutes, ‘Silky’ Bob.",
+            "start": 16.87,
+            "end": 20.36
+          },
+          {
+            "text": "Chicago thinks you may have dropped over our way and wires us she wants to have a chat with you.",
+            "start": 20.36,
+            "end": 25.97
+          },
+          {
+            "text": "Going quietly, are you?",
+            "start": 25.97,
+            "end": 27.55
+          },
+          {
+            "text": "That’s sensible.",
+            "start": 27.55,
+            "end": 28.62
+          },
+          {
+            "text": "Now, before we go on to the station here’s a note I was asked to hand you.",
+            "start": 28.62,
+            "end": 33.66
+          },
+          {
+            "text": "You may read it here at the window.",
+            "start": 33.66,
+            "end": 35.69
+          },
+          {
+            "text": "It’s from Patrolman Wells.”",
+            "start": 35.69,
+            "end": 38.36
+          }
+        ],
+        [
+          {
+            "text": "The man from the West unfolded the little piece of paper handed him.",
+            "start": 38.36,
+            "end": 42.88
+          },
+          {
+            "text": "His hand was steady when he began to read, but it trembled a little by the time he had finished.",
+            "start": 42.88,
+            "end": 48.09
+          },
+          {
+            "text": "The note was rather short.",
+            "start": 48.09,
+            "end": 50.4
+          }
+        ]
+      ],
+      "syncedNoteParagraphs": [
+        [
+          {
+            "text": "“Bob: I was at the appointed place on time.",
+            "start": 50.4,
+            "end": 53.52
+          },
+          {
+            "text": "When you struck the match to light your cigar I saw it was the face of the man wanted in Chicago.",
+            "start": 53.52,
+            "end": 59.48
+          },
+          {
+            "text": "Somehow I couldn’t do it myself, so I went around and got a plain clothes man to do the job.",
+            "start": 59.48,
+            "end": 65.52
+          }
+        ],
+        [
+          {
+            "text": "“JIMMY.”",
+            "start": 65.52,
+            "end": 67.27
+          }
+        ]
+      ],
+      "audioDuration": 67.27
+    }
+  ],
+  "cards": [
+    {
+      "word": "lost track of",
+      "quote": "“we lost track of each other.”",
+      "syn": "= lost contact with",
+      "fr": "perdre de vue / perdre la trace"
+    },
+    {
+      "word": "turns up",
+      "quote": "“if my old partner turns up.”",
+      "syn": "= arrives / shows up",
+      "fr": "se pointer / finir par arriver"
+    },
+    {
+      "word": "You bet!",
+      "quote": "“Did pretty well?” — “You bet!”",
+      "syn": "= Definitely! Of course!",
+      "fr": "Et comment ! / Tu peux parier !"
+    },
+    {
+      "word": "sensible",
+      "quote": "“Going quietly? That's sensible.”",
+      "syn": "= smart & reasonable",
+      "fr": "raisonnable (≠ sensitive)"
+    },
+    {
+      "word": "under arrest",
+      "quote": "“You've been under arrest for ten minutes.”",
+      "syn": "= arrested by the police",
+      "fr": "en état d'arrestation"
+    },
+    {
+      "word": "plain clothes man",
+      "quote": "“got a plain clothes man to do the job.”",
+      "syn": "= undercover detective",
+      "fr": "policier en civil"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "One of Us Is Lying",
+      "author": "Karen M. McManus",
+      "level": "B1",
+      "why": "Un thriller haletant au lycée façon whodunit, anglais moderne de séries."
+    },
+    {
+      "title": "Holes",
+      "author": "Louis Sachar",
+      "level": "A2+",
+      "why": "Chapitres courts, enquête mystérieuse et twist final inoubliable."
+    },
+    {
+      "title": "The Curious Incident of the Dog in the Night-Time",
+      "author": "Mark Haddon",
+      "level": "B1",
+      "why": "Une enquête menée par un ado de 15 ans dans un anglais direct et limpide."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="fr" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Read in VO — Bibliothèque anglaise assistée du CDI</title>
+  <meta name="description" content="Lis de vraies nouvelles anglaises (domaine public) avec synonymes anglais au clic, voix humaine LibriVox et mini-défis de lecture.">
+  <meta name="theme-color" content="#1B2A4A">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Read in VO">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- ==================== VIEW 1: LIBRARY SHELF ==================== -->
+    <section id="view-library" class="view active" aria-label="Bibliothèque">
+      <header class="lib-header">
+        <div class="lib-brand">
+          <div class="brand-mark" aria-hidden="true">VO</div>
+          <div>
+            <h1>Read in VO</h1>
+            <p class="lib-sub">Bibliothèque anglaise assistée · CDI</p>
+          </div>
+        </div>
+        <div class="lib-actions">
+          <button id="btn-install-app" class="icon-pill icon-pill-install" type="button" hidden aria-label="Installer l'application sur ton appareil">
+            <span aria-hidden="true">⬇</span>
+            <span class="pill-label">Installer l'appli</span>
+          </button>
+          <button id="btn-vocab-drawer" class="icon-pill" type="button" aria-label="Ouvrir mon carnet de mots">
+            <span class="pill-label">Carnet</span>
+            <span id="vocab-count-badge" class="pill-count">0</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="lib-intro">
+        <p class="lib-lead">De vraies nouvelles anglaises à lire sans dictionnaire : <strong>clique</strong> sur un mot souligné pour un synonyme en anglais simple, ou lance la <strong>voix audio</strong> en bas de l'écran.</p>
+        <div class="filter-bar" role="tablist" aria-label="Filtrer par niveau">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Tous les livres</button>
+          <button class="filter-btn" data-filter="a2" role="tab" aria-selected="false">4e / 3e · A2 Facile</button>
+          <button class="filter-btn" data-filter="3e" role="tab" aria-selected="false">3e · A2+/B1</button>
+          <button class="filter-btn" data-filter="lycee" role="tab" aria-selected="false">3e+ / Lycée · B1+</button>
+        </div>
+      </div>
+
+      <main id="shelf-grid" class="shelf-grid" aria-live="polite"></main>
+
+      <footer class="lib-footer">
+        <p>100 % hors ligne · Zéro compte · Progression enregistrée uniquement sur ton appareil.</p>
+      </footer>
+    </section>
+
+    <!-- ==================== VIEW 2: IMMERSIVE READER ==================== -->
+    <section id="view-reader" class="view" aria-label="Liseuse" hidden>
+      <header class="reader-topbar">
+        <button id="btn-back-lib" class="top-btn" type="button" aria-label="Retour à la bibliothèque">
+          <span aria-hidden="true">←</span> <span class="hide-xs">Livres</span>
+        </button>
+
+        <div class="reader-center">
+          <select id="chapter-select" class="chapter-select" aria-label="Choisir un chapitre"></select>
+        </div>
+
+        <button id="btn-settings" class="top-btn top-btn-aa" type="button" aria-expanded="false" aria-controls="settings-popover">
+          Aa
+        </button>
+      </header>
+
+      <!-- Reading Comfort Popover -->
+      <div id="settings-popover" class="settings-popover" hidden role="dialog" aria-label="Confort de lecture">
+        <div class="setting-row">
+          <span class="setting-label">Papier</span>
+          <div class="theme-group">
+            <button type="button" class="theme-swatch" data-set-theme="paper" aria-label="Thème Papier">Papier</button>
+            <button type="button" class="theme-swatch" data-set-theme="sepia" aria-label="Thème Sépia">Sépia</button>
+            <button type="button" class="theme-swatch" data-set-theme="night" aria-label="Thème Nuit">Nuit</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <span class="setting-label">Taille du texte</span>
+          <div class="size-group">
+            <button type="button" id="btn-font-dec" class="size-btn" aria-label="Réduire le texte">A−</button>
+            <span id="font-size-readout" class="size-readout">100%</span>
+            <button type="button" id="btn-font-inc" class="size-btn" aria-label="Agrandir le texte">A+</button>
+          </div>
+        </div>
+        <div class="setting-row">
+          <label class="toggle-line" for="toggle-dys">
+            <span>Confort Dys (police aérée)</span>
+            <input type="checkbox" id="toggle-dys">
+          </label>
+        </div>
+        <div class="setting-row">
+          <label class="toggle-line" for="toggle-hints">
+            <span>Afficher les mots cliquables</span>
+            <input type="checkbox" id="toggle-hints" checked>
+          </label>
+        </div>
+      </div>
+
+      <!-- Thin reading progress bar -->
+      <div class="reader-progress-track" aria-hidden="true">
+        <div id="reader-progress-fill" class="reader-progress-fill"></div>
+      </div>
+
+      <main id="reader-main" class="reader-main"></main>
+
+      <!-- Sticky Bottom Audio Player -->
+      <div id="audio-dock" class="audio-dock" hidden>
+        <div class="audio-dock-inner">
+          <button id="aud-play" class="aud-play-btn" type="button" aria-label="Lecture / Pause">▶</button>
+          <button id="aud-back10" class="aud-mini-btn" type="button" aria-label="Reculer de 10 secondes">-10s</button>
+          <div class="aud-track-wrap">
+            <div class="aud-meta-line">
+              <span id="aud-badge" class="aud-badge">Voix humaine</span>
+              <span id="aud-time" class="aud-time">0:00 / 0:00</span>
+            </div>
+            <input id="aud-seek" class="aud-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Position audio">
+          </div>
+          <button id="aud-speed" class="aud-mini-btn" type="button" aria-label="Vitesse de lecture">1×</button>
+          <button id="aud-follow" class="aud-mini-btn active" type="button" aria-pressed="true" aria-label="Suivre le texte automatiquement">Suivi</button>
+        </div>
+        <audio id="audio-el" preload="auto"></audio>
+      </div>
+    </section>
+
+    <!-- ==================== MODAL: PERSONAL VOCAB NOTEBOOK ==================== -->
+    <div id="vocab-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="vocab-modal-title">
+      <div class="modal-sheet">
+        <div class="modal-head">
+          <h2 id="vocab-modal-title">Mon carnet de mots VO</h2>
+          <button id="btn-close-vocab" class="top-btn" type="button" aria-label="Fermer">✕</button>
+        </div>
+        <p class="modal-desc">Chaque mot sur lequel tu cliques pendant ta lecture est gardé ici automatiquement pour te constituer ton répertoire personnel.</p>
+        <div id="vocab-list" class="vocab-list"></div>
+      </div>
+    </div>
+
+    <!-- ==================== MODAL: INSTALL PWA GUIDE ==================== -->
+    <div id="install-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="install-modal-title">
+      <div class="modal-sheet">
+        <div class="modal-head">
+          <h2 id="install-modal-title">Installer Read in VO</h2>
+          <button id="btn-close-install" class="top-btn" type="button" aria-label="Fermer">✕</button>
+        </div>
+        <p class="modal-desc">Ajoute l'application sur ton écran d'accueil pour lire et écouter les nouvelles <strong>même sans connexion Internet</strong>.</p>
+        <div id="install-guide-body" class="install-guide"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="books/books-bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,907 @@
+{
+  "id": "the-open-window",
+  "title": "The Open Window",
+  "author": "Saki (H. H. Munro)",
+  "year": 1914,
+  "levelTag": "3e+ / Lycée · B1+",
+  "levelGroup": "lycee",
+  "genre": "Humour noir · Frisson",
+  "readingTime": "9 min",
+  "wordCount": 1212,
+  "audioBadge": "Narration anglaise (en-GB)",
+  "cover": "books/the-open-window/images/cover-open-window.jpg",
+  "pitch": "Dans un salon anglais, une ado de 15 ans raconte à un visiteur nerveux pourquoi la grande porte-fenêtre reste ouverte chaque soir…",
+  "credits": "Texte : H. H. Munro (Saki, 1914), domaine public (Wikisource). Illustrations originales CC BY-SA 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "The Stranger in the Parlor",
+      "image": "books/the-open-window/images/ch1-parlor.jpg",
+      "audio": "books/the-open-window/audio/ch1.mp3",
+      "paragraphs": [
+        "“My aunt will be down presently, Mr. Nuttel,” said a very self-possessed young lady of fifteen; “in the meantime you must try and put up with me.”",
+        "Framton Nuttel endeavoured to say the correct something which should duly flatter the niece of the moment without unduly discounting the aunt that was to come.  Privately he doubted more than ever whether these formal visits on a succession of total strangers would do much towards helping the nerve cure which he was supposed to be undergoing.",
+        "“I know how it will be,” his sister had said when he was preparing to migrate to this rural retreat; “you will bury yourself down there and not speak to a living soul, and your nerves will be worse than ever from moping.  I shall just give you letters of introduction to all the people I know there.  Some of them, as far as I can remember, were quite nice.”",
+        "Framton wondered whether Mrs. Sappleton, the lady to whom he was presenting one of the letters of introduction, came into the nice division.",
+        "“Do you know many of the people round here?” asked the niece, when she judged that they had had sufficient silent communion.",
+        "“Hardly a soul,” said Framton.  “My sister was staying here, at the rectory, you know, some four years ago, and she gave me letters of introduction to some of the people here.”",
+        "He made the last statement in a tone of distinct regret.",
+        "“Then you know practically nothing about my aunt?” pursued the self-possessed young lady.",
+        "“Only her name and address,” admitted the caller.  He was wondering whether Mrs. Sappleton was in the married or widowed state.  An undefinable something about the room seemed to suggest masculine habitation."
+      ],
+      "glossary": [
+        [
+          "presently",
+          "very soon"
+        ],
+        [
+          "self-possessed",
+          "calm and confident"
+        ],
+        [
+          "put up with",
+          "tolerate / accept"
+        ],
+        [
+          "endeavoured",
+          "tried hard"
+        ],
+        [
+          "duly flatter",
+          "politely compliment"
+        ],
+        [
+          "unduly discounting",
+          "being rude to"
+        ],
+        [
+          "migrate",
+          "move away"
+        ],
+        [
+          "rural retreat",
+          "quiet countryside place"
+        ],
+        [
+          "moping",
+          "feeling gloomy alone"
+        ],
+        [
+          "sufficient silent communion",
+          "enough awkward silence"
+        ],
+        [
+          "Hardly a soul",
+          "Almost nobody"
+        ],
+        [
+          "rectory",
+          "local priest's house"
+        ],
+        [
+          "distinct regret",
+          "clear sadness"
+        ],
+        [
+          "pursued",
+          "kept asking"
+        ],
+        [
+          "widowed",
+          "whose husband has died"
+        ],
+        [
+          "masculine habitation",
+          "a man living there"
+        ]
+      ],
+      "safetyRecap": "Framton Nuttel, en cure de repos à la campagne, attend Mrs. Sappleton dans son salon. Vera (15 ans, très calme) vérifie soigneusement que Framton ne connaît absolument rien de la famille.",
+      "cultureNote": "En 1914, les « letters of introduction » permettaient à un nouvel arrivant d'être reçu poliment par les notables du village.",
+      "cliffhanger": "Maintenant que Vera sait que Framton ne connaît personne ici… quelle tragédie va-t-elle lui raconter ?",
+      "challenge": {
+        "type": "fill",
+        "title": "Dévoile le vrai sens des 4 mots clés du Chapitre 1",
+        "prompt": "Tape sur un mot puis sur le blanc correspondant :",
+        "words": [
+          "self-possessed",
+          "endeavoured",
+          "moping",
+          "pursued"
+        ],
+        "items": [
+          {
+            "before": "During the oral exam, Emma stayed completely ",
+            "answer": "self-possessed",
+            "after": ".",
+            "hint": "calme et sûre d'elle"
+          },
+          {
+            "before": "Tom ",
+            "answer": "endeavoured",
+            "after": " to fix his bike before the rain.",
+            "hint": "a essayé de son mieux"
+          },
+          {
+            "before": "Stop ",
+            "answer": "moping",
+            "after": " alone in your room and come outside!",
+            "hint": "broyer du noir"
+          },
+          {
+            "before": "The detective ",
+            "answer": "pursued",
+            "after": " his questions until the truth came out.",
+            "hint": "a continué à interroger"
+          }
+        ]
+      },
+      "syncedParagraphs": [
+        [
+          {
+            "text": "“My aunt will be down presently, Mr. Nuttel,” said a very self-possessed young lady of fifteen; “in the meantime you must try and put up with me.”",
+            "start": 0.0,
+            "end": 13.24
+          }
+        ],
+        [
+          {
+            "text": "Framton Nuttel endeavoured to say the correct something which should duly flatter the niece of the moment without unduly discounting the aunt that was to come.",
+            "start": 13.24,
+            "end": 22.2
+          },
+          {
+            "text": "Privately he doubted more than ever whether these formal visits on a succession of total strangers would do much towards helping the nerve cure which he was supposed to be undergoing.",
+            "start": 22.2,
+            "end": 32.68
+          }
+        ],
+        [
+          {
+            "text": "“I know how it will be,” his sister had said when he was preparing to migrate to this rural retreat; “you will bury yourself down there and not speak to a living soul, and your nerves will be worse than ever from moping.",
+            "start": 32.68,
+            "end": 45.34
+          },
+          {
+            "text": "I shall just give you letters of introduction to all the people I know there.",
+            "start": 45.34,
+            "end": 50.22
+          },
+          {
+            "text": "Some of them, as far as I can remember, were quite nice.”",
+            "start": 50.22,
+            "end": 54.49
+          }
+        ],
+        [
+          {
+            "text": "Framton wondered whether Mrs. Sappleton, the lady to whom he was presenting one of the letters of introduction, came into the nice division.",
+            "start": 54.49,
+            "end": 63.05
+          }
+        ],
+        [
+          {
+            "text": "“Do you know many of the people round here?” asked the niece, when she judged that they had had sufficient silent communion.",
+            "start": 63.05,
+            "end": 70.58
+          }
+        ],
+        [
+          {
+            "text": "“Hardly a soul,” said Framton.",
+            "start": 70.58,
+            "end": 73.28
+          },
+          {
+            "text": "“My sister was staying here, at the rectory, you know, some four years ago, and she gave me letters of introduction to some of the people here.”",
+            "start": 73.28,
+            "end": 82.28
+          }
+        ],
+        [
+          {
+            "text": "He made the last statement in a tone of distinct regret.",
+            "start": 82.28,
+            "end": 86.34
+          }
+        ],
+        [
+          {
+            "text": "“Then you know practically nothing about my aunt?” pursued the self-possessed young lady.",
+            "start": 86.34,
+            "end": 92.01
+          }
+        ],
+        [
+          {
+            "text": "“Only her name and address,” admitted the caller.",
+            "start": 92.01,
+            "end": 95.45
+          },
+          {
+            "text": "He was wondering whether Mrs. Sappleton was in the married or widowed state.",
+            "start": 95.45,
+            "end": 101.47
+          },
+          {
+            "text": "An undefinable something about the room seemed to suggest masculine habitation.",
+            "start": 101.47,
+            "end": 106.25
+          }
+        ]
+      ],
+      "audioDuration": 106.25
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "The Great Tragedy",
+      "image": "books/the-open-window/images/ch2-moor.jpg",
+      "audio": "books/the-open-window/audio/ch2.mp3",
+      "paragraphs": [
+        "“Her great tragedy happened just three years ago,” said the child; “that would be since your sister’s time.”",
+        "“Her tragedy?” asked Framton; somehow in this restful country spot tragedies seemed out of place.",
+        "“You may wonder why we keep that window wide open on an October afternoon,” said the niece, indicating a large French window that opened on to a lawn.",
+        "“It is quite warm for the time of the year,” said Framton; “but has that window got anything to do with the tragedy?”",
+        "“Out through that window, three years ago to a day, her husband and her two young brothers went off for their day’s shooting.  They never came back.  In crossing the moor to their favourite snipe-shooting ground they were all three engulfed in a treacherous piece of bog.  It had been that dreadful wet summer, you know, and places that were safe in other years gave way suddenly without warning.  Their bodies were never recovered.  That was the dreadful part of it.”  Here the child’s voice lost its self-possessed note and became falteringly human.  “Poor aunt always thinks that they will come back some day, they and the little brown spaniel that was lost with them, and walk in at that window just as they used to do.  That is why the window is kept open every evening till it is quite dusk.  Poor dear aunt, she has often told me how they went out, her husband with his white waterproof coat over his arm, and Ronnie, her youngest brother, singing ‘Bertie, why do you bound?’ as he always did to tease her, because she said it got on her nerves.  Do you know, sometimes on still, quiet evenings like this, I almost get a creepy feeling that they will all walk in through that window – ”"
+      ],
+      "glossary": [
+        [
+          "restful",
+          "calm and peaceful"
+        ],
+        [
+          "French window",
+          "tall glass door to the garden"
+        ],
+        [
+          "lawn",
+          "grass garden"
+        ],
+        [
+          "moor",
+          "wild open wet hills"
+        ],
+        [
+          "snipe-shooting",
+          "hunting small marsh birds"
+        ],
+        [
+          "engulfed",
+          "completely swallowed up"
+        ],
+        [
+          "treacherous",
+          "secretly very dangerous"
+        ],
+        [
+          "bog",
+          "deep wet mud / swamp"
+        ],
+        [
+          "dreadful",
+          "terrible / awful"
+        ],
+        [
+          "gave way",
+          "collapsed under their feet"
+        ],
+        [
+          "recovered",
+          "found again"
+        ],
+        [
+          "falteringly",
+          "with a trembling voice"
+        ],
+        [
+          "dusk",
+          "dim evening twilight"
+        ],
+        [
+          "waterproof",
+          "rainproof"
+        ],
+        [
+          "tease",
+          "joke with / annoy playfully"
+        ],
+        [
+          "creepy",
+          "eerie / scary"
+        ]
+      ],
+      "safetyRecap": "Vera explique que trois ans plus tôt, jour pour jour, le mari et les deux frères de sa tante sont partis chasser par cette fenêtre et ont été engloutis dans une tourbière. Sa tante laisserait la fenêtre ouverte chaque soir en attendant leur retour…",
+      "cultureNote": "Une « moor » (lande sauvage) cache parfois un « bog » (tourbière), où l'herbe recouvre une boue très profonde.",
+      "cliffhanger": "Soudain, la tante entre enfin dans le salon… Va-t-elle vraiment parler de ses « fantômes » ?",
+      "challenge": {
+        "type": "quiz",
+        "title": "Démasque les 4 mots inquiétants du récit de Vera",
+        "questions": [
+          {
+            "q": "Les chasseurs sont « engulfed » dans la tourbière :",
+            "options": [
+              "Engloutis complètement sous la boue",
+              "Égarés dans le brouillard épais",
+              "Arrêtés par un garde-chasse local"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Un « treacherous » piece of bog est un endroit :",
+            "options": [
+              "Immense et couvert de fleurs",
+              "Traître et secrètement dangereux",
+              "Privé et entouré de barrières"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "La fenêtre reste ouverte jusqu'à « dusk » :",
+            "options": [
+              "À midi, quand le soleil est haut",
+              "À l'aube, dès le lever du jour",
+              "Au crépuscule, quand la nuit tombe"
+            ],
+            "correct": 2
+          },
+          {
+            "q": "La voix de Vera devient « falteringly » human :",
+            "options": [
+              "D'une voix tremblante et hésitante",
+              "D'une voix moqueuse et très forte",
+              "D'une voix rapide et autoritaire"
+            ],
+            "correct": 0
+          }
+        ]
+      },
+      "syncedParagraphs": [
+        [
+          {
+            "text": "“Her great tragedy happened just three years ago,” said the child; “that would be since your sister’s time.”",
+            "start": 0.0,
+            "end": 9.99
+          }
+        ],
+        [
+          {
+            "text": "“Her tragedy?” asked Framton; somehow in this restful country spot tragedies seemed out of place.",
+            "start": 9.99,
+            "end": 17.01
+          }
+        ],
+        [
+          {
+            "text": "“You may wonder why we keep that window wide open on an October afternoon,” said the niece, indicating a large French window that opened on to a lawn.",
+            "start": 17.01,
+            "end": 26.44
+          }
+        ],
+        [
+          {
+            "text": "“It is quite warm for the time of the year,” said Framton; “but has that window got anything to do with the tragedy?”",
+            "start": 26.44,
+            "end": 33.8
+          }
+        ],
+        [
+          {
+            "text": "“Out through that window, three years ago to a day, her husband and her two young brothers went off for their day’s shooting.",
+            "start": 33.8,
+            "end": 41.44
+          },
+          {
+            "text": "They never came back.",
+            "start": 41.44,
+            "end": 43.41
+          },
+          {
+            "text": "In crossing the moor to their favourite snipe-shooting ground they were all three engulfed in a treacherous piece of bog.",
+            "start": 43.41,
+            "end": 50.27
+          },
+          {
+            "text": "It had been that dreadful wet summer, you know, and places that were safe in other years gave way suddenly without warning.",
+            "start": 50.27,
+            "end": 57.82
+          },
+          {
+            "text": "Their bodies were never recovered.",
+            "start": 57.82,
+            "end": 60.35
+          },
+          {
+            "text": "That was the dreadful part of it.”",
+            "start": 60.35,
+            "end": 63.05
+          },
+          {
+            "text": "Here the child’s voice lost its self-possessed note and became falteringly human.",
+            "start": 63.05,
+            "end": 68.27
+          },
+          {
+            "text": "“Poor aunt always thinks that they will come back some day, they and the little brown spaniel that was lost with them, and walk in at that window just as they used to do.",
+            "start": 68.27,
+            "end": 77.83
+          },
+          {
+            "text": "That is why the window is kept open every evening till it is quite dusk.",
+            "start": 77.83,
+            "end": 82.89
+          },
+          {
+            "text": "Poor dear aunt, she has often told me how they went out, her husband with his white waterproof coat over his arm, and Ronnie, her youngest brother, singing ‘Bertie, why do you bound?’ as he always did to tease her, because she said it got on her nerves.",
+            "start": 82.89,
+            "end": 98.09
+          },
+          {
+            "text": "Do you know, sometimes on still, quiet evenings like this, I almost get a creepy feeling that they will all walk in through that window – ”",
+            "start": 98.09,
+            "end": 106.97
+          }
+        ]
+      ],
+      "audioDuration": 106.97
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "“Here They Are at Last!”",
+      "image": "books/the-open-window/images/ch3-figures.jpg",
+      "audio": "books/the-open-window/audio/ch3.mp3",
+      "paragraphs": [
+        "She broke off with a little shudder.  It was a relief to Framton when the aunt bustled into the room with a whirl of apologies for being late in making her appearance.",
+        "“I hope Vera has been amusing you?” she said.",
+        "“She has been very interesting,” said Framton.",
+        "“I hope you don’t mind the open window,” said Mrs. Sappleton briskly; “my husband and brothers will be home directly from shooting, and they always come in this way.  They’ve been out for snipe in the marshes to-day, so they’ll make a fine mess over my poor carpets.  So like you men-folk, isn’t it?”",
+        "She rattled on cheerfully about the shooting and the scarcity of birds, and the prospects for duck in the winter.  To Framton it was all purely horrible.  He made a desperate but only partially successful effort to turn the talk on to a less ghastly topic; he was conscious that his hostess was giving him only a fragment of her attention, and her eyes were constantly straying past him to the open window and the lawn beyond.  It was certainly an unfortunate coincidence that he should have paid his visit on this tragic anniversary.",
+        "“The doctors agree in ordering me complete rest, an absence of mental excitement, and avoidance of anything in the nature of violent physical exercise,” announced Framton, who laboured under the tolerably widespread delusion that total strangers and chance acquaintances are hungry for the least detail of one’s ailments and infirmities, their cause and cure.  “On the matter of diet they are not so much in agreement,” he continued.",
+        "“No?” said Mrs. Sappleton, in a voice which only replaced a yawn at the last moment.  Then she suddenly brightened into alert attention – but not to what Framton was saying.",
+        "“Here they are at last!” she cried.  “Just in time for tea, and don’t they look as if they were muddy up to the eyes!”",
+        "Framton shivered slightly and turned towards the niece with a look intended to convey sympathetic comprehension.  The child was staring out through the open window with dazed horror in her eyes.  In a chill shock of nameless fear Framton swung round in his seat and looked in the same direction.",
+        "In the deepening twilight three figures were walking across the lawn towards the window; they all carried guns under their arms, and one of them was additionally burdened with a white coat hung over his shoulders.  A tired brown spaniel kept close at their heels.  Noiselessly they neared the house, and then a hoarse young voice chanted out of the dusk: “I said, Bertie, why do you bound?”"
+      ],
+      "glossary": [
+        [
+          "shudder",
+          "quick shiver of fear"
+        ],
+        [
+          "bustled",
+          "hurried noisily"
+        ],
+        [
+          "whirl",
+          "fast rush"
+        ],
+        [
+          "briskly",
+          "quickly and cheerfully"
+        ],
+        [
+          "directly",
+          "very soon"
+        ],
+        [
+          "marshes",
+          "wet muddy fields"
+        ],
+        [
+          "rattled on",
+          "talked fast non-stop"
+        ],
+        [
+          "scarcity",
+          "shortage / very few"
+        ],
+        [
+          "ghastly",
+          "horrible / terrifying"
+        ],
+        [
+          "straying",
+          "drifting away"
+        ],
+        [
+          "delusion",
+          "false belief"
+        ],
+        [
+          "chance acquaintances",
+          "people you just met"
+        ],
+        [
+          "ailments and infirmities",
+          "illnesses and health troubles"
+        ],
+        [
+          "yawn",
+          "open mouth when bored"
+        ],
+        [
+          "muddy up to the eyes",
+          "covered in mud"
+        ],
+        [
+          "convey",
+          "express / show"
+        ],
+        [
+          "dazed",
+          "frozen in shock"
+        ],
+        [
+          "deepening twilight",
+          "darkening evening light"
+        ],
+        [
+          "burdened",
+          "carrying something heavy"
+        ],
+        [
+          "hoarse",
+          "rough, low voice"
+        ],
+        [
+          "chanted",
+          "sang out"
+        ]
+      ],
+      "safetyRecap": "Mrs. Sappleton arrive enjouée et annonce que son mari et ses frères rentrent de la chasse. Framton, horrifié, la croit folle… jusqu'au moment où trois silhouettes avec un manteau blanc et un épagneul avancent vraiment dans le crépuscule !",
+      "cultureNote": "Saki se moque gentiment de Framton qui croit que des inconnus adorent écouter la liste de ses maladies pendant que son hôtesse retient un bâillement (« yawn »).",
+      "cliffhanger": "Les trois silhouettes approchent de la fenêtre… Que va faire Framton ?",
+      "challenge": {
+        "type": "spot",
+        "title": "Arrêt sur image : tape les 7 mots du frisson",
+        "prompt": "Repère les 7 mots d'atmosphère ou de peur qui font basculer la scène :",
+        "text": "Framton *shivered* slightly. The child stared out through the open window with *dazed* *horror* in her eyes. In a chill shock of nameless *fear*, Framton turned around. In the deepening *twilight*, three figures walked across the lawn. *Noiselessly* they neared the house, and a *hoarse* young voice sang out of the dark!"
+      },
+      "syncedParagraphs": [
+        [
+          {
+            "text": "She broke off with a little shudder.",
+            "start": 0.0,
+            "end": 6.13
+          },
+          {
+            "text": "It was a relief to Framton when the aunt bustled into the room with a whirl of apologies for being late in making her appearance.",
+            "start": 6.13,
+            "end": 13.77
+          }
+        ],
+        [
+          {
+            "text": "“I hope Vera has been amusing you?” she said.",
+            "start": 13.77,
+            "end": 17.33
+          }
+        ],
+        [
+          {
+            "text": "“She has been very interesting,” said Framton.",
+            "start": 17.33,
+            "end": 20.62
+          }
+        ],
+        [
+          {
+            "text": "“I hope you don’t mind the open window,” said Mrs. Sappleton briskly; “my husband and brothers will be home directly from shooting, and they always come in this way.",
+            "start": 20.62,
+            "end": 30.76
+          },
+          {
+            "text": "They’ve been out for snipe in the marshes to-day, so they’ll make a fine mess over my poor carpets.",
+            "start": 30.76,
+            "end": 36.93
+          },
+          {
+            "text": "So like you men-folk, isn’t it?”",
+            "start": 36.93,
+            "end": 39.86
+          }
+        ],
+        [
+          {
+            "text": "She rattled on cheerfully about the shooting and the scarcity of birds, and the prospects for duck in the winter.",
+            "start": 39.86,
+            "end": 46.69
+          },
+          {
+            "text": "To Framton it was all purely horrible.",
+            "start": 46.69,
+            "end": 49.81
+          },
+          {
+            "text": "He made a desperate but only partially successful effort to turn the talk on to a less ghastly topic; he was conscious that his hostess was giving him only a fragment of her attention, and her eyes were constantly straying past him to the open window and the lawn beyond.",
+            "start": 49.81,
+            "end": 66.03
+          },
+          {
+            "text": "It was certainly an unfortunate coincidence that he should have paid his visit on this tragic anniversary.",
+            "start": 66.03,
+            "end": 72.58
+          }
+        ],
+        [
+          {
+            "text": "“The doctors agree in ordering me complete rest, an absence of mental excitement, and avoidance of anything in the nature of violent physical exercise,” announced Framton, who laboured under the tolerably widespread delusion that total strangers and chance acquaintances are hungry for the least detail of one’s ailments and infirmities, their cause and cure.",
+            "start": 72.58,
+            "end": 95.26
+          },
+          {
+            "text": "“On the matter of diet they are not so much in agreement,” he continued.",
+            "start": 95.26,
+            "end": 100.02
+          }
+        ],
+        [
+          {
+            "text": "“No?” said Mrs. Sappleton, in a voice which only replaced a yawn at the last moment.",
+            "start": 100.02,
+            "end": 106.33
+          },
+          {
+            "text": "Then she suddenly brightened into alert attention – but not to what Framton was saying.",
+            "start": 106.33,
+            "end": 112.2
+          }
+        ],
+        [
+          {
+            "text": "“Here they are at last!” she cried.",
+            "start": 112.2,
+            "end": 114.93
+          },
+          {
+            "text": "“Just in time for tea, and don’t they look as if they were muddy up to the eyes!”",
+            "start": 114.93,
+            "end": 120.03
+          }
+        ],
+        [
+          {
+            "text": "Framton shivered slightly and turned towards the niece with a look intended to convey sympathetic comprehension.",
+            "start": 120.03,
+            "end": 126.94
+          },
+          {
+            "text": "The child was staring out through the open window with dazed horror in her eyes.",
+            "start": 126.94,
+            "end": 132.4
+          },
+          {
+            "text": "In a chill shock of nameless fear Framton swung round in his seat and looked in the same direction.",
+            "start": 132.4,
+            "end": 138.65
+          }
+        ],
+        [
+          {
+            "text": "In the deepening twilight three figures were walking across the lawn towards the window; they all carried guns under their arms, and one of them was additionally burdened with a white coat hung over his shoulders.",
+            "start": 138.65,
+            "end": 150.78
+          },
+          {
+            "text": "A tired brown spaniel kept close at their heels.",
+            "start": 150.78,
+            "end": 154.69
+          },
+          {
+            "text": "Noiselessly they neared the house, and then a hoarse young voice chanted out of the dusk: “I said, Bertie, why do you bound?”",
+            "start": 154.69,
+            "end": 162.91
+          }
+        ]
+      ],
+      "audioDuration": 162.91
+    },
+    {
+      "id": "ch4",
+      "num": 4,
+      "title": "The Escape & The Twist",
+      "image": "books/the-open-window/images/ch4-escape.jpg",
+      "audio": "books/the-open-window/audio/ch4.mp3",
+      "paragraphs": [
+        "Framton grabbed wildly at his stick and hat; the hall-door, the gravel-drive, and the front gate were dimly-noted stages in his headlong retreat.  A cyclist coming along the road had to run into the hedge to avoid an imminent collision.",
+        "“Here we are, my dear,” said the bearer of the white mackintosh, coming in through the window; “fairly muddy, but most of it’s dry.  Who was that who bolted out as we came up?”",
+        "“A most extraordinary man, a Mr. Nuttel,” said Mrs. Sappleton; “could only talk about his illnesses, and dashed off without a word of good-bye or apology when you arrived.  One would think he had seen a ghost.”",
+        "“I expect it was the spaniel,” said the niece calmly; “he told me he had a horror of dogs.  He was once hunted into a cemetery somewhere on the banks of the Ganges by a pack of pariah dogs, and had to spend the night in a newly dug grave with the creatures snarling and grinning and foaming just above him.  Enough to make anyone lose their nerve.”",
+        "Romance at short notice was her speciality."
+      ],
+      "glossary": [
+        [
+          "grabbed wildly",
+          "seized in total panic"
+        ],
+        [
+          "gravel-drive",
+          "stone garden path"
+        ],
+        [
+          "dimly-noted",
+          "barely noticed"
+        ],
+        [
+          "headlong retreat",
+          "wild, desperate escape"
+        ],
+        [
+          "hedge",
+          "thick bush fence"
+        ],
+        [
+          "imminent collision",
+          "crash about to happen"
+        ],
+        [
+          "bearer",
+          "person carrying"
+        ],
+        [
+          "mackintosh",
+          "waterproof raincoat"
+        ],
+        [
+          "bolted out",
+          "ran away suddenly"
+        ],
+        [
+          "dashed off",
+          "rushed away"
+        ],
+        [
+          "horror",
+          "extreme fear"
+        ],
+        [
+          "pariah dogs",
+          "wild stray dogs"
+        ],
+        [
+          "snarling",
+          "growling angrily"
+        ],
+        [
+          "foaming",
+          "with white foam at the mouth"
+        ],
+        [
+          "lose their nerve",
+          "panic completely"
+        ],
+        [
+          "Romance at short notice",
+          "inventing wild stories on the spot"
+        ]
+      ],
+      "safetyRecap": "Framton s'enfuit en panique ! Les trois chasseurs sont bien vivants : Vera a tout inventé. Et quand sa tante demande pourquoi le visiteur a fui, Vera improvise aussitôt une deuxième histoire folle (une peur panique des chiens en Inde) !",
+      "cultureNote": "Faux ami sur la chute culte : « Romance at short notice » ne parle pas d'amour, mais d'inventer des fictions à brûle-pourpoint.",
+      "cliffhanger": null,
+      "challenge": null,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Framton grabbed wildly at his stick and hat; the hall-door, the gravel-drive, and the front gate were dimly-noted stages in his headlong retreat.",
+            "start": 0.0,
+            "end": 13.3
+          },
+          {
+            "text": "A cyclist coming along the road had to run into the hedge to avoid an imminent collision.",
+            "start": 13.3,
+            "end": 19.18
+          }
+        ],
+        [
+          {
+            "text": "“Here we are, my dear,” said the bearer of the white mackintosh, coming in through the window; “fairly muddy, but most of it’s dry.",
+            "start": 19.18,
+            "end": 28.01
+          },
+          {
+            "text": "Who was that who bolted out as we came up?”",
+            "start": 28.01,
+            "end": 31.31
+          }
+        ],
+        [
+          {
+            "text": "“A most extraordinary man, a Mr. Nuttel,” said Mrs. Sappleton; “could only talk about his illnesses, and dashed off without a word of good-bye or apology when you arrived.",
+            "start": 31.31,
+            "end": 42.45
+          },
+          {
+            "text": "One would think he had seen a ghost.”",
+            "start": 42.45,
+            "end": 45.08
+          }
+        ],
+        [
+          {
+            "text": "“I expect it was the spaniel,” said the niece calmly; “he told me he had a horror of dogs.",
+            "start": 45.08,
+            "end": 51.07
+          },
+          {
+            "text": "He was once hunted into a cemetery somewhere on the banks of the Ganges by a pack of pariah dogs, and had to spend the night in a newly dug grave with the creatures snarling and grinning and foaming just above him.",
+            "start": 51.07,
+            "end": 63.59
+          },
+          {
+            "text": "Enough to make anyone lose their nerve.”",
+            "start": 63.59,
+            "end": 66.33
+          }
+        ],
+        [
+          {
+            "text": "Romance at short notice was her speciality.",
+            "start": 66.33,
+            "end": 70.08
+          }
+        ]
+      ],
+      "audioDuration": 70.08
+    }
+  ],
+  "cards": [
+    {
+      "word": "self-possessed",
+      "quote": "“a very self-possessed young lady”",
+      "syn": "= calm & confident",
+      "fr": "maître de soi, imperturbable"
+    },
+    {
+      "word": "treacherous",
+      "quote": "“a treacherous piece of bog”",
+      "syn": "= secretly dangerous",
+      "fr": "traître, sournois"
+    },
+    {
+      "word": "rattled on",
+      "quote": "“She rattled on cheerfully”",
+      "syn": "= talked fast non-stop",
+      "fr": "jacasser sans s'arrêter"
+    },
+    {
+      "word": "dusk / twilight",
+      "quote": "“In the deepening twilight”",
+      "syn": "= fading evening light",
+      "fr": "le crépuscule"
+    },
+    {
+      "word": "bolted out",
+      "quote": "“Who was that who bolted out?”",
+      "syn": "= ran away suddenly",
+      "fr": "détaler à toute vitesse"
+    },
+    {
+      "word": "Romance at short notice",
+      "quote": "“Romance at short notice was her speciality.”",
+      "syn": "= inventing stories on the spot",
+      "fr": "inventer des histoires à la seconde"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "The Canterville Ghost",
+      "author": "Oscar Wilde",
+      "level": "A2+/B1",
+      "why": "Un vieux fantôme anglais face à une famille américaine impossible à effrayer."
+    },
+    {
+      "title": "The Monkey's Paw",
+      "author": "W. W. Jacobs",
+      "level": "B1",
+      "why": "Trois vœux exaucés, un suspense glaçant — la cousine sombre de Saki."
+    },
+    {
+      "title": "Tales of the Unexpected",
+      "author": "Roald Dahl",
+      "level": "B1",
+      "why": "L'héritier direct de Saki pour les chutes malicieuses."
+    }
+  ]
+}
