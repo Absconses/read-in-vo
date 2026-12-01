@@ -1,0 +1,877 @@
+{
+  "id": "a-visit-from-st-nicholas",
+  "title": "A Visit from St. Nicholas",
+  "author": "Clement Clarke Moore",
+  "year": 1823,
+  "isPoem": true,
+  "levelTag": "4e / 3e · Poème A2+",
+  "levelGroup": "a2",
+  "genre": "Poème · Noël (source de Mr Jack)",
+  "readingTime": "5 min",
+  "wordCount": 490,
+  "audioBadge": "Voix humaines · VOA (Public Domain)",
+  "cover": "books/a-visit-from-st-nicholas/images/cover-st-nicholas.jpg",
+  "pitch": "Le célèbre poème « ’Twas the Night Before Christmas » qui a inventé le Père Noël moderne… et que Tim Burton a parodié pour créer L'Étrange Noël de Mr Jack !",
+  "credits": "Poème : Clement Clarke Moore (1823), domaine public. Audio : lecture chorale par l'équipe VOA Learning English (learningenglish.voanews.com, domaine public). Illustrations originales CC BY-SA 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "’Twas the Night Before Christmas",
+      "image": "books/a-visit-from-st-nicholas/images/stnick-ch1.jpg",
+      "audio": "books/a-visit-from-st-nicholas/audio/ch1.mp3",
+      "paragraphs": [
+        "’Twas the night before Christmas, when all through the house",
+        "Not a creature was stirring, not even a mouse.",
+        "The stockings were hung by the chimney with care,",
+        "In hopes that Saint Nicholas soon would be there.",
+        "The children were nestled all snug in their beds,",
+        "While visions of sugar plums danced in their heads.",
+        "And mamma in her ’kerchief, and I in my cap,",
+        "Had just settled our brains for a long winter’s nap.",
+        "When out on the lawn there arose such a clatter,",
+        "I sprang from the bed to see what was the matter.",
+        "Away to the window I flew like a flash,",
+        "Tore open the shutters and threw up the sash.",
+        "The moon on the breast of the new-fallen snow",
+        "Gave lustre of mid-day to objects below.",
+        "When, what to my wondering eyes did appear,",
+        "But a miniature sleigh, and eight tiny reindeer."
+      ],
+      "glossary": [
+        [
+          "’Twas",
+          "It was (poetic short form)"
+        ],
+        [
+          "stirring",
+          "moving even a little"
+        ],
+        [
+          "stockings",
+          "big Christmas socks"
+        ],
+        [
+          "nestled all snug",
+          "tucked in warm and cozy"
+        ],
+        [
+          "sugar plums",
+          "sweet holiday candies"
+        ],
+        [
+          "’kerchief",
+          "soft head scarf"
+        ],
+        [
+          "nap",
+          "sleep"
+        ],
+        [
+          "lawn",
+          "grass garden outside"
+        ],
+        [
+          "clatter",
+          "loud banging noise"
+        ],
+        [
+          "sprang",
+          "jumped up fast"
+        ],
+        [
+          "shutters",
+          "wooden window doors"
+        ],
+        [
+          "sash",
+          "sliding window frame"
+        ],
+        [
+          "lustre",
+          "bright shining glow"
+        ],
+        [
+          "sleigh",
+          "snow carriage"
+        ],
+        [
+          "reindeer",
+          "Christmas deer"
+        ]
+      ],
+      "safetyRecap": "C'est la veille de Noël : toute la maison dort, même pas une souris ne bouge, et les chaussettes pendent à la cheminée. Soudain, un grand fracas éclate sur la pelouse ! Le père bondit de son lit, ouvre volets et fenêtre… et aperçoit sur la neige éclairée par la lune un traîneau miniature tiré par huit minuscules rennes.",
+      "cultureNote": "Lien avec L'Étrange Noël de Mr Jack : en 1982, Tim Burton a écrit son célèbre poème The Nightmare Before Christmas en parodiant mot pour mot ce début (« ’Twas a long time ago, longer now than it seems… ») et son titre populaire (« The Night Before Christmas » → « The Nightmare Before Christmas ») !",
+      "cliffhanger": "Qui conduit ce traîneau minuscule — et quels sont les noms de ses huit rennes volants ?",
+      "challenge": {
+        "type": "fill",
+        "title": "Décode 4 mots magiques du début (Partie 1)",
+        "prompt": "Tape sur un mot en haut, puis sur le blanc où il va :",
+        "words": [
+          "stockings",
+          "clatter",
+          "sleigh",
+          "reindeer"
+        ],
+        "items": [
+          {
+            "before": "The red ",
+            "answer": "stockings",
+            "after": " were hanging by the fireplace.",
+            "hint": "chaussettes de Noël"
+          },
+          {
+            "before": "A sudden loud ",
+            "answer": "clatter",
+            "after": " woke up the father.",
+            "hint": "fracas / grand bruit"
+          },
+          {
+            "before": "Saint Nicholas drives a miniature wooden ",
+            "answer": "sleigh",
+            "after": ".",
+            "hint": "traîneau"
+          },
+          {
+            "before": "Eight tiny ",
+            "answer": "reindeer",
+            "after": " pull it through the winter sky.",
+            "hint": "rennes"
+          }
+        ]
+      },
+      "syncedParagraphs": [
+        [
+          {
+            "text": "’Twas the night before Christmas, when all through the house",
+            "start": 0.0,
+            "end": 5.54
+          }
+        ],
+        [
+          {
+            "text": "Not a creature was stirring, not even a mouse.",
+            "start": 5.54,
+            "end": 10.67
+          }
+        ],
+        [
+          {
+            "text": "The stockings were hung by the chimney with care,",
+            "start": 10.67,
+            "end": 15.8
+          }
+        ],
+        [
+          {
+            "text": "In hopes that Saint Nicholas soon would be there.",
+            "start": 15.8,
+            "end": 21.32
+          }
+        ],
+        [
+          {
+            "text": "The children were nestled all snug in their beds,",
+            "start": 21.32,
+            "end": 26.0
+          }
+        ],
+        [
+          {
+            "text": "While visions of sugar plums danced in their heads.",
+            "start": 26.0,
+            "end": 30.65
+          }
+        ],
+        [
+          {
+            "text": "And mamma in her ’kerchief, and I in my cap,",
+            "start": 30.65,
+            "end": 34.78
+          }
+        ],
+        [
+          {
+            "text": "Had just settled our brains for a long winter’s nap.",
+            "start": 34.78,
+            "end": 38.41
+          }
+        ],
+        [
+          {
+            "text": "When out on the lawn there arose such a clatter,",
+            "start": 38.41,
+            "end": 41.45
+          }
+        ],
+        [
+          {
+            "text": "I sprang from the bed to see what was the matter.",
+            "start": 41.45,
+            "end": 45.66
+          }
+        ],
+        [
+          {
+            "text": "Away to the window I flew like a flash,",
+            "start": 45.66,
+            "end": 50.53
+          }
+        ],
+        [
+          {
+            "text": "Tore open the shutters and threw up the sash.",
+            "start": 50.53,
+            "end": 54.39
+          }
+        ],
+        [
+          {
+            "text": "The moon on the breast of the new-fallen snow",
+            "start": 54.39,
+            "end": 58.92
+          }
+        ],
+        [
+          {
+            "text": "Gave lustre of mid-day to objects below.",
+            "start": 58.92,
+            "end": 63.28
+          }
+        ],
+        [
+          {
+            "text": "When, what to my wondering eyes did appear,",
+            "start": 63.28,
+            "end": 66.33
+          }
+        ],
+        [
+          {
+            "text": "But a miniature sleigh, and eight tiny reindeer.",
+            "start": 66.33,
+            "end": 71.4
+          }
+        ]
+      ],
+      "audioDuration": 71.4
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "Up to the House-Top!",
+      "image": "books/a-visit-from-st-nicholas/images/stnick-ch2.jpg",
+      "audio": "books/a-visit-from-st-nicholas/audio/ch2.mp3",
+      "paragraphs": [
+        "With a little old driver, so lively and quick,",
+        "I knew in a moment it must be Saint Nick.",
+        "More rapid than eagles his coursers they came,",
+        "And he whistled, and shouted, and called them by name!",
+        "“Now Dasher! Now, Dancer! Now, Prancer and Vixen!",
+        "On, Comet! On, Cupid! On Donder and Blitzen!",
+        "To the top of the porch! To the top of the wall!",
+        "Now dash away! Dash away! Dash away all!”",
+        "As dry leaves that before the wild hurricane fly,",
+        "When they meet with an obstacle, mount to the sky.",
+        "So up to the house-top the coursers they flew,",
+        "With the sleigh full of toys, and Saint Nicholas, too.",
+        "And then, in a twinkling, I heard on the roof",
+        "The prancing and pawing of each little hoof.",
+        "As I drew in my head, and was turning around,",
+        "Down the chimney Saint Nicholas came with a bound."
+      ],
+      "glossary": [
+        [
+          "lively",
+          "full of energy"
+        ],
+        [
+          "eagles",
+          "fast giant birds"
+        ],
+        [
+          "coursers",
+          "fast running animals (reindeer)"
+        ],
+        [
+          "whistled",
+          "blew a sharp musical sound"
+        ],
+        [
+          "porch",
+          "covered front entrance"
+        ],
+        [
+          "dash away",
+          "race / fly fast away"
+        ],
+        [
+          "hurricane",
+          "violent storm wind"
+        ],
+        [
+          "mount to the sky",
+          "rise high into the air"
+        ],
+        [
+          "in a twinkling",
+          "in one quick second"
+        ],
+        [
+          "prancing and pawing",
+          "dancing and tapping"
+        ],
+        [
+          "hoof",
+          "reindeer foot"
+        ],
+        [
+          "with a bound",
+          "in one big jump"
+        ]
+      ],
+      "safetyRecap": "Le conducteur est vif comme l'éclair : c'est Saint Nicolas ! Il siffle et appelle ses huit rennes par leurs noms — Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donder et Blitzen. Comme des feuilles emportées par un ouragan, le traîneau plein de jouets s'envole jusqu'au toit… et en un clin d'œil, Saint Nicolas bondit dans la cheminée !",
+      "cultureNote": "C'est ce poème de 1823 qui a inventé les noms des huit rennes du Père Noël (Rudolph au nez rouge n'a été ajouté qu'en 1939 !). Dans L'Étrange Noël de Mr Jack, Jack Skellington reprend exactement cette scène… mais avec des rennes squelettes bricolés à Halloween Town !",
+      "cliffhanger": "Il vient d'atterrir dans le salon couvert de suie… À quoi ressemble vraiment ce Saint Nicolas de 1823 ?",
+      "challenge": {
+        "type": "quiz",
+        "title": "Comprends les images poétiques (Partie 2)",
+        "questions": [
+          {
+            "q": "« More rapid than eagles his coursers they came. » À quoi sont comparés les rennes ?",
+            "options": [
+              "Ils vont plus vite que des aigles",
+              "Ils sont aussi lourds que des chevaux",
+              "Ils dorment comme des souris"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "« And then, in a twinkling, I heard on the roof… » Que veut dire in a twinkling ?",
+            "options": [
+              "Après deux longues heures",
+              "En un clin d'œil / en une seconde",
+              "Pendant une tempête de pluie"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "« The prancing and pawing of each little hoof. » Que entend le narrateur sur le toit ?",
+            "options": [
+              "Le vent qui casse les volets",
+              "Les cloches de l'église voisine",
+              "Les petits sabots des rennes qui piaffent"
+            ],
+            "correct": 2
+          },
+          {
+            "q": "« Down the chimney Saint Nicholas came with a bound. »",
+            "options": [
+              "Il descend d'un seul bond par la cheminée",
+              "Il sonne poliment à la porte d'entrée",
+              "Il reste bloqué sur le toit"
+            ],
+            "correct": 0
+          }
+        ]
+      },
+      "syncedParagraphs": [
+        [
+          {
+            "text": "With a little old driver, so lively and quick,",
+            "start": 0.0,
+            "end": 4.78
+          }
+        ],
+        [
+          {
+            "text": "I knew in a moment it must be Saint Nick.",
+            "start": 4.78,
+            "end": 8.3
+          }
+        ],
+        [
+          {
+            "text": "More rapid than eagles his coursers they came,",
+            "start": 8.3,
+            "end": 12.32
+          }
+        ],
+        [
+          {
+            "text": "And he whistled, and shouted, and called them by name!",
+            "start": 12.32,
+            "end": 17.74
+          }
+        ],
+        [
+          {
+            "text": "“Now Dasher! Now, Dancer! Now, Prancer and Vixen!",
+            "start": 17.74,
+            "end": 21.62
+          }
+        ],
+        [
+          {
+            "text": "On, Comet! On, Cupid! On Donder and Blitzen!",
+            "start": 21.62,
+            "end": 25.56
+          }
+        ],
+        [
+          {
+            "text": "To the top of the porch! To the top of the wall!",
+            "start": 25.56,
+            "end": 29.0
+          }
+        ],
+        [
+          {
+            "text": "Now dash away! Dash away! Dash away all!”",
+            "start": 29.0,
+            "end": 34.78
+          }
+        ],
+        [
+          {
+            "text": "As dry leaves that before the wild hurricane fly,",
+            "start": 34.78,
+            "end": 40.44
+          }
+        ],
+        [
+          {
+            "text": "When they meet with an obstacle, mount to the sky.",
+            "start": 40.44,
+            "end": 44.78
+          }
+        ],
+        [
+          {
+            "text": "So up to the house-top the coursers they flew,",
+            "start": 44.78,
+            "end": 49.54
+          }
+        ],
+        [
+          {
+            "text": "With the sleigh full of toys, and Saint Nicholas, too.",
+            "start": 49.54,
+            "end": 54.36
+          }
+        ],
+        [
+          {
+            "text": "And then, in a twinkling, I heard on the roof",
+            "start": 54.36,
+            "end": 59.92
+          }
+        ],
+        [
+          {
+            "text": "The prancing and pawing of each little hoof.",
+            "start": 59.92,
+            "end": 63.72
+          }
+        ],
+        [
+          {
+            "text": "As I drew in my head, and was turning around,",
+            "start": 63.72,
+            "end": 67.3
+          }
+        ],
+        [
+          {
+            "text": "Down the chimney Saint Nicholas came with a bound.",
+            "start": 67.3,
+            "end": 73.2
+          }
+        ]
+      ],
+      "audioDuration": 73.2
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "A Jolly Old Elf",
+      "image": "books/a-visit-from-st-nicholas/images/stnick-ch3.jpg",
+      "audio": "books/a-visit-from-st-nicholas/audio/ch3.mp3",
+      "paragraphs": [
+        "He was dressed all in fur, from his head to his foot,",
+        "And his clothes were all tarnished with ashes and soot.",
+        "A bundle of toys he had flung on his back,",
+        "And he looked like a peddler, just opening his pack.",
+        "His eyes -- how they twinkled! His dimples how merry!",
+        "His cheeks were like roses, his nose like a cherry!",
+        "His droll little mouth was drawn up like a bow,",
+        "And the beard of his chin was as white as the snow.",
+        "The stump of a pipe he held tight in his teeth,",
+        "And the smoke it encircled his head like a wreath.",
+        "He had a broad face and a little round belly,",
+        "That shook when he laughed, like a bowlful of jelly!",
+        "He was chubby and plump, a right jolly old elf,",
+        "And I laughed when I saw him, in spite of myself!"
+      ],
+      "glossary": [
+        [
+          "fur",
+          "warm animal-hair coat"
+        ],
+        [
+          "tarnished",
+          "made dirty / darkened"
+        ],
+        [
+          "ashes and soot",
+          "black fireplace dust"
+        ],
+        [
+          "bundle",
+          "big tied sack"
+        ],
+        [
+          "peddler",
+          "traveling street seller"
+        ],
+        [
+          "twinkled",
+          "shone brightly like stars"
+        ],
+        [
+          "dimples",
+          "cute smile hollows in cheeks"
+        ],
+        [
+          "droll",
+          "funny and playful"
+        ],
+        [
+          "encircled",
+          "made a ring around"
+        ],
+        [
+          "wreath",
+          "round Christmas crown"
+        ],
+        [
+          "belly",
+          "round stomach"
+        ],
+        [
+          "chubby and plump",
+          "round and cheerful"
+        ],
+        [
+          "jolly",
+          "very happy and friendly"
+        ],
+        [
+          "in spite of myself",
+          "even though I tried not to"
+        ]
+      ],
+      "safetyRecap": "Portrait culte de Saint Nicolas : tout habillé de fourrure couverte de cendre et de suie, un gros sac de jouets sur le dos. Yeux pétillants, joues roses, nez rouge comme une cerise, barbe blanche comme la neige et petit ventre rond qui tremble comme de la gelée quand il rit — un vieux lutin si joyeux que le narrateur éclate de rire malgré lui !",
+      "cultureNote": "Avant 1823, Saint Nicolas était représenté comme un évêque grand et sévère. Ce poème (puis les dessins de Thomas Nast) a créé le Père Noël souriant, rondouillard et habillé de fourrure que tout le monde connaît — celui que Jack Skellington surnomme « Sandy Claws » dans le film de Tim Burton !",
+      "cliffhanger": "Sans dire un seul mot, Saint Nicolas se met au travail… Comment repart-il dans la nuit ?",
+      "challenge": {
+        "type": "spot",
+        "title": "Portrait express : repère les 6 comparaisons & mots clés",
+        "prompt": "Clique sur les 6 mots célèbres qui décrivent le visage et le ventre de Saint Nicolas :",
+        "text": "His eyes *twinkled* and his cheeks were like *roses*, his nose like a *cherry*! His *beard* was as white as the snow, and his little round *belly* shook like a bowlful of *jelly*!"
+      },
+      "syncedParagraphs": [
+        [
+          {
+            "text": "He was dressed all in fur, from his head to his foot,",
+            "start": 0.0,
+            "end": 4.7
+          }
+        ],
+        [
+          {
+            "text": "And his clothes were all tarnished with ashes and soot.",
+            "start": 4.7,
+            "end": 8.17
+          }
+        ],
+        [
+          {
+            "text": "A bundle of toys he had flung on his back,",
+            "start": 8.17,
+            "end": 11.24
+          }
+        ],
+        [
+          {
+            "text": "And he looked like a peddler, just opening his pack.",
+            "start": 11.24,
+            "end": 17.05
+          }
+        ],
+        [
+          {
+            "text": "His eyes -- how they twinkled! His dimples how merry!",
+            "start": 17.05,
+            "end": 22.53
+          }
+        ],
+        [
+          {
+            "text": "His cheeks were like roses, his nose like a cherry!",
+            "start": 22.53,
+            "end": 26.26
+          }
+        ],
+        [
+          {
+            "text": "His droll little mouth was drawn up like a bow,",
+            "start": 26.26,
+            "end": 30.54
+          }
+        ],
+        [
+          {
+            "text": "And the beard of his chin was as white as the snow.",
+            "start": 30.54,
+            "end": 35.5
+          }
+        ],
+        [
+          {
+            "text": "The stump of a pipe he held tight in his teeth,",
+            "start": 35.5,
+            "end": 39.36
+          }
+        ],
+        [
+          {
+            "text": "And the smoke it encircled his head like a wreath.",
+            "start": 39.36,
+            "end": 44.66
+          }
+        ],
+        [
+          {
+            "text": "He had a broad face and a little round belly,",
+            "start": 44.66,
+            "end": 48.86
+          }
+        ],
+        [
+          {
+            "text": "That shook when he laughed, like a bowlful of jelly!",
+            "start": 48.86,
+            "end": 53.95
+          }
+        ],
+        [
+          {
+            "text": "He was chubby and plump, a right jolly old elf,",
+            "start": 53.95,
+            "end": 57.32
+          }
+        ],
+        [
+          {
+            "text": "And I laughed when I saw him, in spite of myself!",
+            "start": 57.32,
+            "end": 62.1
+          }
+        ]
+      ],
+      "audioDuration": 62.1
+    },
+    {
+      "id": "ch4",
+      "num": 4,
+      "title": "Happy Christmas to All!",
+      "image": "books/a-visit-from-st-nicholas/images/stnick-ch4.jpg",
+      "audio": "books/a-visit-from-st-nicholas/audio/ch4.mp3",
+      "paragraphs": [
+        "A wink of his eye and a twist of his head,",
+        "Soon gave me to know I had nothing to dread.",
+        "He spoke not a word, and went straight to his work,",
+        "Filled all the stockings, then turned with a jerk.",
+        "And laying his finger aside of his nose,",
+        "And giving a nod, up the chimney he rose!",
+        "He sprang to his sleigh, to his team gave a whistle,",
+        "And away they all flew like the down of a thistle.",
+        "But I heard him exclaim, ’ere he drove out of sight,",
+        "“Happy Christmas to all, and to all a good-night!”"
+      ],
+      "glossary": [
+        [
+          "wink",
+          "friendly quick blink of one eye"
+        ],
+        [
+          "nothing to dread",
+          "nothing to be afraid of"
+        ],
+        [
+          "with a jerk",
+          "with a sudden quick turn"
+        ],
+        [
+          "giving a nod",
+          "moving his head to say goodbye"
+        ],
+        [
+          "rose",
+          "floated / went up"
+        ],
+        [
+          "down of a thistle",
+          "light white plant fluff in the wind"
+        ],
+        [
+          "exclaim",
+          "call out loudly"
+        ],
+        [
+          "’ere",
+          "before (poetic short form)"
+        ],
+        [
+          "out of sight",
+          "too far away to see"
+        ]
+      ],
+      "safetyRecap": "D'un clin d'œil rassurant, Saint Nicolas montre au père qu'il n'a rien à craindre. Sans un mot, il remplit toutes les chaussettes, pose un doigt sur le côté de son nez, fait un signe de tête et remonte d'un coup par la cheminée ! Il siffle son attelage et s'envole dans la nuit en lançant : « Joyeux Noël à tous, et à tous une bonne nuit ! »",
+      "cultureNote": "Atelier 3e possible après la lecture : comparer ce final lumineux avec l'ambiance gothique de L'Étrange Noël de Mr Jack, puis inventer en anglais un couplet rimé en AABB (« ’Twas the night before Halloween… ») !",
+      "cliffhanger": "",
+      "syncedParagraphs": [
+        [
+          {
+            "text": "A wink of his eye and a twist of his head,",
+            "start": 0.0,
+            "end": 5.4
+          }
+        ],
+        [
+          {
+            "text": "Soon gave me to know I had nothing to dread.",
+            "start": 5.4,
+            "end": 11.8
+          }
+        ],
+        [
+          {
+            "text": "He spoke not a word, and went straight to his work,",
+            "start": 11.8,
+            "end": 16.22
+          }
+        ],
+        [
+          {
+            "text": "Filled all the stockings, then turned with a jerk.",
+            "start": 16.22,
+            "end": 18.74
+          }
+        ],
+        [
+          {
+            "text": "And laying his finger aside of his nose,",
+            "start": 18.74,
+            "end": 21.86
+          }
+        ],
+        [
+          {
+            "text": "And giving a nod, up the chimney he rose!",
+            "start": 21.86,
+            "end": 25.01
+          }
+        ],
+        [
+          {
+            "text": "He sprang to his sleigh, to his team gave a whistle,",
+            "start": 25.01,
+            "end": 29.89
+          }
+        ],
+        [
+          {
+            "text": "And away they all flew like the down of a thistle.",
+            "start": 29.89,
+            "end": 33.91
+          }
+        ],
+        [
+          {
+            "text": "But I heard him exclaim, ’ere he drove out of sight,",
+            "start": 33.91,
+            "end": 39.15
+          }
+        ],
+        [
+          {
+            "text": "“Happy Christmas to all, and to all a good-night!”",
+            "start": 39.15,
+            "end": 44.2
+          }
+        ]
+      ],
+      "audioDuration": 44.2
+    }
+  ],
+  "cards": [
+    {
+      "word": "’Twas",
+      "quote": "“’Twas the night before Christmas…”",
+      "syn": "= It was (poetic form)",
+      "fr": "C'était (forme poétique, reprise par Tim Burton !)"
+    },
+    {
+      "word": "stockings",
+      "quote": "“The stockings were hung by the chimney.”",
+      "syn": "= big Christmas socks",
+      "fr": "chaussettes de Noël"
+    },
+    {
+      "word": "in a twinkling",
+      "quote": "“And then, in a twinkling, I heard on the roof…”",
+      "syn": "= in one quick second",
+      "fr": "en un clin d'œil"
+    },
+    {
+      "word": "sleigh & reindeer",
+      "quote": "“a miniature sleigh, and eight tiny reindeer.”",
+      "syn": "= snow carriage & Christmas deer",
+      "fr": "traîneau & rennes"
+    },
+    {
+      "word": "jolly",
+      "quote": "“a right jolly old elf”",
+      "syn": "= very cheerful & happy",
+      "fr": "joyeux, bon vivant"
+    },
+    {
+      "word": "nothing to dread",
+      "quote": "“gave me to know I had nothing to dread.”",
+      "syn": "= nothing to fear",
+      "fr": "rien à craindre"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "The Nightmare Before Christmas (Illustrated Poem)",
+      "author": "Tim Burton",
+      "level": "A2+/B1",
+      "why": "Le poème illustré original de Tim Burton : compare directement ses rimes gothiques avec A Visit from St. Nicholas !"
+    },
+    {
+      "title": "A Christmas Carol (Graded Reader A2/B1)",
+      "author": "Charles Dickens",
+      "level": "A2+",
+      "why": "Trois fantômes rendent visite au vieil avare Scrooge la nuit de Noël — le grand classique mêlant frisson et magie."
+    },
+    {
+      "title": "Coraline",
+      "author": "Neil Gaiman",
+      "level": "B1",
+      "why": "Si tu aimes l'univers gothique et fantastique de Tim Burton, un roman court culte à emprunter au CDI !"
+    }
+  ]
+}

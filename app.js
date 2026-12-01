@@ -267,7 +267,7 @@
         <img src="${ch.image}" alt="Illustration du chapitre ${ch.num} : ${esc(ch.title)}">
       </figure>
       ${idx === 0 ? `<div class="reader-tip-strip"><strong>Astuce lecture :</strong> clique sur un mot souligné pour son synonyme en anglais simple, ou <strong>clique sur une phrase</strong> pour écouter la voix humaine exactement à cet endroit (surlignage synchronisé).</div>` : ''}
-      <article class="story-paper">${bodyHtml}${noteHtml}</article>
+      <article class="story-paper${currentBook.isPoem ? ' poem' : ''}">${bodyHtml}${noteHtml}</article>
 
       <div class="safety-stack">
         <details class="safety-acc">

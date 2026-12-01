@@ -15,6 +15,21 @@
     "chaptersCount": 4
   },
   {
+    "id": "a-visit-from-st-nicholas",
+    "title": "A Visit from St. Nicholas",
+    "author": "Clement Clarke Moore",
+    "year": 1823,
+    "levelTag": "4e / 3e · Poème A2+",
+    "levelGroup": "a2",
+    "genre": "Poème · Noël (source de Mr Jack)",
+    "readingTime": "5 min",
+    "wordCount": 490,
+    "audioBadge": "Voix humaines · VOA (Public Domain)",
+    "cover": "books/a-visit-from-st-nicholas/images/cover-st-nicholas.jpg",
+    "pitch": "Le célèbre poème « ’Twas the Night Before Christmas » qui a inventé le Père Noël moderne… et que Tim Burton a parodié pour créer L'Étrange Noël de Mr Jack !",
+    "chaptersCount": 4
+  },
+  {
     "id": "after-twenty-years",
     "title": "After Twenty Years",
     "author": "O. Henry",

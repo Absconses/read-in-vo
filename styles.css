@@ -555,6 +555,15 @@ html[data-theme="night"] .icon-pill-install {
 }
 .story-paper p:last-child { margin-bottom: 0; }
 
+.story-paper.poem p {
+  margin: 0 0 0.25em;
+  line-height: 1.72;
+}
+.story-paper.poem p:nth-child(2n) {
+  margin-bottom: 0.95em;
+}
+.story-paper.poem p:last-child { margin-bottom: 0; }
+
 .story-note-box {
   margin-top: 1.1em;
   padding: 16px 20px;
