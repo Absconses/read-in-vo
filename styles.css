@@ -16,6 +16,8 @@
   --shadow-sm: 0 3px 10px rgba(27, 42, 74, 0.06);
   --syn-bg: #1b2a4a;
   --syn-fg: #f8e9c8;
+  --syn-fr-bg: #247272;
+  --syn-fr-fg: #ffffff;
   --word-hl: #fff0c7;
   --reader-font: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
   --ui-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -49,6 +51,8 @@ html[data-theme="night"] {
   --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.28);
   --syn-bg: #e0a64b;
   --syn-fg: #121822;
+  --syn-fr-bg: #49a5a2;
+  --syn-fr-fg: #10151f;
   --word-hl: rgba(224, 166, 75, 0.22);
 }
 
@@ -191,6 +195,49 @@ html[data-theme="night"] .icon-pill-install {
   max-width: 680px;
 }
 
+.lang-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.lang-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.lang-filter-btn:hover { color: var(--ink); border-color: var(--teal); }
+.lang-filter-btn.active {
+  background: var(--teal);
+  color: #ffffff;
+  border-color: var(--teal);
+}
+
+.lang-code {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: var(--surface-2);
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+.lang-filter-btn.active .lang-code {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -271,12 +318,27 @@ html[data-theme="night"] .icon-pill-install {
   color: #faf4e8;
   letter-spacing: 0.02em;
 }
+.book-tag-lang {
+  background: rgba(216, 150, 52, 0.94);
+  color: #121822;
+}
 .book-tag-audio {
   background: rgba(36, 114, 114, 0.92);
 }
 .book-tag-done {
   background: rgba(200, 75, 49, 0.94);
 }
+
+.empty-shelf {
+  grid-column: 1 / -1;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 28px 20px;
+  text-align: center;
+  color: var(--ink-soft);
+}
+.empty-shelf p { margin: 0 0 12px; font-size: 0.95rem; }
 
 .book-body {
   padding: 16px 18px 18px;
@@ -394,6 +456,69 @@ html[data-theme="night"] .icon-pill-install {
   font-family: Georgia, serif;
   font-size: 0.98rem;
   padding: 8px 13px;
+}
+
+.reader-right-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.gloss-mode-pill {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.gloss-mode-btn {
+  padding: 6px 9px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.gloss-mode-btn.active[data-gloss-mode="vo"] {
+  background: #1b2a4a;
+  color: #faf4e8;
+}
+.gloss-mode-btn.active[data-gloss-mode="fr"] {
+  background: var(--teal);
+  color: #ffffff;
+}
+
+.gloss-mode-group {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.gloss-mode-opt {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+.gloss-mode-opt.active[data-gloss-mode="vo"] {
+  background: #1b2a4a;
+  border-color: #1b2a4a;
+  color: #faf4e8;
+}
+.gloss-mode-opt.active[data-gloss-mode="fr"] {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #ffffff;
 }
 
 .reader-center {
@@ -619,6 +744,11 @@ html[data-theme="night"] .sent.sent-active {
   margin: 0 0.25em 0 0.3em;
   border-radius: 5px;
   vertical-align: baseline;
+  cursor: pointer;
+}
+.gl-syn[data-mode="fr"] {
+  background: var(--syn-fr-bg);
+  color: var(--syn-fr-fg);
 }
 .gl-word.open + .gl-syn {
   display: inline;
@@ -1101,11 +1231,25 @@ html[data-hints="false"] .gl-word:hover { background: transparent; }
   border: 1px solid var(--border);
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: flex-start;
   gap: 12px;
 }
+.vocab-lang-tag {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--surface-2);
+  color: var(--ink-soft);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  vertical-align: middle;
+}
 .vocab-en { font-family: Georgia, serif; font-weight: 700; color: var(--accent); }
-.vocab-syn { font-size: 0.86rem; color: var(--ink); font-weight: 600; text-align: right; }
+.vocab-glosses { text-align: right; display: flex; flex-direction: column; gap: 2px; }
+.vocab-syn { font-size: 0.86rem; color: var(--ink); font-weight: 600; }
+.vocab-fr { font-size: 0.82rem; color: var(--teal); font-weight: 700; }
 
 /* ==================== INSTALL GUIDE MODAL ==================== */
 .install-guide {
@@ -1156,4 +1300,6 @@ html[data-hints="false"] .gl-word:hover { background: transparent; }
   .chapter-heading { font-size: 1.45rem; }
   .hide-xs { display: none; }
   .shelf-grid { grid-template-columns: 1fr; }
+  .reader-topbar { gap: 6px; padding: 8px 10px; }
+  .gloss-mode-btn { padding: 6px 7px; font-size: 0.74rem; }
 }

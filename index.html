@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Read in VO — Bibliothèque anglaise assistée du CDI</title>
-  <meta name="description" content="Lis de vraies nouvelles anglaises (domaine public) avec synonymes anglais au clic, voix humaine LibriVox et mini-défis de lecture.">
+  <title>Read in VO — Bibliothèque multilingue assistée du CDI</title>
+  <meta name="description" content="Lis de vraies nouvelles et contes en VO (anglais, espagnol, allemand) avec synonyme simple ou traduction française au clic, voix audio et mini-défis de lecture.">
   <meta name="theme-color" content="#1B2A4A">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -24,7 +24,7 @@
           <div class="brand-mark" aria-hidden="true">VO</div>
           <div>
             <h1>Read in VO</h1>
-            <p class="lib-sub">Bibliothèque anglaise assistée · CDI</p>
+            <p class="lib-sub">Bibliothèque multilingue assistée · EN · ES · DE · CDI</p>
           </div>
         </div>
         <div class="lib-actions">
@@ -40,7 +40,13 @@
       </header>
 
       <div class="lib-intro">
-        <p class="lib-lead">De vraies nouvelles anglaises à lire sans dictionnaire : <strong>clique</strong> sur un mot souligné pour un synonyme en anglais simple, ou lance la <strong>voix audio</strong> en bas de l'écran.</p>
+        <p class="lib-lead">De vraies nouvelles et contes en version originale à lire sans dictionnaire : <strong>clique</strong> sur un mot souligné pour afficher un synonyme simple en VO ou sa traduction en français, ou lance la <strong>voix audio</strong> en bas de l'écran.</p>
+        <div class="lang-filter-bar" role="tablist" aria-label="Filtrer par langue">
+          <button class="lang-filter-btn active" data-lang-filter="all" role="tab" aria-selected="true">Toutes les langues</button>
+          <button class="lang-filter-btn" data-lang-filter="en" role="tab" aria-selected="false"><span class="lang-code">EN</span> Anglais</button>
+          <button class="lang-filter-btn" data-lang-filter="es" role="tab" aria-selected="false"><span class="lang-code">ES</span> Espagnol</button>
+          <button class="lang-filter-btn" data-lang-filter="de" role="tab" aria-selected="false"><span class="lang-code">DE</span> Allemand</button>
+        </div>
         <div class="filter-bar" role="tablist" aria-label="Filtrer par niveau">
           <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Tous les livres</button>
           <button class="filter-btn" data-filter="a2" role="tab" aria-selected="false">4e / 3e · A2 Facile</button>
@@ -67,13 +73,26 @@
           <select id="chapter-select" class="chapter-select" aria-label="Choisir un chapitre"></select>
         </div>
 
-        <button id="btn-settings" class="top-btn top-btn-aa" type="button" aria-expanded="false" aria-controls="settings-popover">
-          Aa
-        </button>
+        <div class="reader-right-actions">
+          <div class="gloss-mode-pill" role="group" aria-label="Mode d'aide au clic sur un mot">
+            <button type="button" class="gloss-mode-btn active" data-gloss-mode="vo" aria-pressed="true" title="Synonyme simple dans la langue originale">VO</button>
+            <button type="button" class="gloss-mode-btn" data-gloss-mode="fr" aria-pressed="false" title="Traduction en français">FR</button>
+          </div>
+          <button id="btn-settings" class="top-btn top-btn-aa" type="button" aria-expanded="false" aria-controls="settings-popover">
+            Aa
+          </button>
+        </div>
       </header>
 
       <!-- Reading Comfort Popover -->
       <div id="settings-popover" class="settings-popover" hidden role="dialog" aria-label="Confort de lecture">
+        <div class="setting-row">
+          <span class="setting-label">Aide au clic sur un mot</span>
+          <div class="gloss-mode-group">
+            <button type="button" class="gloss-mode-opt active" data-gloss-mode="vo" aria-pressed="true">VO simple</button>
+            <button type="button" class="gloss-mode-opt" data-gloss-mode="fr" aria-pressed="false">Français</button>
+          </div>
+        </div>
         <div class="setting-row">
           <span class="setting-label">Papier</span>
           <div class="theme-group">

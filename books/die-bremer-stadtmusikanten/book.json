@@ -1,0 +1,989 @@
+{
+    "id":  "die-bremer-stadtmusikanten",
+    "lang":  "de",
+    "langLabel":  "Allemand",
+    "ttsLang":  "de-DE",
+    "title":  "Die Bremer Stadtmusikanten",
+    "author":  "Brüder Grimm",
+    "year":  1857,
+    "levelTag":  "4e / 3e · A2 Facile",
+    "levelGroup":  "a2",
+    "genre":  "Conte · Humour & Aventure",
+    "readingTime":  "7 min",
+    "wordCount":  1192,
+    "audioBadge":  "Voix humaine · LibriVox (CC0)",
+    "cover":  "books/die-bremer-stadtmusikanten/images/cover-bremen.jpg",
+    "pitch":  "Un âne, un chien, un chat et un coq trop vieux pour leurs maîtres décident de partir devenir musiciens à Brême… En chemin, ils tombent sur une maison de brigands !",
+    "credits":  "Texte : Brüder Grimm (1857), domaine public (Wikisource, orthographe modernisée). Audio : Peter Badurek (LibriVox, CC0 / domaine public). Illustrations originales CC BY-SA 4.0.",
+    "chapters":  [
+                     {
+                         "id":  "ch1",
+                         "num":  1,
+                         "title":  "Der Esel und der Jagdhund",
+                         "image":  "books/die-bremer-stadtmusikanten/images/de-ch1.jpg",
+                         "audio":  "books/die-bremer-stadtmusikanten/audio/full.mp3",
+                         "audioStart":  17.5,
+                         "audioEnd":  85.6,
+                         "audioDuration":  68.1,
+                         "paragraphs":  [
+                                            "Es hatte ein Mann einen Esel, der schon lange Jahre die Säcke unverdrossen zur Mühle getragen hatte, dessen Kräfte aber nun zu Ende gingen, so dass er zur Arbeit immer untauglicher ward. Da dachte der Herr daran, ihn aus dem Futter zu schaffen, aber der Esel merkte, dass kein guter Wind wehte, lief fort und machte sich auf den Weg nach Bremen: dort, meinte er, könnte er ja Stadtmusikant werden.",
+                                            "Als er ein Weilchen fortgegangen war, fand er einen Jagdhund auf dem Wege liegen, der jappte wie einer, der sich müde gelaufen hat.",
+                                            "„Nun, was jappst du so, Packan?“ fragte der Esel.",
+                                            "„Ach,“ sagte der Hund, „weil ich alt bin und jeden Tag schwächer werde, auch auf der Jagd nicht mehr fort kann, hat mich mein Herr wollen tot schlagen, da hab ich Reißaus genommen; aber womit soll ich nun mein Brot verdienen?“",
+                                            "„Weißt du was,“ sprach der Esel, „ich gehe nach Bremen und werde dort Stadtmusikant, geh mit und lass dich auch bei der Musik annehmen. Ich spiele die Laute, und du schlägst die Pauken.“ Der Hund war's zufrieden, und sie gingen weiter."
+                                        ],
+                         "sentences":  [
+                                           [
+                                               "Es hatte ein Mann einen Esel, der schon lange Jahre die Säcke unverdrossen zur Mühle getragen hatte, dessen Kräfte aber nun zu Ende gingen, so dass er zur Arbeit immer untauglicher ward.",
+                                               "Da dachte der Herr daran, ihn aus dem Futter zu schaffen, aber der Esel merkte, dass kein guter Wind wehte, lief fort und machte sich auf den Weg nach Bremen: dort, meinte er, könnte er ja Stadtmusikant werden."
+                                           ],
+                                           [
+                                               "Als er ein Weilchen fortgegangen war, fand er einen Jagdhund auf dem Wege liegen, der jappte wie einer, der sich müde gelaufen hat."
+                                           ],
+                                           [
+                                               "„Nun, was jappst du so, Packan?“ fragte der Esel."
+                                           ],
+                                           [
+                                               "„Ach,“ sagte der Hund, „weil ich alt bin und jeden Tag schwächer werde, auch auf der Jagd nicht mehr fort kann, hat mich mein Herr wollen tot schlagen, da hab ich Reißaus genommen; aber womit soll ich nun mein Brot verdienen?“"
+                                           ],
+                                           [
+                                               "„Weißt du was,“ sprach der Esel, „ich gehe nach Bremen und werde dort Stadtmusikant, geh mit und lass dich auch bei der Musik annehmen.",
+                                               "Ich spiele die Laute, und du schlägst die Pauken.“",
+                                               "Der Hund war's zufrieden, und sie gingen weiter."
+                                           ]
+                                       ],
+                         "glossary":  [
+                                          [
+                                              "Esel",
+                                              "graues Tier mit langen Ohren",
+                                              "âne"
+                                          ],
+                                          [
+                                              "unverdrossen",
+                                              "ohne Klage, immer fleißig",
+                                              "sans relâche, docilement"
+                                          ],
+                                          [
+                                              "Mühle",
+                                              "Haus, wo Mehl gemacht wird",
+                                              "moulin"
+                                          ],
+                                          [
+                                              "untauglicher",
+                                              "nicht mehr stark genug",
+                                              "moins apte / plus bon à rien"
+                                          ],
+                                          [
+                                              "aus dem Futter zu schaffen",
+                                              "nicht mehr füttern, loswerden",
+                                              "ne plus le nourrir (s'en débarrasser)"
+                                          ],
+                                          [
+                                              "kein guter Wind wehte",
+                                              "etwas Schlimmes bald passiert",
+                                              "le vent tournait mal (danger)"
+                                          ],
+                                          [
+                                              "Stadtmusikant",
+                                              "Musiker einer Stadt",
+                                              "musicien municipal"
+                                          ],
+                                          [
+                                              "ein Weilchen",
+                                              "eine kurze Zeit",
+                                              "un petit moment"
+                                          ],
+                                          [
+                                              "Jagdhund",
+                                              "Hund für die Jagd im Wald",
+                                              "chien de chasse"
+                                          ],
+                                          [
+                                              "jappte",
+                                              "atmete laut und schwer",
+                                              "haletait, soufflait fort"
+                                          ],
+                                          [
+                                              "schwächer",
+                                              "mit weniger Kraft",
+                                              "plus faible"
+                                          ],
+                                          [
+                                              "Reißaus genommen",
+                                              "schnell weggelaufen",
+                                              "pris la fuite, détalé"
+                                          ],
+                                          [
+                                              "Laute",
+                                              "altes Instrument mit Saiten",
+                                              "luth (instrument à cordes)"
+                                          ],
+                                          [
+                                              "Pauken",
+                                              "große runde Trommeln",
+                                              "timbales / tambours"
+                                          ]
+                                      ],
+                         "safetyRecap":  "Un vieil âne qui a porté des sacs au moulin toute sa vie sent que son maître veut se débarrasser de lui. Il s'enfuit vers Brême pour devenir musicien municipal. En chemin, il croise un vieux chien de chasse essoufflé qui a fui pour la même raison, et l'invite à jouer du tambour avec lui.",
+                         "cultureNote":  "Brême (« Bremen ») était au Moyen Âge une grande ville libre et hanséatique du nord de l'Allemagne, célèbre pour ses musiciens municipaux (« Stadtmusikanten ») payés par la ville — un vrai rêve de liberté pour nos animaux !",
+                         "cliffhanger":  "Deux compagnons sont déjà en route… Qui vont-ils rencontrer au bord du chemin et à l'entrée de la ferme ?",
+                         "challenge":  {
+                                           "type":  "fill",
+                                           "title":  "Retrouve 4 mots essentiels du Chapitre 1",
+                                           "prompt":  "Tape sur un mot en haut, puis sur le blanc où il va :",
+                                           "words":  [
+                                                         "Esel",
+                                                         "Mühle",
+                                                         "Jagdhund",
+                                                         "Pauken"
+                                                     ],
+                                           "items":  [
+                                                         {
+                                                             "before":  "Der alte ",
+                                                             "answer":  "Esel",
+                                                             "after":  " will nicht mehr arbeiten.",
+                                                             "hint":  "âne"
+                                                         },
+                                                         {
+                                                             "before":  "Er hat viele Jahre Säcke zur ",
+                                                             "answer":  "Mühle",
+                                                             "after":  " getragen.",
+                                                             "hint":  "moulin"
+                                                         },
+                                                         {
+                                                             "before":  "Auf dem Weg liegt ein müder ",
+                                                             "answer":  "Jagdhund",
+                                                             "after":  ".",
+                                                             "hint":  "chien de chasse"
+                                                         },
+                                                         {
+                                                             "before":  "In Bremen soll er die ",
+                                                             "answer":  "Pauken",
+                                                             "after":  " schlagen.",
+                                                             "hint":  "timbales / tambours"
+                                                         }
+                                                     ]
+                                       },
+                         "syncedParagraphs":  [
+                                                  [
+                                                      {
+                                                          "text":  "Es hatte ein Mann einen Esel, der schon lange Jahre die Säcke unverdrossen zur Mühle getragen hatte, dessen Kräfte aber nun zu Ende gingen, so dass er zur Arbeit immer untauglicher ward.",
+                                                          "start":  17.5,
+                                                          "end":  29.18
+                                                      },
+                                                      {
+                                                          "text":  "Da dachte der Herr daran, ihn aus dem Futter zu schaffen, aber der Esel merkte, dass kein guter Wind wehte, lief fort und machte sich auf den Weg nach Bremen: dort, meinte er, könnte er ja Stadtmusikant werden.",
+                                                          "start":  29.18,
+                                                          "end":  43.35
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Als er ein Weilchen fortgegangen war, fand er einen Jagdhund auf dem Wege liegen, der jappte wie einer, der sich müde gelaufen hat.",
+                                                          "start":  43.35,
+                                                          "end":  51.83
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Nun, was jappst du so, Packan?“ fragte der Esel.",
+                                                          "start":  51.83,
+                                                          "end":  55.09
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Ach,“ sagte der Hund, „weil ich alt bin und jeden Tag schwächer werde, auch auf der Jagd nicht mehr fort kann, hat mich mein Herr wollen tot schlagen, da hab ich Reißaus genommen; aber womit soll ich nun mein Brot verdienen?“",
+                                                          "start":  55.09,
+                                                          "end":  70.53
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Weißt du was,“ sprach der Esel, „ich gehe nach Bremen und werde dort Stadtmusikant, geh mit und lass dich auch bei der Musik annehmen.",
+                                                          "start":  70.53,
+                                                          "end":  78.04
+                                                      },
+                                                      {
+                                                          "text":  "Ich spiele die Laute, und du schlägst die Pauken.“",
+                                                          "start":  78.04,
+                                                          "end":  81.76
+                                                      },
+                                                      {
+                                                          "text":  "Der Hund war's zufrieden, und sie gingen weiter.",
+                                                          "start":  81.76,
+                                                          "end":  85.6
+                                                      }
+                                                  ]
+                                              ]
+                     },
+                     {
+                         "id":  "ch2",
+                         "num":  2,
+                         "title":  "Die Katze und der Hahn",
+                         "image":  "books/die-bremer-stadtmusikanten/images/de-ch2.jpg",
+                         "audio":  "books/die-bremer-stadtmusikanten/audio/full.mp3",
+                         "audioStart":  85.6,
+                         "audioEnd":  190,
+                         "audioDuration":  104.4,
+                         "paragraphs":  [
+                                            "Es dauerte nicht lange, so saß da eine Katze an dem Weg und machte ein Gesicht wie drei Tage Regenwetter.",
+                                            "„Nun, was ist dir in die Quere gekommen, alter Bartputzer?“ sprach der Esel.",
+                                            "„Wer kann da lustig sein, wenn's einem an den Kragen geht,“ antwortete die Katze, „weil ich nun zu Jahren komme, meine Zähne stumpf werden, und ich lieber hinter dem Ofen sitze und spinne, als nach Mäusen herumjage, hat mich meine Frau ersäufen wollen; ich habe mich zwar noch fortgemacht, aber nun ist guter Rat teuer: wo soll ich hin?“",
+                                            "„Geh mit uns nach Bremen, du verstehst dich doch auf die Nachtmusik, da kannst du ein Stadtmusikant werden.“ Die Katze hielt das für gut und ging mit.",
+                                            "Darauf kamen die drei Landesflüchtigen an einem Hof vorbei, da saß auf dem Tor der Haushahn und schrie aus Leibeskräften.",
+                                            "„Du schreist einem durch Mark und Bein,“ sprach der Esel, „was hast du vor?“",
+                                            "„Da hab ich gut Wetter prophezeit,“ sprach der Hahn, „weil unserer lieben Frauen Tag ist, wo sie dem Christkindlein die Hemdchen gewaschen hat und sie trocknen will; aber weil morgen zum Sonntag Gäste kommen, so hat die Hausfrau doch kein Erbarmen, und hat der Köchin gesagt, sie wollte mich morgen in der Suppe essen, und da soll ich mir heut Abend den Kopf abschneiden lassen. Nun schrei ich aus vollem Hals, so lang ich noch kann.“",
+                                            "„Ei was, du Rotkopf,“ sagte der Esel, „zieh lieber mit uns fort, wir gehen nach Bremen, etwas Besseres als den Tod findest du überall; du hast eine gute Stimme, und wenn wir zusammen musizieren, so muss es eine Art haben.“ Der Hahn ließ sich den Vorschlag gefallen, und sie gingen alle viere zusammen fort."
+                                        ],
+                         "sentences":  [
+                                           [
+                                               "Es dauerte nicht lange, so saß da eine Katze an dem Weg und machte ein Gesicht wie drei Tage Regenwetter."
+                                           ],
+                                           [
+                                               "„Nun, was ist dir in die Quere gekommen, alter Bartputzer?“ sprach der Esel."
+                                           ],
+                                           [
+                                               "„Wer kann da lustig sein, wenn's einem an den Kragen geht,“ antwortete die Katze, „weil ich nun zu Jahren komme, meine Zähne stumpf werden, und ich lieber hinter dem Ofen sitze und spinne, als nach Mäusen herumjage, hat mich meine Frau ersäufen wollen; ich habe mich zwar noch fortgemacht, aber nun ist guter Rat teuer: wo soll ich hin?“"
+                                           ],
+                                           [
+                                               "„Geh mit uns nach Bremen, du verstehst dich doch auf die Nachtmusik, da kannst du ein Stadtmusikant werden.“",
+                                               "Die Katze hielt das für gut und ging mit."
+                                           ],
+                                           [
+                                               "Darauf kamen die drei Landesflüchtigen an einem Hof vorbei, da saß auf dem Tor der Haushahn und schrie aus Leibeskräften."
+                                           ],
+                                           [
+                                               "„Du schreist einem durch Mark und Bein,“ sprach der Esel, „was hast du vor?“"
+                                           ],
+                                           [
+                                               "„Da hab ich gut Wetter prophezeit,“ sprach der Hahn, „weil unserer lieben Frauen Tag ist, wo sie dem Christkindlein die Hemdchen gewaschen hat und sie trocknen will; aber weil morgen zum Sonntag Gäste kommen, so hat die Hausfrau doch kein Erbarmen, und hat der Köchin gesagt, sie wollte mich morgen in der Suppe essen, und da soll ich mir heut Abend den Kopf abschneiden lassen.",
+                                               "Nun schrei ich aus vollem Hals, so lang ich noch kann.“"
+                                           ],
+                                           [
+                                               "„Ei was, du Rotkopf,“ sagte der Esel, „zieh lieber mit uns fort, wir gehen nach Bremen, etwas Besseres als den Tod findest du überall; du hast eine gute Stimme, und wenn wir zusammen musizieren, so muss es eine Art haben.“",
+                                               "Der Hahn ließ sich den Vorschlag gefallen, und sie gingen alle viere zusammen fort."
+                                           ]
+                                       ],
+                         "glossary":  [
+                                          [
+                                              "Regenwetter",
+                                              "graue Tage mit viel Regen",
+                                              "temps pluvieux"
+                                          ],
+                                          [
+                                              "in die Quere gekommen",
+                                              "Problem oder Ärger gebracht",
+                                              "arrivé de travers / contrarié"
+                                          ],
+                                          [
+                                              "an den Kragen geht",
+                                              "das Leben ist in Gefahr",
+                                              "il y va de sa vie / ça chauffe"
+                                          ],
+                                          [
+                                              "stumpf",
+                                              "nicht mehr scharf",
+                                              "émoussées, usées"
+                                          ],
+                                          [
+                                              "spinne",
+                                              "leise brumme (wie eine Katze)",
+                                              "ronronne"
+                                          ],
+                                          [
+                                              "ersäufen",
+                                              "im Wasser töten",
+                                              "noyer"
+                                          ],
+                                          [
+                                              "guter Rat teuer",
+                                              "schwer, eine Lösung zu finden",
+                                              "difficile de savoir que faire"
+                                          ],
+                                          [
+                                              "Nachtmusik",
+                                              "Gesang in der Nacht (Miau!)",
+                                              "sérénade nocturne"
+                                          ],
+                                          [
+                                              "Landesflüchtigen",
+                                              "Tiere auf der Flucht",
+                                              "fugitifs"
+                                          ],
+                                          [
+                                              "Haushahn",
+                                              "männliches Huhn auf dem Hof",
+                                              "coq de la ferme"
+                                          ],
+                                          [
+                                              "aus Leibeskräften",
+                                              "so laut wie möglich",
+                                              "de toutes ses forces"
+                                          ],
+                                          [
+                                              "durch Mark und Bein",
+                                              "extrem laut und unangenehm",
+                                              "à vous glacer jusqu'aux os"
+                                          ],
+                                          [
+                                              "Erbarmen",
+                                              "Mitleid, Herz",
+                                              "pitié"
+                                          ],
+                                          [
+                                              "Rotkopf",
+                                              "Spitzname für den Hahn mit rotem Kamm",
+                                              "tête rouge (crête rouge)"
+                                          ],
+                                          [
+                                              "Vorschlag",
+                                              "gute Idee, Plan",
+                                              "proposition"
+                                          ]
+                                      ],
+                         "safetyRecap":  "L'âne et le chien rencontrent d'abord une chatte qui fait une tête « comme trois jours de pluie » : trop vieille pour chasser les souris, elle préfère ronronner près du poêle et sa maîtresse voulait la noyer. Puis devant une ferme, un coq hurle à tue-tête car il doit finir dans la soupe du dimanche. Les quatre bêtes partent ensemble vers Brême.",
+                         "cultureNote":  "Le conte regorge d'expressions imagées allemandes encore utilisées aujourd'hui : « ein Gesicht machen wie drei Tage Regenwetter » (faire une mine de trois jours de pluie) ou « guter Rat ist teuer » (difficile de trouver un bon conseil).",
+                         "cliffhanger":  "La nuit tombe dans la grande forêt, et Brême est encore loin… Qu'est-ce qui brille soudain entre les arbres ?",
+                         "challenge":  {
+                                           "type":  "quiz",
+                                           "title":  "Comprends les expressions du Chapitre 2",
+                                           "questions":  [
+                                                             {
+                                                                 "q":  "À quoi ressemble la tête de la chatte (« wie drei Tage Regenwetter ») ?",
+                                                                 "options":  [
+                                                                                 "Elle est joyeuse comme un jour de soleil",
+                                                                                 "Elle fait une mine triste comme trois jours de pluie",
+                                                                                 "Elle est couverte de neige blanche"
+                                                                             ],
+                                                                 "correct":  1
+                                                             },
+                                                             {
+                                                                 "q":  "Que préfère faire la chatte plutôt que chasser les souris (« hinter dem Ofen sitze und spinne ») ?",
+                                                                 "options":  [
+                                                                                 "S'asseoir derrière le poêle et ronronner",
+                                                                                 "Dormir sur le toit de la ferme",
+                                                                                 "Courir dans la forêt avec le chien"
+                                                                             ],
+                                                                 "correct":  0
+                                                             },
+                                                             {
+                                                                 "q":  "Pourquoi le coq crie-t-il « aus vollem Hals » ?",
+                                                                 "options":  [
+                                                                                 "Parce qu'il cherche ses poussins",
+                                                                                 "Parce qu'on veut le mettre dans la soupe du dimanche",
+                                                                                 "Parce qu'il a peur du chien"
+                                                                             ],
+                                                                 "correct":  1
+                                                             },
+                                                             {
+                                                                 "q":  "Que signifie la célèbre phrase de l'âne : « etwas Besseres als den Tod findest du überall » ?",
+                                                                 "options":  [
+                                                                                 "À Brême il fait toujours très froid",
+                                                                                 "Tu trouveras partout quelque chose de mieux que la mort",
+                                                                                 "Personne n'aime la musique des coqs"
+                                                                             ],
+                                                                 "correct":  1
+                                                             }
+                                                         ]
+                                       },
+                         "syncedParagraphs":  [
+                                                  [
+                                                      {
+                                                          "text":  "Es dauerte nicht lange, so saß da eine Katze an dem Weg und machte ein Gesicht wie drei Tage Regenwetter.",
+                                                          "start":  85.6,
+                                                          "end":  92.06
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Nun, was ist dir in die Quere gekommen, alter Bartputzer?“ sprach der Esel.",
+                                                          "start":  92.06,
+                                                          "end":  97.31
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Wer kann da lustig sein, wenn's einem an den Kragen geht,“ antwortete die Katze, „weil ich nun zu Jahren komme, meine Zähne stumpf werden, und ich lieber hinter dem Ofen sitze und spinne, als nach Mäusen herumjage, hat mich meine Frau ersäufen wollen; ich habe mich zwar noch fortgemacht, aber nun ist guter Rat teuer: wo soll ich hin?“",
+                                                          "start":  97.31,
+                                                          "end":  119.92
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Geh mit uns nach Bremen, du verstehst dich doch auf die Nachtmusik, da kannst du ein Stadtmusikant werden.“",
+                                                          "start":  119.92,
+                                                          "end":  126.65
+                                                      },
+                                                      {
+                                                          "text":  "Die Katze hielt das für gut und ging mit.",
+                                                          "start":  126.65,
+                                                          "end":  130.06
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Darauf kamen die drei Landesflüchtigen an einem Hof vorbei, da saß auf dem Tor der Haushahn und schrie aus Leibeskräften.",
+                                                          "start":  130.06,
+                                                          "end":  137.13
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Du schreist einem durch Mark und Bein,“ sprach der Esel, „was hast du vor?“",
+                                                          "start":  137.13,
+                                                          "end":  142.94
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Da hab ich gut Wetter prophezeit,“ sprach der Hahn, „weil unserer lieben Frauen Tag ist, wo sie dem Christkindlein die Hemdchen gewaschen hat und sie trocknen will; aber weil morgen zum Sonntag Gäste kommen, so hat die Hausfrau doch kein Erbarmen, und hat der Köchin gesagt, sie wollte mich morgen in der Suppe essen, und da soll ich mir heut Abend den Kopf abschneiden lassen.",
+                                                          "start":  142.94,
+                                                          "end":  165.21
+                                                      },
+                                                      {
+                                                          "text":  "Nun schrei ich aus vollem Hals, so lang ich noch kann.“",
+                                                          "start":  165.21,
+                                                          "end":  171
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Ei was, du Rotkopf,“ sagte der Esel, „zieh lieber mit uns fort, wir gehen nach Bremen, etwas Besseres als den Tod findest du überall; du hast eine gute Stimme, und wenn wir zusammen musizieren, so muss es eine Art haben.“",
+                                                          "start":  171,
+                                                          "end":  184.66
+                                                      },
+                                                      {
+                                                          "text":  "Der Hahn ließ sich den Vorschlag gefallen, und sie gingen alle viere zusammen fort.",
+                                                          "start":  184.66,
+                                                          "end":  190
+                                                      }
+                                                  ]
+                                              ]
+                     },
+                     {
+                         "id":  "ch3",
+                         "num":  3,
+                         "title":  "Das Räuberhaus im Wald",
+                         "image":  "books/die-bremer-stadtmusikanten/images/de-ch3.jpg",
+                         "audio":  "books/die-bremer-stadtmusikanten/audio/full.mp3",
+                         "audioStart":  190,
+                         "audioEnd":  319,
+                         "audioDuration":  129,
+                         "paragraphs":  [
+                                            "Sie konnten aber die Stadt Bremen in einem Tag nicht erreichen und kamen abends in einen Wald, wo sie übernachten wollten. Der Esel und der Hund legten sich unter einen großen Baum, die Katze und der Hahn machten sich in die Äste, der Hahn aber flog bis in die Spitze, wo es am sichersten für ihn war.",
+                                            "Ehe er einschlief, sah er sich noch einmal nach allen vier Winden um, da deuchte ihn, er sähe in der Ferne ein Fünkchen brennen und rief seinen Gesellen zu, es müsste nicht gar weit ein Haus sein, denn es scheine ein Licht. Sprach der Esel: „So müssen wir uns aufmachen und noch hingehen, denn hier ist die Herberge schlecht.“ Der Hund meinte, ein paar Knochen und etwas Fleisch dran täten ihm auch gut.",
+                                            "Also machten sie sich auf den Weg nach der Gegend, wo das Licht war, und sahen es bald heller schimmern, und es ward immer größer, bis sie vor ein hell erleuchtetes Räuberhaus kamen. Der Esel, als der größte, näherte sich dem Fenster und schaute hinein.",
+                                            "„Was siehst du, Grauschimmel?“ fragte der Hahn.",
+                                            "„Was ich sehe?“ antwortete der Esel, „einen gedeckten Tisch mit schönem Essen und Trinken, und Räuber sitzen daran und lassen's sich wohl sein.“",
+                                            "„Das wäre was für uns,“ sprach der Hahn. „Ja, ja, ach, wären wir da!“ sagte der Esel.",
+                                            "Da ratschlagten die Tiere, wie sie es anfangen müssten, um die Räuber hinaus zu jagen, und fanden endlich ein Mittel. Der Esel musste sich mit den Vorderfüßen auf das Fenster stellen, der Hund auf des Esels Rücken springen, die Katze auf den Hund klettern, und endlich flog der Hahn hinauf und setzte sich der Katze auf den Kopf.",
+                                            "Wie das geschehen war, fingen sie auf ein Zeichen insgesamt an, ihre Musik zu machen: der Esel schrie, der Hund bellte, die Katze miaute und der Hahn krähte; dann stürzten sie durch das Fenster in die Stube hinein, dass die Scheiben klirrten. Die Räuber fuhren bei dem entsetzlichen Geschrei in die Höhe, meinten nicht anders, als ein Gespenst käme herein, und flohen in größter Furcht in den Wald hinaus. Nun setzten sich die vier Gesellen an den Tisch, nahmen mit dem vorlieb, was übrig geblieben war, und aßen, als wenn sie vier Wochen hungern sollten."
+                                        ],
+                         "sentences":  [
+                                           [
+                                               "Sie konnten aber die Stadt Bremen in einem Tag nicht erreichen und kamen abends in einen Wald, wo sie übernachten wollten.",
+                                               "Der Esel und der Hund legten sich unter einen großen Baum, die Katze und der Hahn machten sich in die Äste, der Hahn aber flog bis in die Spitze, wo es am sichersten für ihn war."
+                                           ],
+                                           [
+                                               "Ehe er einschlief, sah er sich noch einmal nach allen vier Winden um, da deuchte ihn, er sähe in der Ferne ein Fünkchen brennen und rief seinen Gesellen zu, es müsste nicht gar weit ein Haus sein, denn es scheine ein Licht.",
+                                               "Sprach der Esel: „So müssen wir uns aufmachen und noch hingehen, denn hier ist die Herberge schlecht.“",
+                                               "Der Hund meinte, ein paar Knochen und etwas Fleisch dran täten ihm auch gut."
+                                           ],
+                                           [
+                                               "Also machten sie sich auf den Weg nach der Gegend, wo das Licht war, und sahen es bald heller schimmern, und es ward immer größer, bis sie vor ein hell erleuchtetes Räuberhaus kamen.",
+                                               "Der Esel, als der größte, näherte sich dem Fenster und schaute hinein."
+                                           ],
+                                           [
+                                               "„Was siehst du, Grauschimmel?“ fragte der Hahn."
+                                           ],
+                                           [
+                                               "„Was ich sehe?“ antwortete der Esel, „einen gedeckten Tisch mit schönem Essen und Trinken, und Räuber sitzen daran und lassen's sich wohl sein.“"
+                                           ],
+                                           [
+                                               "„Das wäre was für uns,“ sprach der Hahn.",
+                                               "„Ja, ja, ach, wären wir da!“ sagte der Esel."
+                                           ],
+                                           [
+                                               "Da ratschlagten die Tiere, wie sie es anfangen müssten, um die Räuber hinaus zu jagen, und fanden endlich ein Mittel.",
+                                               "Der Esel musste sich mit den Vorderfüßen auf das Fenster stellen, der Hund auf des Esels Rücken springen, die Katze auf den Hund klettern, und endlich flog der Hahn hinauf und setzte sich der Katze auf den Kopf."
+                                           ],
+                                           [
+                                               "Wie das geschehen war, fingen sie auf ein Zeichen insgesamt an, ihre Musik zu machen: der Esel schrie, der Hund bellte, die Katze miaute und der Hahn krähte; dann stürzten sie durch das Fenster in die Stube hinein, dass die Scheiben klirrten.",
+                                               "Die Räuber fuhren bei dem entsetzlichen Geschrei in die Höhe, meinten nicht anders, als ein Gespenst käme herein, und flohen in größter Furcht in den Wald hinaus.",
+                                               "Nun setzten sich die vier Gesellen an den Tisch, nahmen mit dem vorlieb, was übrig geblieben war, und aßen, als wenn sie vier Wochen hungern sollten."
+                                           ]
+                                       ],
+                         "glossary":  [
+                                          [
+                                              "übernachten",
+                                              "die Nacht dort schlafen",
+                                              "passer la nuit"
+                                          ],
+                                          [
+                                              "Äste",
+                                              "dicke Zweige eines Baumes",
+                                              "branches"
+                                          ],
+                                          [
+                                              "Fünkchen",
+                                              "sehr kleines Licht",
+                                              "petite étincelle"
+                                          ],
+                                          [
+                                              "Gesellen",
+                                              "Freunde und Reisepartner",
+                                              "compagnons"
+                                          ],
+                                          [
+                                              "Herberge",
+                                              "Ort zum Schlafen",
+                                              "auberge, gîte"
+                                          ],
+                                          [
+                                              "Knochen",
+                                              "harte Teile vom Fleisch für Hunde",
+                                              "os"
+                                          ],
+                                          [
+                                              "Räuberhaus",
+                                              "Haus von Dieben im Wald",
+                                              "maison de brigands"
+                                          ],
+                                          [
+                                              "Grauschimmel",
+                                              "grauer Esel oder graues Pferd",
+                                              "tête grise (l'âne)"
+                                          ],
+                                          [
+                                              "gedeckten Tisch",
+                                              "Tisch voll mit Essen",
+                                              "table bien garnie"
+                                          ],
+                                          [
+                                              "ratschlagten",
+                                              "überlegten zusammen einen Plan",
+                                              "tinrent conseil / réfléchirent"
+                                          ],
+                                          [
+                                              "klettern",
+                                              "nach oben steigen",
+                                              "grimper"
+                                          ],
+                                          [
+                                              "bellte",
+                                              "machte „wau wau!“",
+                                              "aboya"
+                                          ],
+                                          [
+                                              "krähte",
+                                              "rief laut „kikeriki!“",
+                                              "chanta (le coq)"
+                                          ],
+                                          [
+                                              "Scheiben klirrten",
+                                              "Glas vom Fenster zerbrach laut",
+                                              "les vitres volèrent en éclats"
+                                          ],
+                                          [
+                                              "Gespenst",
+                                              "Geist aus einer Gruselgeschichte",
+                                              "fantôme, spectre"
+                                          ]
+                                      ],
+                         "safetyRecap":  "Dans la forêt, le coq perché en haut d'un arbre aperçoit une petite lueur. C'est une maison de brigands bien éclairée avec une table garnie ! Les quatre amis forment leur célèbre pyramide devant la fenêtre, lancent leur concert assourdissant et brisent la vitre : croyant à un fantôme, les brigands s'enfuient et les animaux dévorent le festin.",
+                         "cultureNote":  "Cette scène de la pyramide animale devant la fenêtre est devenue l'emblème officiel de la ville de Brême : on peut encore voir la statue en bronze de Gerhard Marcks (1953) devant l'hôtel de ville !",
+                         "cliffhanger":  "Rassasiés, les quatre musiciens éteignent la lumière et s'endorment… Mais à minuit, un brigand revient inspecter la maison dans le noir !",
+                         "challenge":  {
+                                           "type":  "spot",
+                                           "title":  "Repère les 5 sons et actions du grand concert",
+                                           "prompt":  "Clique sur les 5 mots qui décrivent les cris des animaux et le fracas à la fenêtre, puis vérifie :",
+                                           "text":  "Wie das geschehen war, fingen sie auf ein Zeichen insgesamt an, ihre Musik zu machen: der Esel *schrie*, der Hund *bellte*, die Katze *miaute* und der Hahn *krähte*; dann stürzten sie durch das Fenster in die Stube hinein, dass die Scheiben *klirrten*."
+                                       },
+                         "syncedParagraphs":  [
+                                                  [
+                                                      {
+                                                          "text":  "Sie konnten aber die Stadt Bremen in einem Tag nicht erreichen und kamen abends in einen Wald, wo sie übernachten wollten.",
+                                                          "start":  190,
+                                                          "end":  196.94
+                                                      },
+                                                      {
+                                                          "text":  "Der Esel und der Hund legten sich unter einen großen Baum, die Katze und der Hahn machten sich in die Äste, der Hahn aber flog bis in die Spitze, wo es am sichersten für ihn war.",
+                                                          "start":  196.94,
+                                                          "end":  207.18
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Ehe er einschlief, sah er sich noch einmal nach allen vier Winden um, da deuchte ihn, er sähe in der Ferne ein Fünkchen brennen und rief seinen Gesellen zu, es müsste nicht gar weit ein Haus sein, denn es scheine ein Licht.",
+                                                          "start":  207.18,
+                                                          "end":  220.51
+                                                      },
+                                                      {
+                                                          "text":  "Sprach der Esel: „So müssen wir uns aufmachen und noch hingehen, denn hier ist die Herberge schlecht.“",
+                                                          "start":  220.51,
+                                                          "end":  227.08
+                                                      },
+                                                      {
+                                                          "text":  "Der Hund meinte, ein paar Knochen und etwas Fleisch dran täten ihm auch gut.",
+                                                          "start":  227.08,
+                                                          "end":  232.19
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Also machten sie sich auf den Weg nach der Gegend, wo das Licht war, und sahen es bald heller schimmern, und es ward immer größer, bis sie vor ein hell erleuchtetes Räuberhaus kamen.",
+                                                          "start":  232.19,
+                                                          "end":  242.1
+                                                      },
+                                                      {
+                                                          "text":  "Der Esel, als der größte, näherte sich dem Fenster und schaute hinein.",
+                                                          "start":  242.1,
+                                                          "end":  246.57
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Was siehst du, Grauschimmel?“ fragte der Hahn.",
+                                                          "start":  246.57,
+                                                          "end":  252.02
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Was ich sehe?“ antwortete der Esel, „einen gedeckten Tisch mit schönem Essen und Trinken, und Räuber sitzen daran und lassen's sich wohl sein.“",
+                                                          "start":  252.02,
+                                                          "end":  260.78
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "„Das wäre was für uns,“ sprach der Hahn.",
+                                                          "start":  260.78,
+                                                          "end":  262.9
+                                                      },
+                                                      {
+                                                          "text":  "„Ja, ja, ach, wären wir da!“ sagte der Esel.",
+                                                          "start":  262.9,
+                                                          "end":  266.96
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Da ratschlagten die Tiere, wie sie es anfangen müssten, um die Räuber hinaus zu jagen, und fanden endlich ein Mittel.",
+                                                          "start":  266.96,
+                                                          "end":  275.59
+                                                      },
+                                                      {
+                                                          "text":  "Der Esel musste sich mit den Vorderfüßen auf das Fenster stellen, der Hund auf des Esels Rücken springen, die Katze auf den Hund klettern, und endlich flog der Hahn hinauf und setzte sich der Katze auf den Kopf.",
+                                                          "start":  275.59,
+                                                          "end":  287.9
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Wie das geschehen war, fingen sie auf ein Zeichen insgesamt an, ihre Musik zu machen: der Esel schrie, der Hund bellte, die Katze miaute und der Hahn krähte; dann stürzten sie durch das Fenster in die Stube hinein, dass die Scheiben klirrten.",
+                                                          "start":  287.9,
+                                                          "end":  300.63
+                                                      },
+                                                      {
+                                                          "text":  "Die Räuber fuhren bei dem entsetzlichen Geschrei in die Höhe, meinten nicht anders, als ein Gespenst käme herein, und flohen in größter Furcht in den Wald hinaus.",
+                                                          "start":  300.63,
+                                                          "end":  310.78
+                                                      },
+                                                      {
+                                                          "text":  "Nun setzten sich die vier Gesellen an den Tisch, nahmen mit dem vorlieb, was übrig geblieben war, und aßen, als wenn sie vier Wochen hungern sollten.",
+                                                          "start":  310.78,
+                                                          "end":  319
+                                                      }
+                                                  ]
+                                              ]
+                     },
+                     {
+                         "id":  "ch4",
+                         "num":  4,
+                         "title":  "Die Nacht der Musikanten",
+                         "image":  "books/die-bremer-stadtmusikanten/images/de-ch4.jpg",
+                         "audio":  "books/die-bremer-stadtmusikanten/audio/full.mp3",
+                         "audioStart":  319,
+                         "audioEnd":  440.2,
+                         "audioDuration":  121.2,
+                         "paragraphs":  [
+                                            "Wie die vier Spielleute fertig waren, löschten sie das Licht aus und suchten sich eine Schlafstätte, jeder nach seiner Natur und Bequemlichkeit. Der Esel legte sich auf den Mist, der Hund hinter die Tür, die Katze auf den Herd bei die warme Asche, und der Hahn setzte sich auf den Hahnenbalken: und weil sie müde waren von ihrem langen Weg, schliefen sie auch bald ein.",
+                                            "Als Mitternacht vorbei war, und die Räuber von weitem sahen, dass kein Licht mehr im Haus brannte, auch alles ruhig schien, sprach der Hauptmann: „Wir hätten uns doch nicht sollen ins Bockshorn jagen lassen,“ und hieß einen hingehen und das Haus untersuchen.",
+                                            "Der Abgeschickte fand alles still, ging in die Küche, ein Licht anzuzünden, und weil er die glühenden, feurigen Augen der Katze für lebendige Kohlen ansah, hielt er ein Schwefelhölzchen daran, dass es Feuer fangen sollte.",
+                                            "Aber die Katze verstand keinen Spaß, sprang ihm ins Gesicht, spie und kratzte. Da erschrak er gewaltig, lief und wollte zur Hintertür hinaus, aber der Hund, der da lag, sprang auf und biss ihn ins Bein: und als er über den Hof an dem Miste vorbei rannte, gab ihm der Esel noch einen tüchtigen Schlag mit dem Hinterfuß; der Hahn aber, der vom Lärmen aus dem Schlaf geweckt und munter geworden war, rief vom Balken herab: „Kikeriki!“",
+                                            "Da lief der Räuber, was er konnte, zu seinem Hauptmann zurück und sprach: „Ach, in dem Haus sitzt eine gräuliche Hexe, die hat mich angehaucht und mit ihren langen Fingern mir das Gesicht zerkratzt: und vor der Tür steht ein Mann mit einem Messer, der hat mich ins Bein gestochen: und auf dem Hof liegt ein schwarzes Ungetüm, das hat mit einer Holzkeule auf mich losgeschlagen: und oben auf dem Dache, da sitzt der Richter, der rief: Bringt mir den Schelm her! Da machte ich, dass ich fortkam.“",
+                                            "Von nun an getrauten sich die Räuber nicht weiter in das Haus, den vier Bremer Musikanten gefiel's aber so wohl darin, dass sie nicht wieder heraus wollten. Und der das zuletzt erzählt hat, dem ist der Mund noch warm."
+                                        ],
+                         "sentences":  [
+                                           [
+                                               "Wie die vier Spielleute fertig waren, löschten sie das Licht aus und suchten sich eine Schlafstätte, jeder nach seiner Natur und Bequemlichkeit.",
+                                               "Der Esel legte sich auf den Mist, der Hund hinter die Tür, die Katze auf den Herd bei die warme Asche, und der Hahn setzte sich auf den Hahnenbalken: und weil sie müde waren von ihrem langen Weg, schliefen sie auch bald ein."
+                                           ],
+                                           [
+                                               "Als Mitternacht vorbei war, und die Räuber von weitem sahen, dass kein Licht mehr im Haus brannte, auch alles ruhig schien, sprach der Hauptmann: „Wir hätten uns doch nicht sollen ins Bockshorn jagen lassen,“ und hieß einen hingehen und das Haus untersuchen."
+                                           ],
+                                           [
+                                               "Der Abgeschickte fand alles still, ging in die Küche, ein Licht anzuzünden, und weil er die glühenden, feurigen Augen der Katze für lebendige Kohlen ansah, hielt er ein Schwefelhölzchen daran, dass es Feuer fangen sollte."
+                                           ],
+                                           [
+                                               "Aber die Katze verstand keinen Spaß, sprang ihm ins Gesicht, spie und kratzte.",
+                                               "Da erschrak er gewaltig, lief und wollte zur Hintertür hinaus, aber der Hund, der da lag, sprang auf und biss ihn ins Bein: und als er über den Hof an dem Miste vorbei rannte, gab ihm der Esel noch einen tüchtigen Schlag mit dem Hinterfuß; der Hahn aber, der vom Lärmen aus dem Schlaf geweckt und munter geworden war, rief vom Balken herab: „Kikeriki!“"
+                                           ],
+                                           [
+                                               "Da lief der Räuber, was er konnte, zu seinem Hauptmann zurück und sprach: „Ach, in dem Haus sitzt eine gräuliche Hexe, die hat mich angehaucht und mit ihren langen Fingern mir das Gesicht zerkratzt: und vor der Tür steht ein Mann mit einem Messer, der hat mich ins Bein gestochen: und auf dem Hof liegt ein schwarzes Ungetüm, das hat mit einer Holzkeule auf mich losgeschlagen: und oben auf dem Dache, da sitzt der Richter, der rief: Bringt mir den Schelm her!",
+                                               "Da machte ich, dass ich fortkam.“"
+                                           ],
+                                           [
+                                               "Von nun an getrauten sich die Räuber nicht weiter in das Haus, den vier Bremer Musikanten gefiel's aber so wohl darin, dass sie nicht wieder heraus wollten.",
+                                               "Und der das zuletzt erzählt hat, dem ist der Mund noch warm."
+                                           ]
+                                       ],
+                         "glossary":  [
+                                          [
+                                              "Spielleute",
+                                              "Musiker (altes Wort)",
+                                              "musiciens, ménestrels"
+                                          ],
+                                          [
+                                              "Schlafstätte",
+                                              "Platz zum Schlafen",
+                                              "couchette, endroit où dormir"
+                                          ],
+                                          [
+                                              "Asche",
+                                              "grauer Staub nach einem Feuer",
+                                              "cendres"
+                                          ],
+                                          [
+                                              "Hahnenbalken",
+                                              "hoher Holzbalken unter dem Dach",
+                                              "poutre tout en haut"
+                                          ],
+                                          [
+                                              "Hauptmann",
+                                              "Anführer der Räuber",
+                                              "capitaine / chef"
+                                          ],
+                                          [
+                                              "ins Bockshorn jagen",
+                                              "unnötig Angst machen",
+                                              "se laisser intimider"
+                                          ],
+                                          [
+                                              "glühenden",
+                                              "leuchtend rot und heiß",
+                                              "brillants / incandescentes"
+                                          ],
+                                          [
+                                              "Schwefelhölzchen",
+                                              "kleines Holz für Feuer (Streichholz)",
+                                              "allumette"
+                                          ],
+                                          [
+                                              "kratzte",
+                                              "verletzte mit den Krallen",
+                                              "griffa"
+                                          ],
+                                          [
+                                              "tüchtigen Schlag",
+                                              "sehr starken Tritt",
+                                              "ruade vigoureuse / bon coup"
+                                          ],
+                                          [
+                                              "gräuliche Hexe",
+                                              "schreckliche alte Zauberfrau",
+                                              "horrible sorcière"
+                                          ],
+                                          [
+                                              "Ungetüm",
+                                              "großes, dunkles Monster",
+                                              "monstre, créature énorme"
+                                          ],
+                                          [
+                                              "Holzkeule",
+                                              "schwerer Stock aus Holz",
+                                              "massue en bois"
+                                          ],
+                                          [
+                                              "Richter",
+                                              "Mann im Gericht",
+                                              "juge"
+                                          ],
+                                          [
+                                              "Schelm",
+                                              "Dieb, böser Kerl",
+                                              "coquin, vaurien"
+                                          ]
+                                      ],
+                         "safetyRecap":  "Après minuit, un brigand envoyé en éclaireur prend les yeux brillants du chat pour des braises. Le chat le griffe, le chien le mord, l'âne lui donne un coup de sabot et le coq crie « Kikeriki ! » (ce que le brigand terrorisé entend comme « Bringt mir den Schelm her ! »). Les brigands n'osent plus jamais revenir et nos quatre amis gardent la maison !",
+                         "cultureNote":  "La toute dernière phrase — « Und der das zuletzt erzählt hat, dem ist der Mund noch warm » (« Et celui qui l'a racontée en dernier en a encore la bouche toute chaude ») — est une formule traditionnelle de conteur allemand pour montrer que l'histoire vient tout juste de vivre.",
+                         "cliffhanger":  "Fin du conte ! Découvre tes cartes-pépites en allemand et d'autres lectures à emprunter au CDI.",
+                         "challenge":  {
+                                           "type":  "quiz",
+                                           "title":  "Qui a fait quoi dans la nuit noire ?",
+                                           "questions":  [
+                                                             {
+                                                                 "q":  "Avec quoi le brigand confond-il les yeux brillants de la chatte dans la cuisine ?",
+                                                                 "options":  [
+                                                                                 "Avec deux pièces d'or sur la table",
+                                                                                 "Avec des braises encore chaudes pour allumer son allumette",
+                                                                                 "Avec deux fenêtres éclairées par la lune"
+                                                                             ],
+                                                                 "correct":  1
+                                                             },
+                                                             {
+                                                                 "q":  "Dans le récit paniqué du brigand, qui est « der Mann mit einem Messer » devant la porte ?",
+                                                                 "options":  [
+                                                                                 "Le chien qui l'a mordu à la jambe",
+                                                                                 "Le coq qui a sauté du toit",
+                                                                                 "Un autre brigand caché dehors"
+                                                                             ],
+                                                                 "correct":  0
+                                                             },
+                                                             {
+                                                                 "q":  "Que croit-il entendre quand le coq crie « Kikeriki ! » depuis la poutre ?",
+                                                                 "options":  [
+                                                                                 "« Gute Nacht, Musikanten! »",
+                                                                                 "« Bringt mir den Schelm her! » (Amenez-moi ce gredin !)",
+                                                                                 "« Die Polizei kommt gleich! »"
+                                                                             ],
+                                                                 "correct":  1
+                                                             },
+                                                             {
+                                                                 "q":  "Comment se termine le conte pour les quatre musiciens de Brême ?",
+                                                                 "options":  [
+                                                                                 "Ils repartent le lendemain jusqu'à Brême",
+                                                                                 "Les brigands reviennent avec la police",
+                                                                                 "Ils s'y plaisent tellement qu'ils restent vivre dans la maison"
+                                                                             ],
+                                                                 "correct":  2
+                                                             }
+                                                         ]
+                                       },
+                         "syncedParagraphs":  [
+                                                  [
+                                                      {
+                                                          "text":  "Wie die vier Spielleute fertig waren, löschten sie das Licht aus und suchten sich eine Schlafstätte, jeder nach seiner Natur und Bequemlichkeit.",
+                                                          "start":  319,
+                                                          "end":  327.88
+                                                      },
+                                                      {
+                                                          "text":  "Der Esel legte sich auf den Mist, der Hund hinter die Tür, die Katze auf den Herd bei die warme Asche, und der Hahn setzte sich auf den Hahnenbalken: und weil sie müde waren von ihrem langen Weg, schliefen sie auch bald ein.",
+                                                          "start":  327.88,
+                                                          "end":  341.55
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Als Mitternacht vorbei war, und die Räuber von weitem sahen, dass kein Licht mehr im Haus brannte, auch alles ruhig schien, sprach der Hauptmann: „Wir hätten uns doch nicht sollen ins Bockshorn jagen lassen,“ und hieß einen hingehen und das Haus untersuchen.",
+                                                          "start":  341.55,
+                                                          "end":  356.86
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Der Abgeschickte fand alles still, ging in die Küche, ein Licht anzuzünden, und weil er die glühenden, feurigen Augen der Katze für lebendige Kohlen ansah, hielt er ein Schwefelhölzchen daran, dass es Feuer fangen sollte.",
+                                                          "start":  356.86,
+                                                          "end":  370.09
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Aber die Katze verstand keinen Spaß, sprang ihm ins Gesicht, spie und kratzte.",
+                                                          "start":  370.09,
+                                                          "end":  374.57
+                                                      },
+                                                      {
+                                                          "text":  "Da erschrak er gewaltig, lief und wollte zur Hintertür hinaus, aber der Hund, der da lag, sprang auf und biss ihn ins Bein: und als er über den Hof an dem Miste vorbei rannte, gab ihm der Esel noch einen tüchtigen Schlag mit dem Hinterfuß; der Hahn aber, der vom Lärmen aus dem Schlaf geweckt und munter geworden war, rief vom Balken herab: „Kikeriki!“",
+                                                          "start":  374.57,
+                                                          "end":  395.64
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Da lief der Räuber, was er konnte, zu seinem Hauptmann zurück und sprach: „Ach, in dem Haus sitzt eine gräuliche Hexe, die hat mich angehaucht und mit ihren langen Fingern mir das Gesicht zerkratzt: und vor der Tür steht ein Mann mit einem Messer, der hat mich ins Bein gestochen: und auf dem Hof liegt ein schwarzes Ungetüm, das hat mit einer Holzkeule auf mich losgeschlagen: und oben auf dem Dache, da sitzt der Richter, der rief: Bringt mir den Schelm her!",
+                                                          "start":  395.64,
+                                                          "end":  422.92
+                                                      },
+                                                      {
+                                                          "text":  "Da machte ich, dass ich fortkam.“",
+                                                          "start":  422.92,
+                                                          "end":  426.28
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Von nun an getrauten sich die Räuber nicht weiter in das Haus, den vier Bremer Musikanten gefiel's aber so wohl darin, dass sie nicht wieder heraus wollten.",
+                                                          "start":  426.28,
+                                                          "end":  435.96
+                                                      },
+                                                      {
+                                                          "text":  "Und der das zuletzt erzählt hat, dem ist der Mund noch warm.",
+                                                          "start":  435.96,
+                                                          "end":  440.2
+                                                      }
+                                                  ]
+                                              ]
+                     }
+                 ],
+    "cards":  [
+                  {
+                      "word":  "Reißaus nehmen",
+                      "quote":  "„…da hab ich Reißaus genommen.“",
+                      "syn":  "= schnell weglaufen",
+                      "fr":  "prendre la fuite, détaler"
+                  },
+                  {
+                      "word":  "wie drei Tage Regenwetter",
+                      "quote":  "„…machte ein Gesicht wie drei Tage Regenwetter.“",
+                      "syn":  "= sehr traurig und unglücklich",
+                      "fr":  "faire une tête de six pieds de long"
+                  },
+                  {
+                      "word":  "durch Mark und Bein",
+                      "quote":  "„Du schreist einem durch Mark und Bein.“",
+                      "syn":  "= extrem laut und scharf",
+                      "fr":  "à vous glacer jusqu'aux os"
+                  },
+                  {
+                      "word":  "ratschlagen",
+                      "quote":  "„Da ratschlagten die Tiere…“",
+                      "syn":  "= zusammen einen Plan suchen",
+                      "fr":  "tenir conseil, se concerter"
+                  },
+                  {
+                      "word":  "ins Bockshorn jagen",
+                      "quote":  "„Wir hätten uns doch nicht sollen ins Bockshorn jagen lassen.“",
+                      "syn":  "= sich unnötig Angst machen lassen",
+                      "fr":  "se laisser intimider"
+                  },
+                  {
+                      "word":  "das Ungetüm",
+                      "quote":  "„…liegt ein schwarzes Ungetüm…“",
+                      "syn":  "= großes, dunkles Monster",
+                      "fr":  "le monstre, la créature effrayante"
+                  }
+              ],
+    "cdiPicks":  [
+                     {
+                         "title":  "Kinder- und Hausmärchen (Auswahl)",
+                         "author":  "Brüder Grimm",
+                         "level":  "A2",
+                         "why":  "D'autres contes courts et célèbres (Rotkäppchen, Der Wolf und die sieben jungen Geißlein) avec le même vocabulaire accessible."
+                     },
+                     {
+                         "title":  "Emil und die Detektive",
+                         "author":  "Erich Kästner",
+                         "level":  "A2+ / B1",
+                         "why":  "Un classique incontournable plein d'humour : un jeune garçon et une bande d'enfants traquent un voleur à travers Berlin."
+                     },
+                     {
+                         "title":  "Rico, Oskar und die Tieferschatten",
+                         "author":  "Andreas Steinhöfel",
+                         "level":  "B1",
+                         "why":  "Un roman policier drôle et touchant dans le Berlin d'aujourd'hui, très apprécié au collège et au lycée."
+                     }
+                 ]
+}

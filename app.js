@@ -9,9 +9,11 @@
     dys: false,
     hints: true,
     follow: true,
+    glossMode: 'vo', // 'vo' (simple original-language gloss) | 'fr' (French translation)
+    langFilter: 'all', // 'all' | 'en' | 'es' | 'de'
     filter: 'all',
     progress: {},   // { [bookId]: { chapterIndex: 0, maxVisited: 0, finished: false } }
-    vocab: [],      // [{ word, syn, bookTitle }]
+    vocab: [],      // [{ word, syn, fr, bookTitle, lang }]
   };
 
   let state = (() => {
@@ -31,13 +33,21 @@
   let currentBook = null;
   let currentIdx = 0; // 0..chapters.length-1, or chapters.length = Epilogue
 
-  // Audio preloading & follow-along sync state
+  // Audio preloading & follow-along sync state (MP3 + Web Speech API TTS)
   const audioBlobUrlCache = new Map();
   let audioLoadToken = 0;
   let audioLoadingPromise = null;
+  let audioSegStart = 0;
+  let audioSegEnd = null;
+  let currentAudioUrl = null;
   let sentenceEls = [];
   let activeSentenceEl = null;
   let syncRafId = null;
+
+  let ttsMode = false;
+  let ttsPlaying = false;
+  let ttsIndex = 0;
+  let ttsSpeakToken = 0;
 
   // ---------------- DOM REFS ----------------
   const $ = (s) => document.querySelector(s);
@@ -62,11 +72,28 @@
   const vocabList = $('#vocab-list');
   const vocabBadge = $('#vocab-count-badge');
 
+  // ---------------- GLOSS MODE HELPERS ----------------
+  function formatGlossText(mode, syn, fr) {
+    if (mode === 'fr') return `→ ${fr || syn}`;
+    return `= ${syn}`;
+  }
+
+  function refreshVisibleGlosses() {
+    if (!readerMain) return;
+    readerMain.querySelectorAll('.gl-word').forEach((el) => {
+      const synEl = el.nextElementSibling;
+      if (!synEl || !synEl.classList.contains('gl-syn')) return;
+      synEl.dataset.mode = state.glossMode;
+      synEl.textContent = formatGlossText(state.glossMode, el.dataset.syn, el.dataset.fr);
+    });
+  }
+
   // ---------------- APPLY COMFORT SETTINGS ----------------
   function applySettings() {
     document.documentElement.setAttribute('data-theme', state.theme);
     document.documentElement.setAttribute('data-dys', String(!!state.dys));
     document.documentElement.setAttribute('data-hints', String(!!state.hints));
+    document.documentElement.setAttribute('data-gloss-mode', state.glossMode || 'vo');
     document.documentElement.style.setProperty('--reader-scale', String(state.scale));
     $('#font-size-readout').textContent = `${Math.round(state.scale * 100)}%`;
     $('#toggle-dys').checked = !!state.dys;
@@ -74,11 +101,27 @@
     document.querySelectorAll('.theme-swatch').forEach((b) => {
       b.classList.toggle('active', b.dataset.setTheme === state.theme);
     });
+    document.querySelectorAll('[data-gloss-mode]').forEach((b) => {
+      const active = b.dataset.glossMode === state.glossMode;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    document.querySelectorAll('.lang-filter-btn').forEach((b) => {
+      const active = b.dataset.langFilter === state.langFilter;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-selected', String(active));
+    });
+    document.querySelectorAll('.filter-btn').forEach((b) => {
+      const active = b.dataset.filter === state.filter;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-selected', String(active));
+    });
     if (audFollow) {
       audFollow.classList.toggle('active', !!state.follow);
       audFollow.setAttribute('aria-pressed', String(!!state.follow));
     }
     vocabBadge.textContent = String(state.vocab.length);
+    refreshVisibleGlosses();
   }
 
   // ---------------- DATA LOADING (HTTP fetch with offline JS bundle fallback) ----------------
@@ -108,17 +151,41 @@
 
   // ---------------- LIBRARY VIEW ----------------
   function renderShelf() {
-    const items = catalog.filter((b) => state.filter === 'all' || b.levelGroup === state.filter);
+    const items = catalog.filter((b) => {
+      const langOk = state.langFilter === 'all' || (b.lang || 'en') === state.langFilter;
+      const lvlOk = state.filter === 'all' || b.levelGroup === state.filter;
+      return langOk && lvlOk;
+    });
+
+    if (!items.length) {
+      shelfGrid.innerHTML = `
+        <div class="empty-shelf">
+          <p>Aucun livre ne correspond à cette combinaison langue + niveau pour le moment.</p>
+          <button type="button" class="btn-check" id="btn-reset-filters">Afficher tous les livres</button>
+        </div>`;
+      $('#btn-reset-filters').addEventListener('click', () => {
+        state.langFilter = 'all';
+        state.filter = 'all';
+        saveState();
+        applySettings();
+        renderShelf();
+      });
+      return;
+    }
+
     shelfGrid.innerHTML = items.map((b) => {
       const pr = state.progress[b.id] || { chapterIndex: 0, maxVisited: 0, finished: false };
       const totalSteps = b.chaptersCount;
       const pct = pr.finished ? 100 : Math.min(95, Math.round((pr.maxVisited / totalSteps) * 100));
-      const cta = pr.finished ? 'Relire la nouvelle' : pr.maxVisited > 0 ? `Reprendre (Ch. ${Math.min(pr.chapterIndex + 1, totalSteps)})` : 'Commencer la lecture';
+      const cta = pr.finished ? 'Relire le texte' : pr.maxVisited > 0 ? `Reprendre (Ch. ${Math.min(pr.chapterIndex + 1, totalSteps)})` : 'Commencer la lecture';
+      const langCode = (b.lang || 'en').toUpperCase();
+      const langLabel = b.langLabel || 'Anglais';
       return `
         <article class="book-card">
           <div class="book-cover-wrap">
             <img src="${b.cover}" alt="Couverture de ${esc(b.title)}" loading="lazy">
             <div class="book-badges">
+              <span class="book-tag book-tag-lang">${esc(langCode)} · ${esc(langLabel)}</span>
               <span class="book-tag">${esc(b.levelTag)}</span>
               <span class="book-tag book-tag-audio">${esc(b.audioBadge)}</span>
               ${pr.finished ? '<span class="book-tag book-tag-done">✓ Lu</span>' : ''}
@@ -164,9 +231,11 @@
 
   function closeReader() {
     stopSyncLoop();
+    stopTts();
     audioEl.pause();
     audioDock.hidden = true;
     settingsPop.hidden = true;
+    btnSettings.setAttribute('aria-expanded', 'false');
     viewReader.hidden = true;
     viewLib.hidden = false;
     renderShelf();
@@ -185,26 +254,31 @@
     let work = text;
     const tokens = [];
     const sorted = [...glossary].sort((a, b) => b[0].length - a[0].length);
-    for (const [phrase, syn] of sorted) {
+    for (const entry of sorted) {
+      const phrase = entry[0];
+      const syn = entry[1];
+      const fr = entry[2] || syn;
       if (usedPhrases && usedPhrases.has(phrase)) continue;
       const re = new RegExp(phrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
       const m = re.exec(work);
       if (m) {
         if (usedPhrases) usedPhrases.add(phrase);
         const idx = tokens.length;
-        tokens.push({ word: m[0], syn });
+        tokens.push({ word: m[0], syn, fr });
         work = work.slice(0, m.index) + `\u0000GL${idx}\u0000` + work.slice(m.index + m[0].length);
       }
     }
     let html = esc(work);
+    const mode = state.glossMode || 'vo';
     tokens.forEach((t, i) => {
-      const markup = `<span class="gl-word" role="button" tabindex="0" data-word="${esc(t.word)}" data-syn="${esc(t.syn)}">${esc(t.word)}</span><span class="gl-syn">= ${esc(t.syn)}</span>`;
+      const label = formatGlossText(mode, t.syn, t.fr);
+      const markup = `<span class="gl-word" role="button" tabindex="0" data-word="${esc(t.word)}" data-syn="${esc(t.syn)}" data-fr="${esc(t.fr)}">${esc(t.word)}</span><span class="gl-syn" role="button" tabindex="0" data-mode="${esc(mode)}" title="Cliquer pour basculer VO simple / Français">${esc(label)}</span>`;
       html = html.replace(`\u0000GL${i}\u0000`, markup);
     });
     return html;
   }
 
-  function renderParagraph(rawText, syncedSents, glossary) {
+  function renderParagraph(rawText, syncedSents, glossary, ttsSents, ttsCounter) {
     const used = new Set();
     if (Array.isArray(syncedSents) && syncedSents.length) {
       const inner = syncedSents
@@ -212,22 +286,36 @@
         .join(' ');
       return `<p>${inner}</p>`;
     }
+    if (Array.isArray(ttsSents) && ttsSents.length) {
+      const inner = ttsSents
+        .map((sText) => `<span class="sent" data-sent-idx="${ttsCounter.idx++}">${glossifyInline(sText, glossary, used)}</span>`)
+        .join(' ');
+      return `<p>${inner}</p>`;
+    }
     return `<p>${glossifyInline(rawText, glossary, used)}</p>`;
   }
 
-  function recordVocab(word, syn) {
+  function recordVocab(word, syn, fr) {
     if (!currentBook) return;
-    const exists = state.vocab.some((v) => v.word.toLowerCase() === word.toLowerCase());
-    if (!exists) {
-      state.vocab.unshift({ word, syn, bookTitle: currentBook.title });
+    const lang = currentBook.lang || 'en';
+    const frVal = fr || syn;
+    const existing = state.vocab.find(
+      (v) => v.word.toLowerCase() === word.toLowerCase() && (v.lang || 'en') === lang
+    );
+    if (!existing) {
+      state.vocab.unshift({ word, syn, fr: frVal, bookTitle: currentBook.title, lang });
       saveState();
       vocabBadge.textContent = String(state.vocab.length);
+    } else if (!existing.fr && frVal) {
+      existing.fr = frVal;
+      saveState();
     }
   }
 
   // ---------------- RENDER CHAPTER OR EPILOGUE ----------------
   function renderChapter(idx) {
     stopSyncLoop();
+    stopTts();
     activeSentenceEl = null;
     sentenceEls = [];
 
@@ -253,12 +341,28 @@
     }
 
     const ch = currentBook.chapters[idx];
+    const ttsCounter = { idx: 0 };
     const bodyHtml = ch.paragraphs
-      .map((p, i) => renderParagraph(p, ch.syncedParagraphs && ch.syncedParagraphs[i], ch.glossary))
+      .map((p, i) => renderParagraph(
+        p,
+        ch.syncedParagraphs && ch.syncedParagraphs[i],
+        ch.glossary,
+        ch.sentences && ch.sentences[i],
+        ttsCounter
+      ))
       .join('');
     const noteHtml = ch.noteParagraphs
       ? `<div class="story-note-box">${ch.noteParagraphs.map((p, i) => renderParagraph(p, ch.syncedNoteParagraphs && ch.syncedNoteParagraphs[i], ch.glossary)).join('')}</div>`
       : '';
+
+    const lang = currentBook.lang || 'en';
+    const langSimpleName = lang === 'es' ? 'espagnol' : lang === 'de' ? 'allemand' : 'anglais';
+    const safetyPrompt = lang === 'es'
+      ? '¿Necesitas ayuda? · Résumé express (FR) — optionnel'
+      : lang === 'de'
+        ? 'Brauchst du Hilfe? · Résumé express (FR) — optionnel'
+        : 'Need a safety net? · Résumé express (FR) — optionnel';
+    const audioDesc = ch.audio ? 'la voix humaine exactement à cet endroit' : 'la lecture audio à partir de cette phrase';
 
     readerMain.innerHTML = `
       <div class="chapter-eyebrow">${esc(currentBook.title)} · Chapitre ${ch.num} sur ${total}</div>
@@ -266,12 +370,12 @@
       <figure class="chapter-figure">
         <img src="${ch.image}" alt="Illustration du chapitre ${ch.num} : ${esc(ch.title)}">
       </figure>
-      ${idx === 0 ? `<div class="reader-tip-strip"><strong>Astuce lecture :</strong> clique sur un mot souligné pour son synonyme en anglais simple, ou <strong>clique sur une phrase</strong> pour écouter la voix humaine exactement à cet endroit (surlignage synchronisé).</div>` : ''}
+      ${idx === 0 ? `<div class="reader-tip-strip"><strong>Astuce lecture :</strong> clique sur un mot souligné pour son aide (<strong>VO</strong> en ${langSimpleName} simple ou <strong>FR</strong> en français, réglable en haut ou en cliquant sur la bulle), ou <strong>clique sur une phrase</strong> pour lancer ${audioDesc}.</div>` : ''}
       <article class="story-paper${currentBook.isPoem ? ' poem' : ''}">${bodyHtml}${noteHtml}</article>
 
       <div class="safety-stack">
         <details class="safety-acc">
-          <summary>Need a safety net? · Résumé express (FR) — optionnel</summary>
+          <summary>${safetyPrompt}</summary>
           <div class="acc-body">${esc(ch.safetyRecap)}</div>
         </details>
         <details class="safety-acc">
@@ -283,25 +387,46 @@
       <div id="challenge-mount"></div>
 
       <div class="next-chapter-card">
-        <p class="next-cliff">${esc(ch.cliffhanger || 'Fin de la nouvelle ! Découvre tes cartes-pépites et tes prochaines lectures au CDI.')}</p>
+        <p class="next-cliff">${esc(ch.cliffhanger || 'Fin de la lecture ! Découvre tes cartes-pépites et tes prochaines lectures au CDI.')}</p>
         <button id="btn-next-step" class="next-btn" type="button">
           ${idx < total - 1 ? `Ouvrir le Chapitre ${ch.num + 1} →` : `Ouvrir l'Épilogue &amp; les Pépites VO →`}
         </button>
       </div>
     `;
 
-    // Bind click-to-reveal inline English synonyms (stopPropagation so it never jumps audio)
+    // Bind click-to-reveal inline glosses (stopPropagation so it never jumps audio)
     readerMain.querySelectorAll('.gl-word').forEach((el) => {
       const toggle = (e) => {
         if (e) e.stopPropagation();
         if (!state.hints) return;
         const nowOpen = el.classList.toggle('open');
-        if (nowOpen) recordVocab(el.dataset.word, el.dataset.syn);
+        if (nowOpen) {
+          const synEl = el.nextElementSibling;
+          if (synEl && synEl.classList.contains('gl-syn')) {
+            synEl.dataset.mode = state.glossMode;
+            synEl.textContent = formatGlossText(state.glossMode, el.dataset.syn, el.dataset.fr);
+          }
+          recordVocab(el.dataset.word, el.dataset.syn, el.dataset.fr);
+        }
       };
       el.addEventListener('click', toggle);
       el.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(e); }
       });
+
+      const synEl = el.nextElementSibling;
+      if (synEl && synEl.classList.contains('gl-syn')) {
+        const flipPill = (e) => {
+          if (e) e.stopPropagation();
+          const nextMode = synEl.dataset.mode === 'fr' ? 'vo' : 'fr';
+          synEl.dataset.mode = nextMode;
+          synEl.textContent = formatGlossText(nextMode, el.dataset.syn, el.dataset.fr);
+        };
+        synEl.addEventListener('click', flipPill);
+        synEl.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flipPill(e); }
+        });
+      }
     });
 
     // Bind click-any-sentence to jump audio directly to that sentence
@@ -310,6 +435,11 @@
       sentEl.addEventListener('click', (e) => {
         if (e.target.closest('.gl-word, .gl-syn')) return;
         if (window.getSelection && window.getSelection().toString().trim()) return;
+        if (ttsMode) {
+          const sentIdx = Number(sentEl.dataset.sentIdx);
+          if (Number.isFinite(sentIdx)) jumpToTtsSentence(sentIdx, true);
+          return;
+        }
         const start = Number(sentEl.dataset.start);
         if (!Number.isFinite(start)) return;
         jumpToTime(start, true);
@@ -321,12 +451,26 @@
 
     $('#btn-next-step').addEventListener('click', () => renderChapter(idx + 1));
 
-    // Setup Sticky Audio Dock with full-memory Blob preloading (zero skipping)
+    // Setup Sticky Audio Dock: MP3 Blob preload OR built-in Web Speech API TTS
     if (ch.audio) {
+      ttsMode = false;
       audBadge.textContent = currentBook.audioBadge;
+      audSeek.min = '0';
+      audSeek.max = '100';
+      audSeek.step = '0.1';
       audioDock.hidden = false;
-      loadChapterAudio(ch.audio, ch.audioDuration);
+      loadChapterAudio(
+        ch.audio,
+        ch.audioDuration,
+        Number.isFinite(ch.audioStart) ? ch.audioStart : 0,
+        Number.isFinite(ch.audioEnd) ? ch.audioEnd : null
+      );
+    } else if (currentBook.ttsLang && sentenceEls.length && 'speechSynthesis' in window) {
+      audioEl.pause();
+      audioLoadToken++;
+      initTtsChapter();
     } else {
+      ttsMode = false;
       audioEl.pause();
       audioDock.hidden = true;
     }
@@ -375,7 +519,6 @@
           b.addEventListener('click', () => {
             const idx = Number(b.dataset.slot);
             if (selectedWord) {
-              // Remove selectedWord from any other slot first
               const prev = slots.indexOf(selectedWord);
               if (prev !== -1) slots[prev] = '';
               slots[idx] = selectedWord;
@@ -428,17 +571,17 @@
           if (scores.size === chg.questions.length) {
             const sum = [...scores.values()].reduce((a, b) => a + b, 0);
             mount.querySelector('#quiz-fb').textContent = sum === chg.questions.length
-              ? `✓ ${sum}/${chg.questions.length} — Tout bon, cap sur le chapitre suivant !`
+              ? `✓ ${sum}/${chg.questions.length} — Tout bon, cap sur la suite !`
               : `${sum}/${chg.questions.length} — Réessaie les réponses en rouge !`;
           }
         });
       });
     } else if (chg.type === 'spot') {
       const tokens = chg.text.split(/(\s+)/).map((tok) => {
-        const m = /^(\*?)([A-Za-z’'-]+)(\*?)([.,!?:;”"]*)$/.exec(tok);
+        const m = /^([«„“¡¿"'(]*)(\*?)([\p{L}’'-]+)(\*?)([.,!?:;”"»')]*)$/u.exec(tok);
         if (!m) return { raw: tok, clickable: false };
-        const isTarget = m[1] === '*' && m[3] === '*';
-        return { word: m[2], punct: m[4], isTarget, clickable: true };
+        const isTarget = m[2] === '*' && m[4] === '*';
+        return { lead: m[1], word: m[3], punct: m[5], isTarget, clickable: true };
       });
       mount.innerHTML = `
         <div class="challenge-card">
@@ -447,7 +590,7 @@
           <p class="challenge-prompt">${esc(chg.prompt)}</p>
           <div class="spot-box">
             ${tokens.map((t, i) => t.clickable
-              ? `<span class="spot-tok" data-ti="${i}">${esc(t.word)}</span>${esc(t.punct)}`
+              ? `${esc(t.lead)}<span class="spot-tok" data-ti="${i}">${esc(t.word)}</span>${esc(t.punct)}`
               : esc(t.raw)).join('')}
           </div>
           <div class="challenge-actions">
@@ -492,7 +635,7 @@
   // ---------------- EPILOGUE VIEW ----------------
   function renderEpilogue() {
     readerMain.innerHTML = `
-      <div class="chapter-eyebrow">Bravo ! Nouvelle terminée (${currentBook.wordCount} mots en VO)</div>
+      <div class="chapter-eyebrow">Bravo ! Lecture terminée (${currentBook.wordCount} mots en VO)</div>
       <h2 class="chapter-heading">Pépites de ${esc(currentBook.author)} &amp; Suite au CDI</h2>
       <p class="challenge-prompt">Clique sur chaque carte pour la retourner et fixer les meilleures expressions du livre :</p>
 
@@ -524,7 +667,7 @@
       </div>
 
       <div class="next-chapter-card">
-        <p class="next-cliff">Ta lecture est enregistrée sur ton appareil. Prêt pour une autre nouvelle de l'étagère ?</p>
+        <p class="next-cliff">Ta lecture est enregistrée sur ton appareil. Prêt pour un autre texte de l'étagère ?</p>
         <button id="btn-back-shelf-end" class="next-btn" type="button">← Retour à la bibliothèque</button>
       </div>
     `;
@@ -537,7 +680,7 @@
     $('#btn-back-shelf-end').addEventListener('click', closeReader);
   }
 
-  // ---------------- AUDIO DOCK, BLOB PRELOADER & FOLLOW-ALONG SYNC ----------------
+  // ---------------- AUDIO DOCK: BLOB MP3 + WEB SPEECH API TTS ----------------
   const speeds = [1, 1.15, 0.85];
   let speedIdx = 0;
 
@@ -545,6 +688,129 @@
     if (!Number.isFinite(sec)) return '0:00';
     const m = Math.floor(sec / 60), s = Math.floor(sec % 60);
     return `${m}:${String(s).padStart(2, '0')}`;
+  }
+
+  function setActiveSentenceEl(el, forceScroll) {
+    if (el !== activeSentenceEl) {
+      if (activeSentenceEl) activeSentenceEl.classList.remove('sent-active');
+      activeSentenceEl = el;
+      if (activeSentenceEl) {
+        activeSentenceEl.classList.add('sent-active');
+        if (state.follow || forceScroll) {
+          const rect = activeSentenceEl.getBoundingClientRect();
+          const vh = window.innerHeight || 800;
+          if (rect.top < vh * 0.2 || rect.bottom > vh * 0.72) {
+            activeSentenceEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }
+      }
+    }
+  }
+
+  function extractSentenceText(sentEl) {
+    const clone = sentEl.cloneNode(true);
+    clone.querySelectorAll('.gl-syn').forEach((n) => n.remove());
+    return clone.textContent.replace(/\s+/g, ' ').trim();
+  }
+
+  function pickTtsVoice(lang) {
+    if (!('speechSynthesis' in window)) return null;
+    const voices = window.speechSynthesis.getVoices() || [];
+    if (!voices.length) return null;
+    const exact = voices.find((v) => v.lang && v.lang.toLowerCase() === lang.toLowerCase());
+    if (exact) return exact;
+    const prefix = lang.split('-')[0].toLowerCase();
+    return voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(prefix)) || null;
+  }
+
+  function updateTtsDockUi() {
+    const total = sentenceEls.length;
+    audSeek.value = String(Math.min(ttsIndex, Math.max(0, total - 1)));
+    audTime.textContent = total ? `Phrase ${ttsIndex + 1} / ${total}` : '0 / 0';
+    audPlay.textContent = ttsPlaying ? '❚❚' : '▶';
+  }
+
+  function stopTts() {
+    ttsSpeakToken++;
+    ttsPlaying = false;
+    if ('speechSynthesis' in window) {
+      try { window.speechSynthesis.cancel(); } catch {}
+    }
+    if (ttsMode) updateTtsDockUi();
+  }
+
+  function initTtsChapter() {
+    ttsMode = true;
+    ttsPlaying = false;
+    ttsIndex = 0;
+    audBadge.textContent = currentBook.audioBadge;
+    audSeek.min = '0';
+    audSeek.max = String(Math.max(0, sentenceEls.length - 1));
+    audSeek.step = '1';
+    audioDock.hidden = false;
+    updateTtsDockUi();
+  }
+
+  function speakTtsFrom(idx) {
+    if (!ttsMode || !sentenceEls.length || !('speechSynthesis' in window)) return;
+    ttsSpeakToken++;
+    const myToken = ttsSpeakToken;
+    try { window.speechSynthesis.cancel(); } catch {}
+
+    ttsIndex = Math.max(0, Math.min(idx, sentenceEls.length - 1));
+    ttsPlaying = true;
+    setActiveSentenceEl(sentenceEls[ttsIndex], true);
+    updateTtsDockUi();
+
+    const speakNext = (curIdx) => {
+      if (myToken !== ttsSpeakToken || !ttsPlaying) return;
+      if (curIdx >= sentenceEls.length) {
+        ttsPlaying = false;
+        ttsIndex = 0;
+        setActiveSentenceEl(null, false);
+        updateTtsDockUi();
+        return;
+      }
+      ttsIndex = curIdx;
+      setActiveSentenceEl(sentenceEls[curIdx], false);
+      updateTtsDockUi();
+
+      const text = extractSentenceText(sentenceEls[curIdx]);
+      const utt = new SpeechSynthesisUtterance(text);
+      utt.lang = currentBook.ttsLang;
+      const voice = pickTtsVoice(currentBook.ttsLang);
+      if (voice) utt.voice = voice;
+      utt.rate = speeds[speedIdx];
+      utt.onend = () => {
+        if (myToken !== ttsSpeakToken || !ttsPlaying) return;
+        speakNext(curIdx + 1);
+      };
+      utt.onerror = () => {
+        if (myToken !== ttsSpeakToken) return;
+        ttsPlaying = false;
+        updateTtsDockUi();
+      };
+      window.speechSynthesis.speak(utt);
+    };
+
+    speakNext(ttsIndex);
+  }
+
+  function jumpToTtsSentence(idx, autoPlay) {
+    if (!ttsMode || !sentenceEls.length) return;
+    ttsIndex = Math.max(0, Math.min(idx, sentenceEls.length - 1));
+    setActiveSentenceEl(sentenceEls[ttsIndex], true);
+    updateTtsDockUi();
+    if (autoPlay || ttsPlaying) speakTtsFrom(ttsIndex);
+  }
+
+  function getAudioBounds() {
+    const start = Number.isFinite(audioSegStart) ? audioSegStart : 0;
+    const end = Number.isFinite(audioSegEnd)
+      ? audioSegEnd
+      : (Number.isFinite(audioEl.duration) ? audioEl.duration : start);
+    const dur = Math.max(0.01, end - start);
+    return { start, end, dur };
   }
 
   function findSentenceAt(t) {
@@ -560,29 +826,19 @@
   }
 
   function updateActiveSentence(forceScroll = false) {
-    if (!sentenceEls.length) return;
-    if (audioEl.paused && audioEl.currentTime < 0.05) {
-      if (activeSentenceEl) {
-        activeSentenceEl.classList.remove('sent-active');
-        activeSentenceEl = null;
-      }
+    if (ttsMode || !sentenceEls.length) return;
+    const { start, end } = getAudioBounds();
+    if (Number.isFinite(audioSegEnd) && !audioEl.paused && audioEl.currentTime >= end) {
+      audioEl.pause();
+      audioEl.currentTime = end;
+      return;
+    }
+    if (audioEl.paused && audioEl.currentTime <= start + 0.05) {
+      setActiveSentenceEl(null, false);
       return;
     }
     const target = findSentenceAt(audioEl.currentTime);
-    if (target !== activeSentenceEl) {
-      if (activeSentenceEl) activeSentenceEl.classList.remove('sent-active');
-      activeSentenceEl = target;
-      if (activeSentenceEl) {
-        activeSentenceEl.classList.add('sent-active');
-        if (state.follow || forceScroll) {
-          const rect = activeSentenceEl.getBoundingClientRect();
-          const vh = window.innerHeight || 800;
-          if (rect.top < vh * 0.2 || rect.bottom > vh * 0.72) {
-            activeSentenceEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          }
-        }
-      }
-    }
+    setActiveSentenceEl(target, forceScroll);
   }
 
   function startSyncLoop() {
@@ -618,16 +874,37 @@
     });
   }
 
-  function loadChapterAudio(url, expectedDuration) {
+  function loadChapterAudio(url, expectedDuration, segStart = 0, segEnd = null) {
     const token = ++audioLoadToken;
     stopSyncLoop();
     audioEl.pause();
+    audioSegStart = Number.isFinite(segStart) ? segStart : 0;
+    audioSegEnd = Number.isFinite(segEnd) ? segEnd : null;
     audPlay.textContent = '▶';
-    audSeek.value = 0;
-    audTime.textContent = expectedDuration ? `0:00 / ${fmtTime(expectedDuration)}` : 'Chargement…';
+    audSeek.value = '0';
+    const previewDur = Number.isFinite(audioSegEnd) ? Math.max(0.01, audioSegEnd - audioSegStart) : expectedDuration;
+    audTime.textContent = previewDur ? `0:00 / ${fmtTime(previewDur)}` : 'Chargement…';
+
+    const seekToSegmentStart = () => {
+      if (token !== audioLoadToken) return;
+      if (Number.isFinite(audioEl.duration)) {
+        audioEl.currentTime = Math.max(0, Math.min(audioSegStart, Math.max(0, audioEl.duration - 0.05)));
+      }
+      audioEl.playbackRate = speeds[speedIdx];
+      const { dur } = getAudioBounds();
+      audSeek.value = '0';
+      audTime.textContent = `0:00 / ${fmtTime(dur)}`;
+    };
+
+    if (currentAudioUrl === url && audioEl.readyState >= 1) {
+      seekToSegmentStart();
+      audioLoadingPromise = Promise.resolve();
+      return;
+    }
 
     const attachSrc = (src) => {
       if (token !== audioLoadToken) return;
+      currentAudioUrl = url;
       audioEl.src = src;
       audioEl.playbackRate = speeds[speedIdx];
       audioEl.load();
@@ -635,11 +912,11 @@
 
     if (audioBlobUrlCache.has(url)) {
       attachSrc(audioBlobUrlCache.get(url));
-      audioLoadingPromise = waitMetadata(audioEl);
+      audioLoadingPromise = waitMetadata(audioEl).then(seekToSegmentStart);
       return;
     }
 
-    // Fetch full chapter MP3 once into memory as a Blob -> zero Range/network stutter!
+    // Fetch full MP3 once into memory as a Blob -> zero Range/network stutter!
     audioLoadingPromise = (async () => {
       try {
         const resp = await fetch(url);
@@ -649,9 +926,11 @@
         audioBlobUrlCache.set(url, blobUrl);
         attachSrc(blobUrl);
         await waitMetadata(audioEl);
+        seekToSegmentStart();
       } catch {
         attachSrc(url);
         await waitMetadata(audioEl);
+        seekToSegmentStart();
       }
     })();
   }
@@ -660,11 +939,9 @@
     const token = audioLoadToken;
     if (audioLoadingPromise) await audioLoadingPromise;
     if (token !== audioLoadToken) return;
-    if (Number.isFinite(audioEl.duration)) {
-      audioEl.currentTime = Math.max(0, Math.min(sec, Math.max(0, audioEl.duration - 0.05)));
-    } else {
-      audioEl.currentTime = Math.max(0, sec);
-    }
+    const { start, end } = getAudioBounds();
+    const maxSec = Number.isFinite(audioEl.duration) ? Math.min(end, audioEl.duration) : end;
+    audioEl.currentTime = Math.max(start, Math.min(sec, Math.max(start, maxSec - 0.05)));
     audioEl.playbackRate = speeds[speedIdx];
     updateActiveSentence(true);
     if (autoPlay && audioEl.paused) {
@@ -673,10 +950,19 @@
   }
 
   audPlay.addEventListener('click', async () => {
+    if (ttsMode) {
+      if (ttsPlaying) stopTts();
+      else speakTtsFrom(ttsIndex);
+      return;
+    }
     const token = audioLoadToken;
     if (audioLoadingPromise) await audioLoadingPromise;
     if (token !== audioLoadToken) return;
     if (audioEl.paused) {
+      const { start, end } = getAudioBounds();
+      if (audioEl.currentTime < start || (Number.isFinite(audioSegEnd) && audioEl.currentTime >= end - 0.15)) {
+        audioEl.currentTime = start;
+      }
       audioEl.playbackRate = speeds[speedIdx];
       audioEl.play().catch(() => {});
     } else {
@@ -684,13 +970,22 @@
     }
   });
   audBack10.addEventListener('click', () => {
-    audioEl.currentTime = Math.max(0, audioEl.currentTime - 10);
+    if (ttsMode) {
+      jumpToTtsSentence(Math.max(0, ttsIndex - 1), ttsPlaying);
+      return;
+    }
+    const { start } = getAudioBounds();
+    audioEl.currentTime = Math.max(start, audioEl.currentTime - 10);
     updateActiveSentence(false);
   });
   audSpeed.addEventListener('click', () => {
     speedIdx = (speedIdx + 1) % speeds.length;
-    audioEl.playbackRate = speeds[speedIdx];
     audSpeed.textContent = `${speeds[speedIdx]}×`;
+    if (ttsMode) {
+      if (ttsPlaying) speakTtsFrom(ttsIndex);
+      return;
+    }
+    audioEl.playbackRate = speeds[speedIdx];
   });
   if (audFollow) {
     audFollow.addEventListener('click', () => {
@@ -703,34 +998,59 @@
     });
   }
   audSeek.addEventListener('input', () => {
+    if (ttsMode) {
+      ttsIndex = Math.max(0, Math.min(Math.round(Number(audSeek.value)), Math.max(0, sentenceEls.length - 1)));
+      setActiveSentenceEl(sentenceEls[ttsIndex] || null, true);
+      updateTtsDockUi();
+      return;
+    }
     if (audioEl.duration) {
-      audioEl.currentTime = (Number(audSeek.value) / 100) * audioEl.duration;
+      const { start, dur } = getAudioBounds();
+      audioEl.currentTime = start + (Number(audSeek.value) / 100) * dur;
       updateActiveSentence(false);
     }
   });
+  audSeek.addEventListener('change', () => {
+    if (ttsMode && ttsPlaying) {
+      speakTtsFrom(ttsIndex);
+    }
+  });
   audioEl.addEventListener('play', () => {
+    if (ttsMode) return;
     audPlay.textContent = '❚❚';
     updateActiveSentence(false);
     startSyncLoop();
   });
   audioEl.addEventListener('pause', () => {
+    if (ttsMode) return;
     audPlay.textContent = '▶';
     stopSyncLoop();
   });
   audioEl.addEventListener('ended', () => {
+    if (ttsMode) return;
     audPlay.textContent = '▶';
     stopSyncLoop();
   });
   audioEl.addEventListener('seeked', () => {
-    updateActiveSentence(false);
+    if (!ttsMode) updateActiveSentence(false);
   });
   audioEl.addEventListener('loadedmetadata', () => {
-    audTime.textContent = `${fmtTime(audioEl.currentTime)} / ${fmtTime(audioEl.duration)}`;
+    if (ttsMode) return;
+    const { start, dur } = getAudioBounds();
+    const rel = Math.max(0, Math.min(dur, audioEl.currentTime - start));
+    audTime.textContent = `${fmtTime(rel)} / ${fmtTime(dur)}`;
   });
   audioEl.addEventListener('timeupdate', () => {
+    if (ttsMode) return;
     if (audioEl.duration) {
-      audSeek.value = String((audioEl.currentTime / audioEl.duration) * 100);
-      audTime.textContent = `${fmtTime(audioEl.currentTime)} / ${fmtTime(audioEl.duration)}`;
+      const { start, end, dur } = getAudioBounds();
+      if (Number.isFinite(audioSegEnd) && !audioEl.paused && audioEl.currentTime >= end) {
+        audioEl.pause();
+        audioEl.currentTime = end;
+      }
+      const rel = Math.max(0, Math.min(dur, audioEl.currentTime - start));
+      audSeek.value = String((rel / dur) * 100);
+      audTime.textContent = `${fmtTime(rel)} / ${fmtTime(dur)}`;
     }
     updateActiveSentence(false);
   });
@@ -753,6 +1073,13 @@
   document.querySelectorAll('.theme-swatch').forEach((b) => {
     b.addEventListener('click', () => { state.theme = b.dataset.setTheme; saveState(); applySettings(); });
   });
+  document.querySelectorAll('[data-gloss-mode]').forEach((b) => {
+    b.addEventListener('click', () => {
+      state.glossMode = b.dataset.glossMode === 'fr' ? 'fr' : 'vo';
+      saveState();
+      applySettings();
+    });
+  });
   $('#btn-font-dec').addEventListener('click', () => {
     state.scale = Math.max(0.85, Math.round((state.scale - 0.1) * 100) / 100);
     saveState(); applySettings();
@@ -764,14 +1091,20 @@
   $('#toggle-dys').addEventListener('change', (e) => { state.dys = e.target.checked; saveState(); applySettings(); });
   $('#toggle-hints').addEventListener('change', (e) => { state.hints = e.target.checked; saveState(); applySettings(); });
 
-  // Filters
+  // Filters (Language & Level)
+  document.querySelectorAll('.lang-filter-btn').forEach((b) => {
+    b.addEventListener('click', () => {
+      state.langFilter = b.dataset.langFilter;
+      saveState();
+      applySettings();
+      renderShelf();
+    });
+  });
   document.querySelectorAll('.filter-btn').forEach((b) => {
     b.addEventListener('click', () => {
       state.filter = b.dataset.filter;
-      document.querySelectorAll('.filter-btn').forEach((x) => {
-        x.classList.toggle('active', x === b);
-        x.setAttribute('aria-selected', String(x === b));
-      });
+      saveState();
+      applySettings();
       renderShelf();
     });
   });
@@ -779,11 +1112,21 @@
   // Vocab modal
   $('#btn-vocab-drawer').addEventListener('click', () => {
     vocabList.innerHTML = state.vocab.length
-      ? state.vocab.map((v) => `
-          <div class="vocab-item">
-            <div><span class="vocab-en">${esc(v.word)}</span> <span style="font-size:0.76rem;color:var(--ink-soft)">· ${esc(v.bookTitle)}</span></div>
-            <div class="vocab-syn">= ${esc(v.syn)}</div>
-          </div>`).join('')
+      ? state.vocab.map((v) => {
+          const langCode = (v.lang || 'en').toUpperCase();
+          const showFr = v.fr && v.fr !== v.syn;
+          return `
+            <div class="vocab-item">
+              <div>
+                <span class="vocab-lang-tag">${esc(langCode)}</span><span class="vocab-en">${esc(v.word)}</span>
+                <span style="font-size:0.76rem;color:var(--ink-soft)">· ${esc(v.bookTitle)}</span>
+              </div>
+              <div class="vocab-glosses">
+                <div class="vocab-syn">= ${esc(v.syn)}</div>
+                ${showFr ? `<div class="vocab-fr">→ ${esc(v.fr)}</div>` : ''}
+              </div>
+            </div>`;
+        }).join('')
       : '<p style="color:var(--ink-soft);font-size:0.9rem">Tu n\'as encore cliqué sur aucun mot. Ouvre un livre et clique sur un mot souligné pour l\'ajouter ici !</p>';
     vocabModal.hidden = false;
   });

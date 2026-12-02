@@ -1,6 +1,8 @@
 [
   {
     "id": "a-piece-of-red-calico",
+    "lang": "en",
+    "langLabel": "Anglais",
     "title": "A Piece of Red Calico",
     "author": "Frank Stockton (VOA Special English)",
     "year": 1879,
@@ -16,6 +18,8 @@
   },
   {
     "id": "a-visit-from-st-nicholas",
+    "lang": "en",
+    "langLabel": "Anglais",
     "title": "A Visit from St. Nicholas",
     "author": "Clement Clarke Moore",
     "year": 1823,
@@ -31,6 +35,8 @@
   },
   {
     "id": "after-twenty-years",
+    "lang": "en",
+    "langLabel": "Anglais",
     "title": "After Twenty Years",
     "author": "O. Henry",
     "year": 1906,
@@ -46,6 +52,8 @@
   },
   {
     "id": "the-open-window",
+    "lang": "en",
+    "langLabel": "Anglais",
     "title": "The Open Window",
     "author": "Saki (H. H. Munro)",
     "year": 1914,
@@ -57,6 +65,40 @@
     "audioBadge": "Narration anglaise (en-GB)",
     "cover": "books/the-open-window/images/cover-open-window.jpg",
     "pitch": "Dans un salon anglais, une ado de 15 ans raconte à un visiteur nerveux pourquoi la grande porte-fenêtre reste ouverte chaque soir…",
+    "chaptersCount": 4
+  },
+  {
+    "id": "el-almohadon-de-plumas",
+    "lang": "es",
+    "langLabel": "Espagnol",
+    "title": "El almohadón de plumas",
+    "author": "Horacio Quiroga",
+    "year": 1917,
+    "levelTag": "3e / Lycée · A2+/B1",
+    "levelGroup": "3e",
+    "genre": "Suspense · Fantastique",
+    "readingTime": "8 min",
+    "wordCount": 1214,
+    "audioBadge": "Voix humaine · LibriVox (CC0)",
+    "cover": "books/el-almohadon-de-plumas/images/cover-almohadon.jpg",
+    "pitch": "Dans une grande maison silencieuse de marbre blanc, Alicia s'affaiblit chaque nuit d'un mal inexplicable… Quel secret se cache dans son oreiller de plumes ?",
+    "chaptersCount": 4
+  },
+  {
+    "id": "die-bremer-stadtmusikanten",
+    "lang": "de",
+    "langLabel": "Allemand",
+    "title": "Die Bremer Stadtmusikanten",
+    "author": "Brüder Grimm",
+    "year": 1857,
+    "levelTag": "4e / 3e · A2 Facile",
+    "levelGroup": "a2",
+    "genre": "Conte · Humour & Aventure",
+    "readingTime": "7 min",
+    "wordCount": 1192,
+    "audioBadge": "Voix humaine · LibriVox (CC0)",
+    "cover": "books/die-bremer-stadtmusikanten/images/cover-bremen.jpg",
+    "pitch": "Un âne, un chien, un chat et un coq trop vieux pour leurs maîtres décident de partir devenir musiciens à Brême… En chemin, ils tombent sur une maison de brigands !",
     "chaptersCount": 4
   }
 ]

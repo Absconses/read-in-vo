@@ -1,7 +1,7 @@
 {
-  "name": "Read in VO — Bibliothèque anglaise du CDI",
+  "name": "Read in VO — Bibliothèque multilingue du CDI",
   "short_name": "Read in VO",
-  "description": "Liseuse de nouvelles anglaises assistées (niveau 3e et lycée) avec synonymes anglais au clic, voix humaine LibriVox et défis de lecture.",
+  "description": "Liseuse de nouvelles et contes en version originale (anglais, espagnol, allemand) avec synonyme en VO simple ou traduction française au clic, voix audio et défis de lecture.",
   "id": "./",
   "start_url": "./index.html",
   "scope": "./",

@@ -1,1436 +1,1478 @@
 {
-  "id": "a-piece-of-red-calico",
-  "title": "A Piece of Red Calico",
-  "author": "Frank Stockton (VOA Special English)",
-  "year": 1879,
-  "levelTag": "4e / 3e · A2 Facile",
-  "levelGroup": "a2",
-  "genre": "Comédie · Quiproquo",
-  "readingTime": "7 min",
-  "wordCount": 1110,
-  "audioBadge": "Voix humaine lente · VOA",
-  "cover": "books/a-piece-of-red-calico/images/cover-red-calico.jpg",
-  "pitch": "Sa femme lui demande juste un petit morceau de tissu rouge en ville. Un achat tout simple ? C'était sans compter les grands magasins…",
-  "credits": "Texte & audio lent : VOA Learning English (learningenglish.voanews.com, domaine public), d'après Frank Stockton (1879, domaine public), lu par Steve Ember. Illustrations originales CC BY-SA 4.0.",
-  "chapters": [
-    {
-      "id": "ch1",
-      "num": 1,
-      "title": "Miss Stone's Counter",
-      "image": "books/a-piece-of-red-calico/images/calico-ch1.jpg",
-      "audio": "books/a-piece-of-red-calico/audio/ch1.mp3",
-      "paragraphs": [
-        "I was going to town one morning when my wife gave me a little piece of red calico cloth. She asked me if I would have time, during the day, to buy her two and a half meters of calico cloth like that. I told her that it would be no trouble at all. Putting the piece of brightly colored cloth in my pocket, I took the train to the city.",
-        "During the day, I stopped in at a large store. I saw a man walking the floor and asked him where I could see some red calico.",
-        "“This way, sir.” And he led me up the store. “Miss Stone,” said he to a young woman, “show this gentleman some red calico.”",
-        "“What kind of red do you want?” asked Miss Stone.",
-        "I showed her the little piece of calico cloth that my wife had given me. She looked at it and gave it back to me. Then she took down a great roll of cloth and spread it out on the counter.",
-        "“Why, that isn't the right kind of red!” said I.",
-        "“No, not exactly,” said she; “but it looks nicer than your sample.”",
-        "“That may be,” said I, “but, you see, I want it to look like this piece. There is something already made of this kind of calico which needs to be enlarged or fixed or something. I want some calico of the same shade.”",
-        "The girl made no answer, but took down another roll of cloth.",
-        "“That's the right color,” said she.",
-        "“Yes,” I answered, “but it is striped.”",
-        "“Stripes are worn more than anything else in calicoes,” said she.",
-        "“Yes, but this isn't to be worn,” I said. “It's for a piece of furniture, I think. At any rate, I want perfectly plain material, to go with something already in use.”",
-        "“Well, I don't think you can find it perfectly plain unless you get Turkey red,” she said.",
-        "“What is Turkey red?” I asked.",
-        "“Turkey red is perfectly plain in calicoes,” she answered.",
-        "“Well, let me see some.”",
-        "“We haven't any Turkey red calico left,” she said, “but we have some very nice plain calicoes in other colors.”",
-        "“I don't want any other color. I want cloth to go with this.”",
-        "“It's hard to find low-cost calico like that,” she said. And so I left her."
-      ],
-      "glossary": [
-        [
-          "calico cloth",
-          "simple cotton fabric"
-        ],
-        [
-          "no trouble at all",
-          "very easy, no problem"
-        ],
-        [
-          "spread it out",
-          "opened it flat"
-        ],
-        [
-          "counter",
-          "long shop table"
-        ],
-        [
-          "sample",
-          "small test piece"
-        ],
-        [
-          "enlarged",
-          "made bigger"
-        ],
-        [
-          "shade",
-          "exact color tone"
-        ],
-        [
-          "striped",
-          "with lines of color"
-        ],
-        [
-          "furniture",
-          "chairs, sofas, tables"
-        ],
-        [
-          "At any rate",
-          "Anyway"
-        ],
-        [
-          "plain",
-          "one solid color, no pattern"
-        ],
-        [
-          "low-cost",
-          "cheap, inexpensive"
-        ]
-      ],
-      "safetyRecap": "Le narrateur part en ville en train : sa femme lui a confié un petit échantillon de tissu rouge (calicot) pour en acheter 2,5 mètres identiques. Dans le premier grand magasin, la vendeuse Miss Stone lui propose d'abord un autre rouge, puis un tissu rayé, puis lui parle du « rouge de Turquie »… dont ils n'ont plus aucun rouleau.",
-      "cultureNote": "Au XIXe siècle, le « calico » était un tissu en coton bon marché très courant aux États-Unis, et le « Turkey red » (rouge d'Andrinople / de Turquie) désignait une teinture rouge vif unie très célèbre qui ne décolorait pas au lavage.",
-      "cliffhanger": "Un simple morceau de tissu rouge, ça ne peut pas être si difficile à trouver… Direction le magasin suivant !",
-      "challenge": {
-        "type": "fill",
-        "title": "Fixe 4 mots clés du shopping (Chapitre 1)",
-        "prompt": "Tape sur un mot en haut, puis sur le blanc qui correspond :",
-        "words": [
-          "sample",
-          "counter",
-          "striped",
-          "plain"
-        ],
-        "items": [
-          {
-            "before": "My wife gave me a tiny ",
-            "answer": "sample",
-            "after": " of red cloth in my pocket.",
-            "hint": "échantillon"
-          },
-          {
-            "before": "The saleswoman put the big roll of cloth on the ",
-            "answer": "counter",
-            "after": ".",
-            "hint": "comptoir"
-          },
-          {
-            "before": "I don't want a ",
-            "answer": "striped",
-            "after": " shirt with white and red lines.",
-            "hint": "à rayures"
-          },
-          {
-            "before": "I just need ",
-            "answer": "plain",
-            "after": " red fabric with no pattern.",
-            "hint": "uni, sans motif"
-          }
-        ]
-      },
-      "syncedParagraphs": [
-        [
-          {
-            "text": "I was going to town one morning when my wife gave me a little piece of red calico cloth.",
-            "start": 0.0,
-            "end": 8.91
-          },
-          {
-            "text": "She asked me if I would have time, during the day, to buy her two and a half meters of calico cloth like that.",
-            "start": 8.91,
-            "end": 19.55
-          },
-          {
-            "text": "I told her that it would be no trouble at all.",
-            "start": 19.55,
-            "end": 23.97
-          },
-          {
-            "text": "Putting the piece of brightly colored cloth in my pocket, I took the train to the city.",
-            "start": 23.97,
-            "end": 31.65
-          }
-        ],
-        [
-          {
-            "text": "During the day, I stopped in at a large store.",
-            "start": 31.65,
-            "end": 36.35
-          },
-          {
-            "text": "I saw a man walking the floor and asked him where I could see some red calico.",
-            "start": 36.35,
-            "end": 44.05
-          }
-        ],
-        [
-          {
-            "text": "“This way, sir.”",
-            "start": 44.05,
-            "end": 45.24
-          },
-          {
-            "text": "And he led me up the store.",
-            "start": 45.24,
-            "end": 48.21
-          },
-          {
-            "text": "“Miss Stone,” said he to a young woman, “show this gentleman some red calico.”",
-            "start": 48.21,
-            "end": 54.85
-          }
-        ],
-        [
-          {
-            "text": "“What kind of red do you want?” asked Miss Stone.",
-            "start": 54.85,
-            "end": 59.56
-          }
-        ],
-        [
-          {
-            "text": "I showed her the little piece of calico cloth that my wife had given me.",
-            "start": 59.56,
-            "end": 65.94
-          },
-          {
-            "text": "She looked at it and gave it back to me.",
-            "start": 65.94,
-            "end": 69.5
-          },
-          {
-            "text": "Then she took down a great roll of cloth and spread it out on the counter.",
-            "start": 69.5,
-            "end": 76.32
-          }
-        ],
-        [
-          {
-            "text": "“Why, that isn't the right kind of red!” said I.",
-            "start": 76.32,
-            "end": 81.42
-          }
-        ],
-        [
-          {
-            "text": "“No, not exactly,” said she; “but it looks nicer than your sample.”",
-            "start": 81.42,
-            "end": 88.24
-          }
-        ],
-        [
-          {
-            "text": "“That may be,” said I, “but, you see, I want it to look like this piece.",
-            "start": 88.24,
-            "end": 94.57
-          },
-          {
-            "text": "There is something already made of this kind of calico which needs to be enlarged or fixed or something.",
-            "start": 94.57,
-            "end": 103.55
-          },
-          {
-            "text": "I want some calico of the same shade.”",
-            "start": 103.55,
-            "end": 107.6
-          }
-        ],
-        [
-          {
-            "text": "The girl made no answer, but took down another roll of cloth.",
-            "start": 107.6,
-            "end": 113.33
-          }
-        ],
-        [
-          {
-            "text": "“That's the right color,” said she.",
-            "start": 113.33,
-            "end": 116.69
-          }
-        ],
-        [
-          {
-            "text": "“Yes,” I answered, “but it is striped.”",
-            "start": 116.69,
-            "end": 120.82
-          }
-        ],
-        [
-          {
-            "text": "“Stripes are worn more than anything else in calicoes,” said she.",
-            "start": 120.82,
-            "end": 126.38
-          }
-        ],
-        [
-          {
-            "text": "“Yes, but this isn't to be worn,” I said.",
-            "start": 126.38,
-            "end": 129.9
-          },
-          {
-            "text": "“It's for a piece of furniture, I think.",
-            "start": 129.9,
-            "end": 133.0
-          },
-          {
-            "text": "At any rate, I want perfectly plain material, to go with something already in use.”",
-            "start": 133.0,
-            "end": 140.75
-          }
-        ],
-        [
-          {
-            "text": "“Well, I don't think you can find it perfectly plain unless you get Turkey red,” she said.",
-            "start": 140.75,
-            "end": 148.75
-          }
-        ],
-        [
-          {
-            "text": "“What is Turkey red?”",
-            "start": 148.75,
-            "end": 151.06
-          },
-          {
-            "text": "I asked.",
-            "start": 151.06,
-            "end": 152.2
-          }
-        ],
-        [
-          {
-            "text": "“Turkey red is perfectly plain in calicoes,” she answered.",
-            "start": 152.2,
-            "end": 157.55
-          }
-        ],
-        [
-          {
-            "text": "“Well, let me see some.”",
-            "start": 157.55,
-            "end": 159.99
-          }
-        ],
-        [
-          {
-            "text": "“We haven't any Turkey red calico left,” she said, “but we have some very nice plain calicoes in other colors.”",
-            "start": 159.99,
-            "end": 170.4
-          }
-        ],
-        [
-          {
-            "text": "“I don't want any other color.",
-            "start": 170.4,
-            "end": 173.38
-          },
-          {
-            "text": "I want cloth to go with this.”",
-            "start": 173.38,
-            "end": 176.57
-          }
-        ],
-        [
-          {
-            "text": "“It's hard to find low-cost calico like that,” she said.",
-            "start": 176.57,
-            "end": 182.02
-          },
-          {
-            "text": "And so I left her.",
-            "start": 182.02,
-            "end": 185.05
-          }
-        ]
-      ],
-      "audioDuration": 185.05
-    },
-    {
-      "id": "ch2",
-      "num": 2,
-      "title": "Upstairs, Downstairs, Sixth Floor",
-      "image": "books/a-piece-of-red-calico/images/calico-ch2.jpg",
-      "audio": "books/a-piece-of-red-calico/audio/ch2.mp3",
-      "paragraphs": [
-        "I next went into a store a few doors up the street. I gave a salesman my sample, and asked: “Have you any calico like this?”",
-        "“Yes, sir,” said he. “Third counter to the right.”",
-        "I went to the third counter to the right. A man there looked at my sample on both sides. Then he said: “We haven't any of this.”",
-        "“I was told you had,” said I.",
-        "“We had it, but we're out of it now. You'll get that from an upholsterer, someone who recovers furniture.”",
-        "I went across the street to the upholsterer's store.",
-        "“Have you anything like this?” I asked.",
-        "“No,” said the man, “we haven't. Is it for furniture?”",
-        "“Yes,” I answered.",
-        "“Then Turkey red is what you want.”",
-        "“Is Turkey red just like this?” I asked.",
-        "“No,” said he, “but it's much better.”",
-        "“That makes no difference to me,” I said. “I want something just like this.”",
-        "“But they don't use that for furniture,” he said.",
-        "“I should think people could use anything they wanted for furniture,” I said, somewhat sharply.",
-        "“They can, but they don't,” he said, calmly. “They don't use red like that. They use Turkey red.”",
-        "I said no more, but left. The next place I visited was a very large store. Of the first salesman I saw, I asked if they sold red calico like my sample.",
-        "“You'll find that on the second floor,” said he.",
-        "I went up the steps. There I asked a man: “Where will I find red calico?”",
-        "“In the far room to the left. Over there.” And he pointed to a distant corner.",
-        "I walked through the crowds of purchasers and salespeople, and around the counters and tables filled with goods, to the far room to the left. When I got there I asked for red calico.",
-        "“The second counter down this side,” said the man. I went there and produced my sample.",
-        "“Calicoes are downstairs,” said the man.",
-        "“They told me they were up here,” I said.",
-        "“Not these plain goods. You'll find them downstairs at the back of the store, over on that side.”",
-        "I went downstairs to the back of the store. “Where will I find red calico like this?” I asked.",
-        "“Next counter but one,” said the man, walking with me in the direction he pointed out.",
-        "“Dunn, show this man red calicoes.” Mr. Dunn took my sample and looked at it.",
-        "“We haven't this shade in that quality of goods,” he said.",
-        "“Well, do you have it in any quality of goods?” I asked.",
-        "“Yes; we've got it finer.” And he took down a piece of calico, and unrolled a meter or two of it on the counter.",
-        "“That's not this shade,” I said.",
-        "“No,” said he. “It is finer and the color is better.”",
-        "“I want it to match this,” I said.",
-        "“I thought you didn't care about the match,” said the salesman. “You said you didn't care for the quality of the goods. You know you can't match goods unless you take into consideration quality and color both. If you want that quality of goods in red, you ought to get Turkey red.”",
-        "I did not think it necessary to answer this comment, but said: “Then you've got nothing like this?”",
-        "“No, sir. But perhaps they may have it in the upholstery department on the sixth floor.” So I got in the elevator and went to the sixth floor.",
-        "“Have you any red material like this?” I said to a young man.",
-        "“Red material? Upholstery department -- other end of this floor.”",
-        "I went to the other end of the floor. “I want some red calico,” I said to a man.",
-        "“Furniture goods?” he asked.",
-        "“Yes,” said I.",
-        "“Fourth counter to the left.”",
-        "I went to the fourth counter to the left, and showed my sample to a salesman. He looked at it, and said, “You'll get this down on the first floor -- calico department.”",
-        "I went down in the elevator, and out on the street. I was completely sick of red calico.",
-        "But I decided to make one more effort.",
-        "My wife had bought her red calico not long before, and there must be some to be had somewhere. I should have asked her where she got it. But I thought a simple little thing like that could be bought anywhere."
-      ],
-      "glossary": [
-        [
-          "we're out of it",
-          "we have none left"
-        ],
-        [
-          "upholsterer",
-          "furniture-fabric shop"
-        ],
-        [
-          "somewhat sharply",
-          "a little angrily"
-        ],
-        [
-          "purchasers",
-          "shoppers / buyers"
-        ],
-        [
-          "goods",
-          "products for sale"
-        ],
-        [
-          "produced",
-          "took out and showed"
-        ],
-        [
-          "finer",
-          "better quality, softer"
-        ],
-        [
-          "match",
-          "be the exact same as"
-        ],
-        [
-          "take into consideration",
-          "think carefully about"
-        ],
-        [
-          "elevator",
-          "lift between floors"
-        ],
-        [
-          "completely sick of",
-          "totally fed up with"
-        ],
-        [
-          "effort",
-          "try / attempt"
-        ]
-      ],
-      "safetyRecap": "Le parcours du combattant commence : le 2e magasin n'en a plus ; le tapissier insiste qu'il faut du « Turkey red » ; puis un immense grand magasin l'envoie au 2e étage, au fond à gauche, puis redescendre au rez-de-chaussée chez M. Dunn, puis prendre l'ascenseur jusqu'au 6e étage… où on le renvoie au 1er étage ! Il sort écœuré, mais tente une toute dernière boutique.",
-      "cultureNote": "Attention à un détail culturel américain : aux États-Unis, « the first floor » désigne le rez-de-chaussée, et « the second floor » le 1er étage ! Et « elevator » (US) correspond à « lift » (UK).",
-      "cliffhanger": "Une dernière boutique. Va-t-il enfin trouver le bon tissu… ou craquer complètement ?",
-      "challenge": {
-        "type": "quiz",
-        "title": "Comprends les répliques du grand magasin (Chapitre 2)",
-        "questions": [
-          {
-            "q": "« We had it, but we're out of it now. » Que répond le vendeur ?",
-            "options": [
-              "Il est en rupture de stock (il n'y en a plus)",
-              "Le magasin ferme maintenant",
-              "Le tissu est exposé dehors"
-            ],
-            "correct": 0
-          },
-          {
-            "q": "« I want it to match this. » Que veut le narrateur ?",
-            "options": [
-              "Un tissu moins cher que son échantillon",
-              "Un tissu qui soit exactement pareil que son échantillon",
-              "Un tissu pour jouer un match"
-            ],
-            "correct": 1
-          },
-          {
-            "q": "« So I got in the elevator and went to the sixth floor. »",
-            "options": [
-              "Il prend l'escalier jusqu'au sous-sol",
-              "Il sort prendre le train",
-              "Il prend l'ascenseur jusqu'au 6e étage"
-            ],
-            "correct": 2
-          },
-          {
-            "q": "« I was completely sick of red calico. »",
-            "options": [
-              "Il en avait complètement ras-le-bol du calicot rouge",
-              "Le tissu rouge lui a donné la grippe",
-              "Il voulait encore plus de tissu rouge"
-            ],
-            "correct": 0
-          }
-        ]
-      },
-      "syncedParagraphs": [
-        [
-          {
-            "text": "I next went into a store a few doors up the street.",
-            "start": 0.0,
-            "end": 4.63
-          },
-          {
-            "text": "I gave a salesman my sample, and asked: “Have you any calico like this?”",
-            "start": 4.63,
-            "end": 10.96
-          }
-        ],
-        [
-          {
-            "text": "“Yes, sir,” said he.",
-            "start": 10.96,
-            "end": 12.89
-          },
-          {
-            "text": "“Third counter to the right.”",
-            "start": 12.89,
-            "end": 14.82
-          }
-        ],
-        [
-          {
-            "text": "I went to the third counter to the right.",
-            "start": 14.82,
-            "end": 18.15
-          },
-          {
-            "text": "A man there looked at my sample on both sides.",
-            "start": 18.15,
-            "end": 22.1
-          },
-          {
-            "text": "Then he said: “We haven't any of this.”",
-            "start": 22.1,
-            "end": 25.87
-          }
-        ],
-        [
-          {
-            "text": "“I was told you had,” said I.",
-            "start": 25.87,
-            "end": 28.82
-          }
-        ],
-        [
-          {
-            "text": "“We had it, but we're out of it now.",
-            "start": 28.82,
-            "end": 31.58
-          },
-          {
-            "text": "You'll get that from an upholsterer, someone who recovers furniture.”",
-            "start": 31.58,
-            "end": 36.97
-          }
-        ],
-        [
-          {
-            "text": "I went across the street to the upholsterer's store.",
-            "start": 36.97,
-            "end": 41.36
-          }
-        ],
-        [
-          {
-            "text": "“Have you anything like this?”",
-            "start": 41.36,
-            "end": 43.64
-          },
-          {
-            "text": "I asked.",
-            "start": 43.64,
-            "end": 44.91
-          }
-        ],
-        [
-          {
-            "text": "“No,” said the man, “we haven't.",
-            "start": 44.91,
-            "end": 48.1
-          },
-          {
-            "text": "Is it for furniture?”",
-            "start": 48.1,
-            "end": 49.76
-          }
-        ],
-        [
-          {
-            "text": "“Yes,” I answered.",
-            "start": 49.76,
-            "end": 51.57
-          }
-        ],
-        [
-          {
-            "text": "“Then Turkey red is what you want.”",
-            "start": 51.57,
-            "end": 54.16
-          }
-        ],
-        [
-          {
-            "text": "“Is Turkey red just like this?”",
-            "start": 54.16,
-            "end": 57.46
-          },
-          {
-            "text": "I asked.",
-            "start": 57.46,
-            "end": 58.6
-          }
-        ],
-        [
-          {
-            "text": "“No,” said he, “but it's much better.”",
-            "start": 58.6,
-            "end": 62.79
-          }
-        ],
-        [
-          {
-            "text": "“That makes no difference to me,” I said.",
-            "start": 62.79,
-            "end": 66.42
-          },
-          {
-            "text": "“I want something just like this.”",
-            "start": 66.42,
-            "end": 69.61
-          }
-        ],
-        [
-          {
-            "text": "“But they don't use that for furniture,” he said.",
-            "start": 69.61,
-            "end": 73.34
-          }
-        ],
-        [
-          {
-            "text": "“I should think people could use anything they wanted for furniture,” I said, somewhat sharply.",
-            "start": 73.34,
-            "end": 80.91
-          }
-        ],
-        [
-          {
-            "text": "“They can, but they don't,” he said, calmly.",
-            "start": 80.91,
-            "end": 85.13
-          },
-          {
-            "text": "“They don't use red like that.",
-            "start": 85.13,
-            "end": 88.01
-          },
-          {
-            "text": "They use Turkey red.”",
-            "start": 88.01,
-            "end": 90.34
-          }
-        ],
-        [
-          {
-            "text": "I said no more, but left.",
-            "start": 90.34,
-            "end": 93.61
-          },
-          {
-            "text": "The next place I visited was a very large store.",
-            "start": 93.61,
-            "end": 98.23
-          },
-          {
-            "text": "Of the first salesman I saw, I asked if they sold red calico like my sample.",
-            "start": 98.23,
-            "end": 105.58
-          }
-        ],
-        [
-          {
-            "text": "“You'll find that on the second floor,” said he.",
-            "start": 105.58,
-            "end": 109.88
-          }
-        ],
-        [
-          {
-            "text": "I went up the steps.",
-            "start": 109.88,
-            "end": 111.38
-          },
-          {
-            "text": "There I asked a man: “Where will I find red calico?”",
-            "start": 111.38,
-            "end": 117.26
-          }
-        ],
-        [
-          {
-            "text": "“In the far room to the left.",
-            "start": 117.26,
-            "end": 119.98
-          },
-          {
-            "text": "Over there.”",
-            "start": 119.98,
-            "end": 121.19
-          },
-          {
-            "text": "And he pointed to a distant corner.",
-            "start": 121.19,
-            "end": 123.86
-          }
-        ],
-        [
-          {
-            "text": "I walked through the crowds of purchasers and salespeople, and around the counters and tables filled with goods, to the far room to the left.",
-            "start": 123.86,
-            "end": 135.3
-          },
-          {
-            "text": "When I got there I asked for red calico.",
-            "start": 135.3,
-            "end": 139.02
-          }
-        ],
-        [
-          {
-            "text": "“The second counter down this side,” said the man.",
-            "start": 139.02,
-            "end": 143.48
-          },
-          {
-            "text": "I went there and produced my sample.",
-            "start": 143.48,
-            "end": 147.45
-          }
-        ],
-        [
-          {
-            "text": "“Calicoes are downstairs,” said the man.",
-            "start": 147.45,
-            "end": 151.58
-          }
-        ],
-        [
-          {
-            "text": "“They told me they were up here,” I said.",
-            "start": 151.58,
-            "end": 155.26
-          }
-        ],
-        [
-          {
-            "text": "“Not these plain goods.",
-            "start": 155.26,
-            "end": 157.27
-          },
-          {
-            "text": "You'll find them downstairs at the back of the store, over on that side.”",
-            "start": 157.27,
-            "end": 163.27
-          }
-        ],
-        [
-          {
-            "text": "I went downstairs to the back of the store.",
-            "start": 163.27,
-            "end": 166.78
-          },
-          {
-            "text": "“Where will I find red calico like this?”",
-            "start": 166.78,
-            "end": 170.62
-          },
-          {
-            "text": "I asked.",
-            "start": 170.62,
-            "end": 171.77
-          }
-        ],
-        [
-          {
-            "text": "“Next counter but one,” said the man, walking with me in the direction he pointed out.",
-            "start": 171.77,
-            "end": 178.38
-          }
-        ],
-        [
-          {
-            "text": "“Dunn, show this man red calicoes.”",
-            "start": 178.38,
-            "end": 182.02
-          },
-          {
-            "text": "Mr. Dunn took my sample and looked at it.",
-            "start": 182.02,
-            "end": 186.03
-          }
-        ],
-        [
-          {
-            "text": "“We haven't this shade in that quality of goods,” he said.",
-            "start": 186.03,
-            "end": 191.02
-          }
-        ],
-        [
-          {
-            "text": "“Well, do you have it in any quality of goods?”",
-            "start": 191.02,
-            "end": 195.32
-          },
-          {
-            "text": "I asked.",
-            "start": 195.32,
-            "end": 196.5
-          }
-        ],
-        [
-          {
-            "text": "“Yes; we've got it finer.”",
-            "start": 196.5,
-            "end": 198.86
-          },
-          {
-            "text": "And he took down a piece of calico, and unrolled a meter or two of it on the counter.",
-            "start": 198.86,
-            "end": 205.39
-          }
-        ],
-        [
-          {
-            "text": "“That's not this shade,” I said.",
-            "start": 205.39,
-            "end": 208.97
-          }
-        ],
-        [
-          {
-            "text": "“No,” said he.",
-            "start": 208.97,
-            "end": 210.85
-          },
-          {
-            "text": "“It is finer and the color is better.”",
-            "start": 210.85,
-            "end": 213.6
-          }
-        ],
-        [
-          {
-            "text": "“I want it to match this,” I said.",
-            "start": 213.6,
-            "end": 217.61
-          }
-        ],
-        [
-          {
-            "text": "“I thought you didn't care about the match,” said the salesman.",
-            "start": 217.61,
-            "end": 222.44
-          },
-          {
-            "text": "“You said you didn't care for the quality of the goods.",
-            "start": 222.44,
-            "end": 226.62
-          },
-          {
-            "text": "You know you can't match goods unless you take into consideration quality and color both.",
-            "start": 226.62,
-            "end": 234.86
-          },
-          {
-            "text": "If you want that quality of goods in red, you ought to get Turkey red.”",
-            "start": 234.86,
-            "end": 241.24
-          }
-        ],
-        [
-          {
-            "text": "I did not think it necessary to answer this comment, but said: “Then you've got nothing like this?”",
-            "start": 241.24,
-            "end": 249.51
-          }
-        ],
-        [
-          {
-            "text": "“No, sir.",
-            "start": 249.51,
-            "end": 250.54
-          },
-          {
-            "text": "But perhaps they may have it in the upholstery department on the sixth floor.”",
-            "start": 250.54,
-            "end": 256.11
-          },
-          {
-            "text": "So I got in the elevator and went to the sixth floor.",
-            "start": 256.11,
-            "end": 260.96
-          }
-        ],
-        [
-          {
-            "text": "“Have you any red material like this?”",
-            "start": 260.96,
-            "end": 265.1
-          },
-          {
-            "text": "I said to a young man.",
-            "start": 265.1,
-            "end": 266.94
-          }
-        ],
-        [
-          {
-            "text": "“Red material?",
-            "start": 266.94,
-            "end": 268.46
-          },
-          {
-            "text": "Upholstery department -- other end of this floor.”",
-            "start": 268.46,
-            "end": 272.08
-          }
-        ],
-        [
-          {
-            "text": "I went to the other end of the floor.",
-            "start": 272.08,
-            "end": 274.96
-          },
-          {
-            "text": "“I want some red calico,” I said to a man.",
-            "start": 274.96,
-            "end": 279.22
-          }
-        ],
-        [
-          {
-            "text": "“Furniture goods?” he asked.",
-            "start": 279.22,
-            "end": 281.81
-          }
-        ],
-        [
-          {
-            "text": "“Yes,” said I.",
-            "start": 281.81,
-            "end": 283.71
-          }
-        ],
-        [
-          {
-            "text": "“Fourth counter to the left.”",
-            "start": 283.71,
-            "end": 285.98
-          }
-        ],
-        [
-          {
-            "text": "I went to the fourth counter to the left, and showed my sample to a salesman.",
-            "start": 285.98,
-            "end": 292.62
-          },
-          {
-            "text": "He looked at it, and said, “You'll get this down on the first floor -- calico department.”",
-            "start": 292.62,
-            "end": 299.85
-          }
-        ],
-        [
-          {
-            "text": "I went down in the elevator, and out on the street.",
-            "start": 299.85,
-            "end": 304.55
-          },
-          {
-            "text": "I was completely sick of red calico.",
-            "start": 304.55,
-            "end": 308.82
-          }
-        ],
-        [
-          {
-            "text": "But I decided to make one more effort.",
-            "start": 308.82,
-            "end": 312.62
-          }
-        ],
-        [
-          {
-            "text": "My wife had bought her red calico not long before, and there must be some to be had somewhere.",
-            "start": 312.62,
-            "end": 321.42
-          },
-          {
-            "text": "I should have asked her where she got it.",
-            "start": 321.42,
-            "end": 325.3
-          },
-          {
-            "text": "But I thought a simple little thing like that could be bought anywhere.",
-            "start": 325.3,
-            "end": 330.55
-          }
-        ]
-      ],
-      "audioDuration": 330.55
-    },
-    {
-      "id": "ch3",
-      "num": 3,
-      "title": "I Surrender! Fifteen Meters!",
-      "image": "books/a-piece-of-red-calico/images/calico-ch3.jpg",
-      "audio": "books/a-piece-of-red-calico/audio/ch3.mp3",
-      "paragraphs": [
-        "I went into another large store. As I entered the door, a sudden nervousness took hold of me. I just could not take out that piece of red calico again. If I had had any other kind of a cloth, I think I would have asked them if they could match that.",
-        "But I stepped up to a young woman and presented my sample, with the usual question.",
-        "“Back room, counter on the left,” she said. I went there.",
-        "“Have you any red calico like this?” I asked the saleswoman.",
-        "“No, sir,” she said, “but we have it in Turkey red.”",
-        "Turkey red again! I surrendered.",
-        "“All right,” I said, “give me Turkey red.”",
-        "“How much, sir?” she asked.",
-        "“I don't know -- say fifteen meters.”",
-        "She looked at me strangely, but measured off fifteen meters of Turkey red calico. Then she touched the counter and called out, “Cash!”",
-        "A young girl with yellow hair appeared. The woman wrote the number of meters, the name of the goods, her own number, the price, and the amount of money I gave her, on a piece of paper. She probably wrote some other things, like the color of my eyes and the direction and speed of the wind.",
-        "She then copied all this into a little book. Then she gave the piece of paper, the money, and the Turkey red cloth to the yellow-haired girl. This girl copied the information into a little book she carried. Then she went away with the calico, the paper and the money."
-      ],
-      "glossary": [
-        [
-          "nervousness",
-          "stressed, anxious feeling"
-        ],
-        [
-          "stepped up to",
-          "walked over to"
-        ],
-        [
-          "surrendered",
-          "gave up fighting"
-        ],
-        [
-          "measured off",
-          "cut to the exact length"
-        ],
-        [
-          "Cash!",
-          "call for the payment runner"
-        ],
-        [
-          "amount",
-          "total sum"
-        ],
-        [
-          "speed of the wind",
-          "joking exaggeration"
-        ]
-      ],
-      "safetyRecap": "Dans le dernier magasin, on lui propose encore du « Turkey red ». Épuisé, il capitule et commande carrément quinze mètres ! S'ensuit une scène absurde où la vendeuse et une petite « cash-girl » blonde recopient une montagne d'informations dans leurs carnets avant de disparaître avec le tissu et son argent.",
-      "cultureNote": "Dans les grands magasins américains des années 1880, les vendeurs ne touchaient pas la caisse : ils criaient « Cash! » et des enfants employés comme « cash-girls » ou « cash-boys » couraient porter l'argent, le reçu et le paquet à la caisse centrale avant de rapporter la monnaie.",
-      "cliffhanger": "Il rentre chez lui avec un paquet géant qui ne correspond même pas à l'échantillon… Comment sa femme va-t-elle réagir ?",
-      "challenge": {
-        "type": "spot",
-        "title": "Chasse à l'humour : repère 5 mots clés du Chapitre 3",
-        "prompt": "Clique sur les 5 mots qui montrent que le narrateur craque face à l'absurdité du magasin :",
-        "text": "A sudden *nervousness* took hold of me at the door. Turkey red again! I *surrendered* and ordered *fifteen* meters. The saleswoman *copied* everything into a little book—even the *speed* of the wind!"
-      },
-      "syncedParagraphs": [
-        [
-          {
-            "text": "I went into another large store.",
-            "start": 0.0,
-            "end": 3.45
-          },
-          {
-            "text": "As I entered the door, a sudden nervousness took hold of me.",
-            "start": 3.45,
-            "end": 8.98
-          },
-          {
-            "text": "I just could not take out that piece of red calico again.",
-            "start": 8.98,
-            "end": 15.01
-          },
-          {
-            "text": "If I had had any other kind of a cloth, I think I would have asked them if they could match that.",
-            "start": 15.01,
-            "end": 23.14
-          }
-        ],
-        [
-          {
-            "text": "But I stepped up to a young woman and presented my sample, with the usual question.",
-            "start": 23.14,
-            "end": 30.46
-          }
-        ],
-        [
-          {
-            "text": "“Back room, counter on the left,” she said.",
-            "start": 30.46,
-            "end": 34.1
-          },
-          {
-            "text": "I went there.",
-            "start": 34.1,
-            "end": 35.69
-          }
-        ],
-        [
-          {
-            "text": "“Have you any red calico like this?”",
-            "start": 35.69,
-            "end": 39.0
-          },
-          {
-            "text": "I asked the saleswoman.",
-            "start": 39.0,
-            "end": 41.08
-          }
-        ],
-        [
-          {
-            "text": "“No, sir,” she said, “but we have it in Turkey red.”",
-            "start": 41.08,
-            "end": 46.12
-          }
-        ],
-        [
-          {
-            "text": "Turkey red again!",
-            "start": 46.12,
-            "end": 48.38
-          },
-          {
-            "text": "I surrendered.",
-            "start": 48.38,
-            "end": 50.39
-          }
-        ],
-        [
-          {
-            "text": "“All right,” I said, “give me Turkey red.”",
-            "start": 50.39,
-            "end": 54.44
-          }
-        ],
-        [
-          {
-            "text": "“How much, sir?” she asked.",
-            "start": 54.44,
-            "end": 57.13
-          }
-        ],
-        [
-          {
-            "text": "“I don't know -- say fifteen meters.”",
-            "start": 57.13,
-            "end": 60.7
-          }
-        ],
-        [
-          {
-            "text": "She looked at me strangely, but measured off fifteen meters of Turkey red calico.",
-            "start": 60.7,
-            "end": 68.62
-          },
-          {
-            "text": "Then she touched the counter and called out, “Cash!”",
-            "start": 68.62,
-            "end": 73.45
-          }
-        ],
-        [
-          {
-            "text": "A young girl with yellow hair appeared.",
-            "start": 73.45,
-            "end": 77.52
-          },
-          {
-            "text": "The woman wrote the number of meters, the name of the goods, her own number, the price, and the amount of money I gave her, on a piece of paper.",
-            "start": 77.52,
-            "end": 88.97
-          },
-          {
-            "text": "She probably wrote some other things, like the color of my eyes and the direction and speed of the wind.",
-            "start": 88.97,
-            "end": 97.37
-          }
-        ],
-        [
-          {
-            "text": "She then copied all this into a little book.",
-            "start": 97.37,
-            "end": 101.37
-          },
-          {
-            "text": "Then she gave the piece of paper, the money, and the Turkey red cloth to the yellow-haired girl.",
-            "start": 101.37,
-            "end": 109.5
-          },
-          {
-            "text": "This girl copied the information into a little book she carried.",
-            "start": 109.5,
-            "end": 114.38
-          },
-          {
-            "text": "Then she went away with the calico, the paper and the money.",
-            "start": 114.38,
-            "end": 120.25
-          }
-        ]
-      ],
-      "audioDuration": 120.25
-    },
-    {
-      "id": "ch4",
-      "num": 4,
-      "title": "Home at Last",
-      "image": "books/a-piece-of-red-calico/images/calico-ch4.jpg",
-      "audio": "books/a-piece-of-red-calico/audio/ch4.mp3",
-      "paragraphs": [
-        "After a very long time, the girl came back, bringing the money I was owed and the package of Turkey red calico. I returned to my office, but had time for very little work the rest of the day. When I reached home I gave the package of calico to my wife. She opened it and declared, “Why, this doesn't match the piece I gave you!”",
-        "“Match it!” I cried. “Oh, no! It doesn't match it. You didn't want that matched. You were mistaken. What you wanted was Turkey red — third counter to the left. I mean, Turkey red is what they use.”",
-        "My wife looked at me in surprise, and then I told her my troubles.",
-        "“Well,” said she, “this Turkey red is much nicer looking than what I had. You've got so much of it that I don't have to use the other at all. I wish I had thought of Turkey red before.”",
-        "“I wish from the bottom of my heart you had,” said I."
-      ],
-      "glossary": [
-        [
-          "I was owed",
-          "my change back"
-        ],
-        [
-          "package",
-          "wrapped parcel"
-        ],
-        [
-          "reached home",
-          "arrived home"
-        ],
-        [
-          "declared",
-          "said loudly"
-        ],
-        [
-          "mistaken",
-          "wrong"
-        ],
-        [
-          "troubles",
-          "problems / hard day"
-        ],
-        [
-          "I wish I had thought",
-          "I regret not thinking"
-        ],
-        [
-          "from the bottom of my heart",
-          "with all my heart, truly"
-        ]
-      ],
-      "safetyRecap": "De retour chez lui après avoir perdu presque toute sa journée, il tend le gros paquet de « Turkey red » à sa femme. Elle s'exclame d'abord que ce n'est pas le bon tissu… puis trouve ce rouge bien plus joli et avoue qu'elle aurait aimé y penser plus tôt. « Moi aussi, du fond du cœur ! » répond son mari.",
-      "cultureNote": "Frank Stockton (1834–1902) était l'un des auteurs humoristiques les plus lus des États-Unis. Cette nouvelle courte (1879) se moque gentiment des tout premiers « department stores » géants qui venaient d'ouvrir dans les grandes villes américaines.",
-      "cliffhanger": "",
-      "syncedParagraphs": [
-        [
-          {
-            "text": "After a very long time, the girl came back, bringing the money I was owed and the package of Turkey red calico.",
-            "start": 0.0,
-            "end": 10.7
-          },
-          {
-            "text": "I returned to my office, but had time for very little work the rest of the day.",
-            "start": 10.7,
-            "end": 17.99
-          },
-          {
-            "text": "When I reached home I gave the package of calico to my wife.",
-            "start": 17.99,
-            "end": 23.74
-          },
-          {
-            "text": "She opened it and declared, “Why, this doesn't match the piece I gave you!”",
-            "start": 23.74,
-            "end": 30.96
-          }
-        ],
-        [
-          {
-            "text": "“Match it!”",
-            "start": 30.96,
-            "end": 31.75
-          },
-          {
-            "text": "I cried.",
-            "start": 31.75,
-            "end": 32.84
-          },
-          {
-            "text": "“Oh, no!",
-            "start": 32.84,
-            "end": 33.74
-          },
-          {
-            "text": "It doesn't match it.",
-            "start": 33.74,
-            "end": 35.2
-          },
-          {
-            "text": "You didn't want that matched.",
-            "start": 35.2,
-            "end": 37.79
-          },
-          {
-            "text": "You were mistaken.",
-            "start": 37.79,
-            "end": 39.42
-          },
-          {
-            "text": "What you wanted was Turkey red — third counter to the left.",
-            "start": 39.42,
-            "end": 44.84
-          },
-          {
-            "text": "I mean, Turkey red is what they use.”",
-            "start": 44.84,
-            "end": 48.8
-          }
-        ],
-        [
-          {
-            "text": "My wife looked at me in surprise, and then I told her my troubles.",
-            "start": 48.8,
-            "end": 55.55
-          }
-        ],
-        [
-          {
-            "text": "“Well,” said she, “this Turkey red is much nicer looking than what I had.",
-            "start": 55.55,
-            "end": 63.3
-          },
-          {
-            "text": "You've got so much of it that I don't have to use the other at all.",
-            "start": 63.3,
-            "end": 69.07
-          },
-          {
-            "text": "I wish I had thought of Turkey red before.”",
-            "start": 69.07,
-            "end": 73.66
-          }
-        ],
-        [
-          {
-            "text": "“I wish from the bottom of my heart you had,” said I.",
-            "start": 73.66,
-            "end": 80.6
-          }
-        ]
-      ],
-      "audioDuration": 80.6
-    }
-  ],
-  "cards": [
-    {
-      "word": "no trouble at all",
-      "quote": "“I told her it would be no trouble at all.”",
-      "syn": "= very easy / happy to help",
-      "fr": "aucun souci / pas de problème"
-    },
-    {
-      "word": "we're out of it",
-      "quote": "“We had it, but we're out of it now.”",
-      "syn": "= sold out / none left",
-      "fr": "on n'en a plus (rupture de stock)"
-    },
-    {
-      "word": "to match",
-      "quote": "“I want it to match this.”",
-      "syn": "= be the exact same color/style",
-      "fr": "être assorti / correspondre exactement"
-    },
-    {
-      "word": "completely sick of",
-      "quote": "“I was completely sick of red calico.”",
-      "syn": "= totally fed up with",
-      "fr": "en avoir complètement marre de"
-    },
-    {
-      "word": "surrendered",
-      "quote": "“Turkey red again! I surrendered.”",
-      "syn": "= gave up",
-      "fr": "j'ai capitulé / j'ai laissé tomber"
-    },
-    {
-      "word": "from the bottom of my heart",
-      "quote": "“I wish from the bottom of my heart you had.”",
-      "syn": "= truly, sincerely",
-      "fr": "du fond du cœur"
-    }
-  ],
-  "cdiPicks": [
-    {
-      "title": "Diary of a Wimpy Kid",
-      "author": "Jeff Kinney",
-      "level": "A2",
-      "why": "Humour du quotidien, phrases courtes et dessins en marge : parfait pour démarrer la lecture VO en 4e/3e."
-    },
-    {
-      "title": "Matilda",
-      "author": "Roald Dahl",
-      "level": "A2+",
-      "why": "Drôle, rythmé, vocabulaire concret et personnages inoubliables (disponible aussi en livre audio au CDI)."
-    },
-    {
-      "title": "The Lady, or the Tiger? (VOA Special English)",
-      "author": "Frank Stockton",
-      "level": "A2+",
-      "why": "Du même auteur : un dilemme royal célèbre avec une fin ouverte qui lance toujours un débat en classe !"
-    }
-  ]
+    "id":  "a-piece-of-red-calico",
+    "lang":  "en",
+    "langLabel":  "Anglais",
+    "ttsLang":  "en-US",
+    "title":  "A Piece of Red Calico",
+    "author":  "Frank Stockton (VOA Special English)",
+    "year":  1879,
+    "levelTag":  "4e / 3e · A2 Facile",
+    "levelGroup":  "a2",
+    "genre":  "Comédie · Quiproquo",
+    "readingTime":  "7 min",
+    "wordCount":  1110,
+    "audioBadge":  "Voix humaine lente · VOA",
+    "cover":  "books/a-piece-of-red-calico/images/cover-red-calico.jpg",
+    "pitch":  "Sa femme lui demande juste un petit morceau de tissu rouge en ville. Un achat tout simple ? C'était sans compter les grands magasins…",
+    "credits":  "Texte & audio lent : VOA Learning English (learningenglish.voanews.com, domaine public), d'après Frank Stockton (1879, domaine public), lu par Steve Ember. Illustrations originales CC BY-SA 4.0.",
+    "chapters":  [
+                     {
+                         "id":  "ch1",
+                         "num":  1,
+                         "title":  "Miss Stone's Counter",
+                         "image":  "books/a-piece-of-red-calico/images/calico-ch1.jpg",
+                         "audio":  "books/a-piece-of-red-calico/audio/ch1.mp3",
+                         "paragraphs":  [
+                                            "I was going to town one morning when my wife gave me a little piece of red calico cloth. She asked me if I would have time, during the day, to buy her two and a half meters of calico cloth like that. I told her that it would be no trouble at all. Putting the piece of brightly colored cloth in my pocket, I took the train to the city.",
+                                            "During the day, I stopped in at a large store. I saw a man walking the floor and asked him where I could see some red calico.",
+                                            "“This way, sir.” And he led me up the store. “Miss Stone,” said he to a young woman, “show this gentleman some red calico.”",
+                                            "“What kind of red do you want?” asked Miss Stone.",
+                                            "I showed her the little piece of calico cloth that my wife had given me. She looked at it and gave it back to me. Then she took down a great roll of cloth and spread it out on the counter.",
+                                            "“Why, that isn't the right kind of red!” said I.",
+                                            "“No, not exactly,” said she; “but it looks nicer than your sample.”",
+                                            "“That may be,” said I, “but, you see, I want it to look like this piece. There is something already made of this kind of calico which needs to be enlarged or fixed or something. I want some calico of the same shade.”",
+                                            "The girl made no answer, but took down another roll of cloth.",
+                                            "“That's the right color,” said she.",
+                                            "“Yes,” I answered, “but it is striped.”",
+                                            "“Stripes are worn more than anything else in calicoes,” said she.",
+                                            "“Yes, but this isn't to be worn,” I said. “It's for a piece of furniture, I think. At any rate, I want perfectly plain material, to go with something already in use.”",
+                                            "“Well, I don't think you can find it perfectly plain unless you get Turkey red,” she said.",
+                                            "“What is Turkey red?” I asked.",
+                                            "“Turkey red is perfectly plain in calicoes,” she answered.",
+                                            "“Well, let me see some.”",
+                                            "“We haven't any Turkey red calico left,” she said, “but we have some very nice plain calicoes in other colors.”",
+                                            "“I don't want any other color. I want cloth to go with this.”",
+                                            "“It's hard to find low-cost calico like that,” she said. And so I left her."
+                                        ],
+                         "glossary":  [
+                                          [
+                                              "calico cloth",
+                                              "simple cotton fabric",
+                                              "tissu de coton simple (calicot)"
+                                          ],
+                                          [
+                                              "no trouble at all",
+                                              "very easy, no problem",
+                                              "aucun problème, très facile"
+                                          ],
+                                          [
+                                              "spread it out",
+                                              "opened it flat",
+                                              "l'étaler bien à plat"
+                                          ],
+                                          [
+                                              "counter",
+                                              "long shop table",
+                                              "comptoir de magasin"
+                                          ],
+                                          [
+                                              "sample",
+                                              "small test piece",
+                                              "échantillon"
+                                          ],
+                                          [
+                                              "enlarged",
+                                              "made bigger",
+                                              "agrandi"
+                                          ],
+                                          [
+                                              "shade",
+                                              "exact color tone",
+                                              "nuance / teinte exacte"
+                                          ],
+                                          [
+                                              "striped",
+                                              "with lines of color",
+                                              "rayé"
+                                          ],
+                                          [
+                                              "furniture",
+                                              "chairs, sofas, tables",
+                                              "meubles"
+                                          ],
+                                          [
+                                              "At any rate",
+                                              "Anyway",
+                                              "en tout cas / quoi qu'il en soit"
+                                          ],
+                                          [
+                                              "plain",
+                                              "one solid color, no pattern",
+                                              "uni (sans motif)"
+                                          ],
+                                          [
+                                              "low-cost",
+                                              "cheap, inexpensive",
+                                              "peu coûteux, bon marché"
+                                          ]
+                                      ],
+                         "safetyRecap":  "Le narrateur part en ville en train : sa femme lui a confié un petit échantillon de tissu rouge (calicot) pour en acheter 2,5 mètres identiques. Dans le premier grand magasin, la vendeuse Miss Stone lui propose d'abord un autre rouge, puis un tissu rayé, puis lui parle du « rouge de Turquie »… dont ils n'ont plus aucun rouleau.",
+                         "cultureNote":  "Au XIXe siècle, le « calico » était un tissu en coton bon marché très courant aux États-Unis, et le « Turkey red » (rouge d'Andrinople / de Turquie) désignait une teinture rouge vif unie très célèbre qui ne décolorait pas au lavage.",
+                         "cliffhanger":  "Un simple morceau de tissu rouge, ça ne peut pas être si difficile à trouver… Direction le magasin suivant !",
+                         "challenge":  {
+                                           "type":  "fill",
+                                           "title":  "Fixe 4 mots clés du shopping (Chapitre 1)",
+                                           "prompt":  "Tape sur un mot en haut, puis sur le blanc qui correspond :",
+                                           "words":  [
+                                                         "sample",
+                                                         "counter",
+                                                         "striped",
+                                                         "plain"
+                                                     ],
+                                           "items":  [
+                                                         {
+                                                             "before":  "My wife gave me a tiny ",
+                                                             "answer":  "sample",
+                                                             "after":  " of red cloth in my pocket.",
+                                                             "hint":  "échantillon"
+                                                         },
+                                                         {
+                                                             "before":  "The saleswoman put the big roll of cloth on the ",
+                                                             "answer":  "counter",
+                                                             "after":  ".",
+                                                             "hint":  "comptoir"
+                                                         },
+                                                         {
+                                                             "before":  "I don't want a ",
+                                                             "answer":  "striped",
+                                                             "after":  " shirt with white and red lines.",
+                                                             "hint":  "à rayures"
+                                                         },
+                                                         {
+                                                             "before":  "I just need ",
+                                                             "answer":  "plain",
+                                                             "after":  " red fabric with no pattern.",
+                                                             "hint":  "uni, sans motif"
+                                                         }
+                                                     ]
+                                       },
+                         "syncedParagraphs":  [
+                                                  [
+                                                      {
+                                                          "text":  "I was going to town one morning when my wife gave me a little piece of red calico cloth.",
+                                                          "start":  0.0,
+                                                          "end":  8.91
+                                                      },
+                                                      {
+                                                          "text":  "She asked me if I would have time, during the day, to buy her two and a half meters of calico cloth like that.",
+                                                          "start":  8.91,
+                                                          "end":  19.55
+                                                      },
+                                                      {
+                                                          "text":  "I told her that it would be no trouble at all.",
+                                                          "start":  19.55,
+                                                          "end":  23.97
+                                                      },
+                                                      {
+                                                          "text":  "Putting the piece of brightly colored cloth in my pocket, I took the train to the city.",
+                                                          "start":  23.97,
+                                                          "end":  31.65
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "During the day, I stopped in at a large store.",
+                                                          "start":  31.65,
+                                                          "end":  36.35
+                                                      },
+                                                      {
+                                                          "text":  "I saw a man walking the floor and asked him where I could see some red calico.",
+                                                          "start":  36.35,
+                                                          "end":  44.05
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“This way, sir.”",
+                                                          "start":  44.05,
+                                                          "end":  45.24
+                                                      },
+                                                      {
+                                                          "text":  "And he led me up the store.",
+                                                          "start":  45.24,
+                                                          "end":  48.21
+                                                      },
+                                                      {
+                                                          "text":  "“Miss Stone,” said he to a young woman, “show this gentleman some red calico.”",
+                                                          "start":  48.21,
+                                                          "end":  54.85
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“What kind of red do you want?” asked Miss Stone.",
+                                                          "start":  54.85,
+                                                          "end":  59.56
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I showed her the little piece of calico cloth that my wife had given me.",
+                                                          "start":  59.56,
+                                                          "end":  65.94
+                                                      },
+                                                      {
+                                                          "text":  "She looked at it and gave it back to me.",
+                                                          "start":  65.94,
+                                                          "end":  69.5
+                                                      },
+                                                      {
+                                                          "text":  "Then she took down a great roll of cloth and spread it out on the counter.",
+                                                          "start":  69.5,
+                                                          "end":  76.32
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Why, that isn't the right kind of red!” said I.",
+                                                          "start":  76.32,
+                                                          "end":  81.42
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“No, not exactly,” said she; “but it looks nicer than your sample.”",
+                                                          "start":  81.42,
+                                                          "end":  88.24
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“That may be,” said I, “but, you see, I want it to look like this piece.",
+                                                          "start":  88.24,
+                                                          "end":  94.57
+                                                      },
+                                                      {
+                                                          "text":  "There is something already made of this kind of calico which needs to be enlarged or fixed or something.",
+                                                          "start":  94.57,
+                                                          "end":  103.55
+                                                      },
+                                                      {
+                                                          "text":  "I want some calico of the same shade.”",
+                                                          "start":  103.55,
+                                                          "end":  107.6
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "The girl made no answer, but took down another roll of cloth.",
+                                                          "start":  107.6,
+                                                          "end":  113.33
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“That's the right color,” said she.",
+                                                          "start":  113.33,
+                                                          "end":  116.69
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Yes,” I answered, “but it is striped.”",
+                                                          "start":  116.69,
+                                                          "end":  120.82
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Stripes are worn more than anything else in calicoes,” said she.",
+                                                          "start":  120.82,
+                                                          "end":  126.38
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Yes, but this isn't to be worn,” I said.",
+                                                          "start":  126.38,
+                                                          "end":  129.9
+                                                      },
+                                                      {
+                                                          "text":  "“It's for a piece of furniture, I think.",
+                                                          "start":  129.9,
+                                                          "end":  133.0
+                                                      },
+                                                      {
+                                                          "text":  "At any rate, I want perfectly plain material, to go with something already in use.”",
+                                                          "start":  133.0,
+                                                          "end":  140.75
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Well, I don't think you can find it perfectly plain unless you get Turkey red,” she said.",
+                                                          "start":  140.75,
+                                                          "end":  148.75
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“What is Turkey red?”",
+                                                          "start":  148.75,
+                                                          "end":  151.06
+                                                      },
+                                                      {
+                                                          "text":  "I asked.",
+                                                          "start":  151.06,
+                                                          "end":  152.2
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Turkey red is perfectly plain in calicoes,” she answered.",
+                                                          "start":  152.2,
+                                                          "end":  157.55
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Well, let me see some.”",
+                                                          "start":  157.55,
+                                                          "end":  159.99
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“We haven't any Turkey red calico left,” she said, “but we have some very nice plain calicoes in other colors.”",
+                                                          "start":  159.99,
+                                                          "end":  170.4
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“I don't want any other color.",
+                                                          "start":  170.4,
+                                                          "end":  173.38
+                                                      },
+                                                      {
+                                                          "text":  "I want cloth to go with this.”",
+                                                          "start":  173.38,
+                                                          "end":  176.57
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“It's hard to find low-cost calico like that,” she said.",
+                                                          "start":  176.57,
+                                                          "end":  182.02
+                                                      },
+                                                      {
+                                                          "text":  "And so I left her.",
+                                                          "start":  182.02,
+                                                          "end":  185.05
+                                                      }
+                                                  ]
+                                              ],
+                         "audioDuration":  185.05
+                     },
+                     {
+                         "id":  "ch2",
+                         "num":  2,
+                         "title":  "Upstairs, Downstairs, Sixth Floor",
+                         "image":  "books/a-piece-of-red-calico/images/calico-ch2.jpg",
+                         "audio":  "books/a-piece-of-red-calico/audio/ch2.mp3",
+                         "paragraphs":  [
+                                            "I next went into a store a few doors up the street. I gave a salesman my sample, and asked: “Have you any calico like this?”",
+                                            "“Yes, sir,” said he. “Third counter to the right.”",
+                                            "I went to the third counter to the right. A man there looked at my sample on both sides. Then he said: “We haven't any of this.”",
+                                            "“I was told you had,” said I.",
+                                            "“We had it, but we're out of it now. You'll get that from an upholsterer, someone who recovers furniture.”",
+                                            "I went across the street to the upholsterer's store.",
+                                            "“Have you anything like this?” I asked.",
+                                            "“No,” said the man, “we haven't. Is it for furniture?”",
+                                            "“Yes,” I answered.",
+                                            "“Then Turkey red is what you want.”",
+                                            "“Is Turkey red just like this?” I asked.",
+                                            "“No,” said he, “but it's much better.”",
+                                            "“That makes no difference to me,” I said. “I want something just like this.”",
+                                            "“But they don't use that for furniture,” he said.",
+                                            "“I should think people could use anything they wanted for furniture,” I said, somewhat sharply.",
+                                            "“They can, but they don't,” he said, calmly. “They don't use red like that. They use Turkey red.”",
+                                            "I said no more, but left. The next place I visited was a very large store. Of the first salesman I saw, I asked if they sold red calico like my sample.",
+                                            "“You'll find that on the second floor,” said he.",
+                                            "I went up the steps. There I asked a man: “Where will I find red calico?”",
+                                            "“In the far room to the left. Over there.” And he pointed to a distant corner.",
+                                            "I walked through the crowds of purchasers and salespeople, and around the counters and tables filled with goods, to the far room to the left. When I got there I asked for red calico.",
+                                            "“The second counter down this side,” said the man. I went there and produced my sample.",
+                                            "“Calicoes are downstairs,” said the man.",
+                                            "“They told me they were up here,” I said.",
+                                            "“Not these plain goods. You'll find them downstairs at the back of the store, over on that side.”",
+                                            "I went downstairs to the back of the store. “Where will I find red calico like this?” I asked.",
+                                            "“Next counter but one,” said the man, walking with me in the direction he pointed out.",
+                                            "“Dunn, show this man red calicoes.” Mr. Dunn took my sample and looked at it.",
+                                            "“We haven't this shade in that quality of goods,” he said.",
+                                            "“Well, do you have it in any quality of goods?” I asked.",
+                                            "“Yes; we've got it finer.” And he took down a piece of calico, and unrolled a meter or two of it on the counter.",
+                                            "“That's not this shade,” I said.",
+                                            "“No,” said he. “It is finer and the color is better.”",
+                                            "“I want it to match this,” I said.",
+                                            "“I thought you didn't care about the match,” said the salesman. “You said you didn't care for the quality of the goods. You know you can't match goods unless you take into consideration quality and color both. If you want that quality of goods in red, you ought to get Turkey red.”",
+                                            "I did not think it necessary to answer this comment, but said: “Then you've got nothing like this?”",
+                                            "“No, sir. But perhaps they may have it in the upholstery department on the sixth floor.” So I got in the elevator and went to the sixth floor.",
+                                            "“Have you any red material like this?” I said to a young man.",
+                                            "“Red material? Upholstery department -- other end of this floor.”",
+                                            "I went to the other end of the floor. “I want some red calico,” I said to a man.",
+                                            "“Furniture goods?” he asked.",
+                                            "“Yes,” said I.",
+                                            "“Fourth counter to the left.”",
+                                            "I went to the fourth counter to the left, and showed my sample to a salesman. He looked at it, and said, “You'll get this down on the first floor -- calico department.”",
+                                            "I went down in the elevator, and out on the street. I was completely sick of red calico.",
+                                            "But I decided to make one more effort.",
+                                            "My wife had bought her red calico not long before, and there must be some to be had somewhere. I should have asked her where she got it. But I thought a simple little thing like that could be bought anywhere."
+                                        ],
+                         "glossary":  [
+                                          [
+                                              "we're out of it",
+                                              "we have none left",
+                                              "nous n'en avons plus (en rupture)"
+                                          ],
+                                          [
+                                              "upholsterer",
+                                              "furniture-fabric shop",
+                                              "tapissier / vendeur de tissus d'ameublement"
+                                          ],
+                                          [
+                                              "somewhat sharply",
+                                              "a little angrily",
+                                              "un peu sèchement"
+                                          ],
+                                          [
+                                              "purchasers",
+                                              "shoppers / buyers",
+                                              "acheteurs / clients"
+                                          ],
+                                          [
+                                              "goods",
+                                              "products for sale",
+                                              "marchandises / articles"
+                                          ],
+                                          [
+                                              "produced",
+                                              "took out and showed",
+                                              "a sorti et montré"
+                                          ],
+                                          [
+                                              "finer",
+                                              "better quality, softer",
+                                              "de meilleure qualité, plus fin"
+                                          ],
+                                          [
+                                              "match",
+                                              "be the exact same as",
+                                              "correspondre exactement à"
+                                          ],
+                                          [
+                                              "take into consideration",
+                                              "think carefully about",
+                                              "prendre en compte"
+                                          ],
+                                          [
+                                              "elevator",
+                                              "lift between floors",
+                                              "ascenseur"
+                                          ],
+                                          [
+                                              "completely sick of",
+                                              "totally fed up with",
+                                              "complètement exaspéré par"
+                                          ],
+                                          [
+                                              "effort",
+                                              "try / attempt",
+                                              "tentative / effort"
+                                          ]
+                                      ],
+                         "safetyRecap":  "Le parcours du combattant commence : le 2e magasin n'en a plus ; le tapissier insiste qu'il faut du « Turkey red » ; puis un immense grand magasin l'envoie au 2e étage, au fond à gauche, puis redescendre au rez-de-chaussée chez M. Dunn, puis prendre l'ascenseur jusqu'au 6e étage… où on le renvoie au 1er étage ! Il sort écœuré, mais tente une toute dernière boutique.",
+                         "cultureNote":  "Attention à un détail culturel américain : aux États-Unis, « the first floor » désigne le rez-de-chaussée, et « the second floor » le 1er étage ! Et « elevator » (US) correspond à « lift » (UK).",
+                         "cliffhanger":  "Une dernière boutique. Va-t-il enfin trouver le bon tissu… ou craquer complètement ?",
+                         "challenge":  {
+                                           "type":  "quiz",
+                                           "title":  "Comprends les répliques du grand magasin (Chapitre 2)",
+                                           "questions":  [
+                                                             {
+                                                                 "q":  "« We had it, but we're out of it now. » Que répond le vendeur ?",
+                                                                 "options":  [
+                                                                                 "Il est en rupture de stock (il n'y en a plus)",
+                                                                                 "Le magasin ferme maintenant",
+                                                                                 "Le tissu est exposé dehors"
+                                                                             ],
+                                                                 "correct":  0
+                                                             },
+                                                             {
+                                                                 "q":  "« I want it to match this. » Que veut le narrateur ?",
+                                                                 "options":  [
+                                                                                 "Un tissu moins cher que son échantillon",
+                                                                                 "Un tissu qui soit exactement pareil que son échantillon",
+                                                                                 "Un tissu pour jouer un match"
+                                                                             ],
+                                                                 "correct":  1
+                                                             },
+                                                             {
+                                                                 "q":  "« So I got in the elevator and went to the sixth floor. »",
+                                                                 "options":  [
+                                                                                 "Il prend l'escalier jusqu'au sous-sol",
+                                                                                 "Il sort prendre le train",
+                                                                                 "Il prend l'ascenseur jusqu'au 6e étage"
+                                                                             ],
+                                                                 "correct":  2
+                                                             },
+                                                             {
+                                                                 "q":  "« I was completely sick of red calico. »",
+                                                                 "options":  [
+                                                                                 "Il en avait complètement ras-le-bol du calicot rouge",
+                                                                                 "Le tissu rouge lui a donné la grippe",
+                                                                                 "Il voulait encore plus de tissu rouge"
+                                                                             ],
+                                                                 "correct":  0
+                                                             }
+                                                         ]
+                                       },
+                         "syncedParagraphs":  [
+                                                  [
+                                                      {
+                                                          "text":  "I next went into a store a few doors up the street.",
+                                                          "start":  0.0,
+                                                          "end":  4.63
+                                                      },
+                                                      {
+                                                          "text":  "I gave a salesman my sample, and asked: “Have you any calico like this?”",
+                                                          "start":  4.63,
+                                                          "end":  10.96
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Yes, sir,” said he.",
+                                                          "start":  10.96,
+                                                          "end":  12.89
+                                                      },
+                                                      {
+                                                          "text":  "“Third counter to the right.”",
+                                                          "start":  12.89,
+                                                          "end":  14.82
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I went to the third counter to the right.",
+                                                          "start":  14.82,
+                                                          "end":  18.15
+                                                      },
+                                                      {
+                                                          "text":  "A man there looked at my sample on both sides.",
+                                                          "start":  18.15,
+                                                          "end":  22.1
+                                                      },
+                                                      {
+                                                          "text":  "Then he said: “We haven't any of this.”",
+                                                          "start":  22.1,
+                                                          "end":  25.87
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“I was told you had,” said I.",
+                                                          "start":  25.87,
+                                                          "end":  28.82
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“We had it, but we're out of it now.",
+                                                          "start":  28.82,
+                                                          "end":  31.58
+                                                      },
+                                                      {
+                                                          "text":  "You'll get that from an upholsterer, someone who recovers furniture.”",
+                                                          "start":  31.58,
+                                                          "end":  36.97
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I went across the street to the upholsterer's store.",
+                                                          "start":  36.97,
+                                                          "end":  41.36
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Have you anything like this?”",
+                                                          "start":  41.36,
+                                                          "end":  43.64
+                                                      },
+                                                      {
+                                                          "text":  "I asked.",
+                                                          "start":  43.64,
+                                                          "end":  44.91
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“No,” said the man, “we haven't.",
+                                                          "start":  44.91,
+                                                          "end":  48.1
+                                                      },
+                                                      {
+                                                          "text":  "Is it for furniture?”",
+                                                          "start":  48.1,
+                                                          "end":  49.76
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Yes,” I answered.",
+                                                          "start":  49.76,
+                                                          "end":  51.57
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Then Turkey red is what you want.”",
+                                                          "start":  51.57,
+                                                          "end":  54.16
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Is Turkey red just like this?”",
+                                                          "start":  54.16,
+                                                          "end":  57.46
+                                                      },
+                                                      {
+                                                          "text":  "I asked.",
+                                                          "start":  57.46,
+                                                          "end":  58.6
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“No,” said he, “but it's much better.”",
+                                                          "start":  58.6,
+                                                          "end":  62.79
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“That makes no difference to me,” I said.",
+                                                          "start":  62.79,
+                                                          "end":  66.42
+                                                      },
+                                                      {
+                                                          "text":  "“I want something just like this.”",
+                                                          "start":  66.42,
+                                                          "end":  69.61
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“But they don't use that for furniture,” he said.",
+                                                          "start":  69.61,
+                                                          "end":  73.34
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“I should think people could use anything they wanted for furniture,” I said, somewhat sharply.",
+                                                          "start":  73.34,
+                                                          "end":  80.91
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“They can, but they don't,” he said, calmly.",
+                                                          "start":  80.91,
+                                                          "end":  85.13
+                                                      },
+                                                      {
+                                                          "text":  "“They don't use red like that.",
+                                                          "start":  85.13,
+                                                          "end":  88.01
+                                                      },
+                                                      {
+                                                          "text":  "They use Turkey red.”",
+                                                          "start":  88.01,
+                                                          "end":  90.34
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I said no more, but left.",
+                                                          "start":  90.34,
+                                                          "end":  93.61
+                                                      },
+                                                      {
+                                                          "text":  "The next place I visited was a very large store.",
+                                                          "start":  93.61,
+                                                          "end":  98.23
+                                                      },
+                                                      {
+                                                          "text":  "Of the first salesman I saw, I asked if they sold red calico like my sample.",
+                                                          "start":  98.23,
+                                                          "end":  105.58
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“You'll find that on the second floor,” said he.",
+                                                          "start":  105.58,
+                                                          "end":  109.88
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I went up the steps.",
+                                                          "start":  109.88,
+                                                          "end":  111.38
+                                                      },
+                                                      {
+                                                          "text":  "There I asked a man: “Where will I find red calico?”",
+                                                          "start":  111.38,
+                                                          "end":  117.26
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“In the far room to the left.",
+                                                          "start":  117.26,
+                                                          "end":  119.98
+                                                      },
+                                                      {
+                                                          "text":  "Over there.”",
+                                                          "start":  119.98,
+                                                          "end":  121.19
+                                                      },
+                                                      {
+                                                          "text":  "And he pointed to a distant corner.",
+                                                          "start":  121.19,
+                                                          "end":  123.86
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I walked through the crowds of purchasers and salespeople, and around the counters and tables filled with goods, to the far room to the left.",
+                                                          "start":  123.86,
+                                                          "end":  135.3
+                                                      },
+                                                      {
+                                                          "text":  "When I got there I asked for red calico.",
+                                                          "start":  135.3,
+                                                          "end":  139.02
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“The second counter down this side,” said the man.",
+                                                          "start":  139.02,
+                                                          "end":  143.48
+                                                      },
+                                                      {
+                                                          "text":  "I went there and produced my sample.",
+                                                          "start":  143.48,
+                                                          "end":  147.45
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Calicoes are downstairs,” said the man.",
+                                                          "start":  147.45,
+                                                          "end":  151.58
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“They told me they were up here,” I said.",
+                                                          "start":  151.58,
+                                                          "end":  155.26
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Not these plain goods.",
+                                                          "start":  155.26,
+                                                          "end":  157.27
+                                                      },
+                                                      {
+                                                          "text":  "You'll find them downstairs at the back of the store, over on that side.”",
+                                                          "start":  157.27,
+                                                          "end":  163.27
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I went downstairs to the back of the store.",
+                                                          "start":  163.27,
+                                                          "end":  166.78
+                                                      },
+                                                      {
+                                                          "text":  "“Where will I find red calico like this?”",
+                                                          "start":  166.78,
+                                                          "end":  170.62
+                                                      },
+                                                      {
+                                                          "text":  "I asked.",
+                                                          "start":  170.62,
+                                                          "end":  171.77
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Next counter but one,” said the man, walking with me in the direction he pointed out.",
+                                                          "start":  171.77,
+                                                          "end":  178.38
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Dunn, show this man red calicoes.”",
+                                                          "start":  178.38,
+                                                          "end":  182.02
+                                                      },
+                                                      {
+                                                          "text":  "Mr. Dunn took my sample and looked at it.",
+                                                          "start":  182.02,
+                                                          "end":  186.03
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“We haven't this shade in that quality of goods,” he said.",
+                                                          "start":  186.03,
+                                                          "end":  191.02
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Well, do you have it in any quality of goods?”",
+                                                          "start":  191.02,
+                                                          "end":  195.32
+                                                      },
+                                                      {
+                                                          "text":  "I asked.",
+                                                          "start":  195.32,
+                                                          "end":  196.5
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Yes; we've got it finer.”",
+                                                          "start":  196.5,
+                                                          "end":  198.86
+                                                      },
+                                                      {
+                                                          "text":  "And he took down a piece of calico, and unrolled a meter or two of it on the counter.",
+                                                          "start":  198.86,
+                                                          "end":  205.39
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“That's not this shade,” I said.",
+                                                          "start":  205.39,
+                                                          "end":  208.97
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“No,” said he.",
+                                                          "start":  208.97,
+                                                          "end":  210.85
+                                                      },
+                                                      {
+                                                          "text":  "“It is finer and the color is better.”",
+                                                          "start":  210.85,
+                                                          "end":  213.6
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“I want it to match this,” I said.",
+                                                          "start":  213.6,
+                                                          "end":  217.61
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“I thought you didn't care about the match,” said the salesman.",
+                                                          "start":  217.61,
+                                                          "end":  222.44
+                                                      },
+                                                      {
+                                                          "text":  "“You said you didn't care for the quality of the goods.",
+                                                          "start":  222.44,
+                                                          "end":  226.62
+                                                      },
+                                                      {
+                                                          "text":  "You know you can't match goods unless you take into consideration quality and color both.",
+                                                          "start":  226.62,
+                                                          "end":  234.86
+                                                      },
+                                                      {
+                                                          "text":  "If you want that quality of goods in red, you ought to get Turkey red.”",
+                                                          "start":  234.86,
+                                                          "end":  241.24
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I did not think it necessary to answer this comment, but said: “Then you've got nothing like this?”",
+                                                          "start":  241.24,
+                                                          "end":  249.51
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“No, sir.",
+                                                          "start":  249.51,
+                                                          "end":  250.54
+                                                      },
+                                                      {
+                                                          "text":  "But perhaps they may have it in the upholstery department on the sixth floor.”",
+                                                          "start":  250.54,
+                                                          "end":  256.11
+                                                      },
+                                                      {
+                                                          "text":  "So I got in the elevator and went to the sixth floor.",
+                                                          "start":  256.11,
+                                                          "end":  260.96
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Have you any red material like this?”",
+                                                          "start":  260.96,
+                                                          "end":  265.1
+                                                      },
+                                                      {
+                                                          "text":  "I said to a young man.",
+                                                          "start":  265.1,
+                                                          "end":  266.94
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Red material?",
+                                                          "start":  266.94,
+                                                          "end":  268.46
+                                                      },
+                                                      {
+                                                          "text":  "Upholstery department -- other end of this floor.”",
+                                                          "start":  268.46,
+                                                          "end":  272.08
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I went to the other end of the floor.",
+                                                          "start":  272.08,
+                                                          "end":  274.96
+                                                      },
+                                                      {
+                                                          "text":  "“I want some red calico,” I said to a man.",
+                                                          "start":  274.96,
+                                                          "end":  279.22
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Furniture goods?” he asked.",
+                                                          "start":  279.22,
+                                                          "end":  281.81
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Yes,” said I.",
+                                                          "start":  281.81,
+                                                          "end":  283.71
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Fourth counter to the left.”",
+                                                          "start":  283.71,
+                                                          "end":  285.98
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I went to the fourth counter to the left, and showed my sample to a salesman.",
+                                                          "start":  285.98,
+                                                          "end":  292.62
+                                                      },
+                                                      {
+                                                          "text":  "He looked at it, and said, “You'll get this down on the first floor -- calico department.”",
+                                                          "start":  292.62,
+                                                          "end":  299.85
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "I went down in the elevator, and out on the street.",
+                                                          "start":  299.85,
+                                                          "end":  304.55
+                                                      },
+                                                      {
+                                                          "text":  "I was completely sick of red calico.",
+                                                          "start":  304.55,
+                                                          "end":  308.82
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "But I decided to make one more effort.",
+                                                          "start":  308.82,
+                                                          "end":  312.62
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "My wife had bought her red calico not long before, and there must be some to be had somewhere.",
+                                                          "start":  312.62,
+                                                          "end":  321.42
+                                                      },
+                                                      {
+                                                          "text":  "I should have asked her where she got it.",
+                                                          "start":  321.42,
+                                                          "end":  325.3
+                                                      },
+                                                      {
+                                                          "text":  "But I thought a simple little thing like that could be bought anywhere.",
+                                                          "start":  325.3,
+                                                          "end":  330.55
+                                                      }
+                                                  ]
+                                              ],
+                         "audioDuration":  330.55
+                     },
+                     {
+                         "id":  "ch3",
+                         "num":  3,
+                         "title":  "I Surrender! Fifteen Meters!",
+                         "image":  "books/a-piece-of-red-calico/images/calico-ch3.jpg",
+                         "audio":  "books/a-piece-of-red-calico/audio/ch3.mp3",
+                         "paragraphs":  [
+                                            "I went into another large store. As I entered the door, a sudden nervousness took hold of me. I just could not take out that piece of red calico again. If I had had any other kind of a cloth, I think I would have asked them if they could match that.",
+                                            "But I stepped up to a young woman and presented my sample, with the usual question.",
+                                            "“Back room, counter on the left,” she said. I went there.",
+                                            "“Have you any red calico like this?” I asked the saleswoman.",
+                                            "“No, sir,” she said, “but we have it in Turkey red.”",
+                                            "Turkey red again! I surrendered.",
+                                            "“All right,” I said, “give me Turkey red.”",
+                                            "“How much, sir?” she asked.",
+                                            "“I don't know -- say fifteen meters.”",
+                                            "She looked at me strangely, but measured off fifteen meters of Turkey red calico. Then she touched the counter and called out, “Cash!”",
+                                            "A young girl with yellow hair appeared. The woman wrote the number of meters, the name of the goods, her own number, the price, and the amount of money I gave her, on a piece of paper. She probably wrote some other things, like the color of my eyes and the direction and speed of the wind.",
+                                            "She then copied all this into a little book. Then she gave the piece of paper, the money, and the Turkey red cloth to the yellow-haired girl. This girl copied the information into a little book she carried. Then she went away with the calico, the paper and the money."
+                                        ],
+                         "glossary":  [
+                                          [
+                                              "nervousness",
+                                              "stressed, anxious feeling",
+                                              "nervosité, trac"
+                                          ],
+                                          [
+                                              "stepped up to",
+                                              "walked over to",
+                                              "s'est approché de"
+                                          ],
+                                          [
+                                              "surrendered",
+                                              "gave up fighting",
+                                              "a abandonné / s'est rendu"
+                                          ],
+                                          [
+                                              "measured off",
+                                              "cut to the exact length",
+                                              "a mesuré et coupé"
+                                          ],
+                                          [
+                                              "Cash!",
+                                              "call for the payment runner",
+                                              "À la caisse ! (appel au garçon de caisse)"
+                                          ],
+                                          [
+                                              "amount",
+                                              "total sum",
+                                              "montant total"
+                                          ],
+                                          [
+                                              "speed of the wind",
+                                              "joking exaggeration",
+                                              "à la vitesse du vent"
+                                          ]
+                                      ],
+                         "safetyRecap":  "Dans le dernier magasin, on lui propose encore du « Turkey red ». Épuisé, il capitule et commande carrément quinze mètres ! S'ensuit une scène absurde où la vendeuse et une petite « cash-girl » blonde recopient une montagne d'informations dans leurs carnets avant de disparaître avec le tissu et son argent.",
+                         "cultureNote":  "Dans les grands magasins américains des années 1880, les vendeurs ne touchaient pas la caisse : ils criaient « Cash! » et des enfants employés comme « cash-girls » ou « cash-boys » couraient porter l'argent, le reçu et le paquet à la caisse centrale avant de rapporter la monnaie.",
+                         "cliffhanger":  "Il rentre chez lui avec un paquet géant qui ne correspond même pas à l'échantillon… Comment sa femme va-t-elle réagir ?",
+                         "challenge":  {
+                                           "type":  "spot",
+                                           "title":  "Chasse à l'humour : repère 5 mots clés du Chapitre 3",
+                                           "prompt":  "Clique sur les 5 mots qui montrent que le narrateur craque face à l'absurdité du magasin :",
+                                           "text":  "A sudden *nervousness* took hold of me at the door. Turkey red again! I *surrendered* and ordered *fifteen* meters. The saleswoman *copied* everything into a little book—even the *speed* of the wind!"
+                                       },
+                         "syncedParagraphs":  [
+                                                  [
+                                                      {
+                                                          "text":  "I went into another large store.",
+                                                          "start":  0.0,
+                                                          "end":  3.45
+                                                      },
+                                                      {
+                                                          "text":  "As I entered the door, a sudden nervousness took hold of me.",
+                                                          "start":  3.45,
+                                                          "end":  8.98
+                                                      },
+                                                      {
+                                                          "text":  "I just could not take out that piece of red calico again.",
+                                                          "start":  8.98,
+                                                          "end":  15.01
+                                                      },
+                                                      {
+                                                          "text":  "If I had had any other kind of a cloth, I think I would have asked them if they could match that.",
+                                                          "start":  15.01,
+                                                          "end":  23.14
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "But I stepped up to a young woman and presented my sample, with the usual question.",
+                                                          "start":  23.14,
+                                                          "end":  30.46
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Back room, counter on the left,” she said.",
+                                                          "start":  30.46,
+                                                          "end":  34.1
+                                                      },
+                                                      {
+                                                          "text":  "I went there.",
+                                                          "start":  34.1,
+                                                          "end":  35.69
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Have you any red calico like this?”",
+                                                          "start":  35.69,
+                                                          "end":  39.0
+                                                      },
+                                                      {
+                                                          "text":  "I asked the saleswoman.",
+                                                          "start":  39.0,
+                                                          "end":  41.08
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“No, sir,” she said, “but we have it in Turkey red.”",
+                                                          "start":  41.08,
+                                                          "end":  46.12
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "Turkey red again!",
+                                                          "start":  46.12,
+                                                          "end":  48.38
+                                                      },
+                                                      {
+                                                          "text":  "I surrendered.",
+                                                          "start":  48.38,
+                                                          "end":  50.39
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“All right,” I said, “give me Turkey red.”",
+                                                          "start":  50.39,
+                                                          "end":  54.44
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“How much, sir?” she asked.",
+                                                          "start":  54.44,
+                                                          "end":  57.13
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“I don't know -- say fifteen meters.”",
+                                                          "start":  57.13,
+                                                          "end":  60.7
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "She looked at me strangely, but measured off fifteen meters of Turkey red calico.",
+                                                          "start":  60.7,
+                                                          "end":  68.62
+                                                      },
+                                                      {
+                                                          "text":  "Then she touched the counter and called out, “Cash!”",
+                                                          "start":  68.62,
+                                                          "end":  73.45
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "A young girl with yellow hair appeared.",
+                                                          "start":  73.45,
+                                                          "end":  77.52
+                                                      },
+                                                      {
+                                                          "text":  "The woman wrote the number of meters, the name of the goods, her own number, the price, and the amount of money I gave her, on a piece of paper.",
+                                                          "start":  77.52,
+                                                          "end":  88.97
+                                                      },
+                                                      {
+                                                          "text":  "She probably wrote some other things, like the color of my eyes and the direction and speed of the wind.",
+                                                          "start":  88.97,
+                                                          "end":  97.37
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "She then copied all this into a little book.",
+                                                          "start":  97.37,
+                                                          "end":  101.37
+                                                      },
+                                                      {
+                                                          "text":  "Then she gave the piece of paper, the money, and the Turkey red cloth to the yellow-haired girl.",
+                                                          "start":  101.37,
+                                                          "end":  109.5
+                                                      },
+                                                      {
+                                                          "text":  "This girl copied the information into a little book she carried.",
+                                                          "start":  109.5,
+                                                          "end":  114.38
+                                                      },
+                                                      {
+                                                          "text":  "Then she went away with the calico, the paper and the money.",
+                                                          "start":  114.38,
+                                                          "end":  120.25
+                                                      }
+                                                  ]
+                                              ],
+                         "audioDuration":  120.25
+                     },
+                     {
+                         "id":  "ch4",
+                         "num":  4,
+                         "title":  "Home at Last",
+                         "image":  "books/a-piece-of-red-calico/images/calico-ch4.jpg",
+                         "audio":  "books/a-piece-of-red-calico/audio/ch4.mp3",
+                         "paragraphs":  [
+                                            "After a very long time, the girl came back, bringing the money I was owed and the package of Turkey red calico. I returned to my office, but had time for very little work the rest of the day. When I reached home I gave the package of calico to my wife. She opened it and declared, “Why, this doesn't match the piece I gave you!”",
+                                            "“Match it!” I cried. “Oh, no! It doesn't match it. You didn't want that matched. You were mistaken. What you wanted was Turkey red — third counter to the left. I mean, Turkey red is what they use.”",
+                                            "My wife looked at me in surprise, and then I told her my troubles.",
+                                            "“Well,” said she, “this Turkey red is much nicer looking than what I had. You've got so much of it that I don't have to use the other at all. I wish I had thought of Turkey red before.”",
+                                            "“I wish from the bottom of my heart you had,” said I."
+                                        ],
+                         "glossary":  [
+                                          [
+                                              "I was owed",
+                                              "my change back",
+                                              "on me devait (ma monnaie)"
+                                          ],
+                                          [
+                                              "package",
+                                              "wrapped parcel",
+                                              "paquet emballé"
+                                          ],
+                                          [
+                                              "reached home",
+                                              "arrived home",
+                                              "est arrivé à la maison"
+                                          ],
+                                          [
+                                              "declared",
+                                              "said loudly",
+                                              "a déclaré tout haut"
+                                          ],
+                                          [
+                                              "mistaken",
+                                              "wrong",
+                                              "dans l'erreur, trompé"
+                                          ],
+                                          [
+                                              "troubles",
+                                              "problems / hard day",
+                                              "ennuis / journée difficile"
+                                          ],
+                                          [
+                                              "I wish I had thought",
+                                              "I regret not thinking",
+                                              "j'aurais bien voulu penser à"
+                                          ],
+                                          [
+                                              "from the bottom of my heart",
+                                              "with all my heart, truly",
+                                              "du fond du cœur, sincèrement"
+                                          ]
+                                      ],
+                         "safetyRecap":  "De retour chez lui après avoir perdu presque toute sa journée, il tend le gros paquet de « Turkey red » à sa femme. Elle s'exclame d'abord que ce n'est pas le bon tissu… puis trouve ce rouge bien plus joli et avoue qu'elle aurait aimé y penser plus tôt. « Moi aussi, du fond du cœur ! » répond son mari.",
+                         "cultureNote":  "Frank Stockton (1834–1902) était l'un des auteurs humoristiques les plus lus des États-Unis. Cette nouvelle courte (1879) se moque gentiment des tout premiers « department stores » géants qui venaient d'ouvrir dans les grandes villes américaines.",
+                         "cliffhanger":  "",
+                         "syncedParagraphs":  [
+                                                  [
+                                                      {
+                                                          "text":  "After a very long time, the girl came back, bringing the money I was owed and the package of Turkey red calico.",
+                                                          "start":  0.0,
+                                                          "end":  10.7
+                                                      },
+                                                      {
+                                                          "text":  "I returned to my office, but had time for very little work the rest of the day.",
+                                                          "start":  10.7,
+                                                          "end":  17.99
+                                                      },
+                                                      {
+                                                          "text":  "When I reached home I gave the package of calico to my wife.",
+                                                          "start":  17.99,
+                                                          "end":  23.74
+                                                      },
+                                                      {
+                                                          "text":  "She opened it and declared, “Why, this doesn't match the piece I gave you!”",
+                                                          "start":  23.74,
+                                                          "end":  30.96
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Match it!”",
+                                                          "start":  30.96,
+                                                          "end":  31.75
+                                                      },
+                                                      {
+                                                          "text":  "I cried.",
+                                                          "start":  31.75,
+                                                          "end":  32.84
+                                                      },
+                                                      {
+                                                          "text":  "“Oh, no!",
+                                                          "start":  32.84,
+                                                          "end":  33.74
+                                                      },
+                                                      {
+                                                          "text":  "It doesn't match it.",
+                                                          "start":  33.74,
+                                                          "end":  35.2
+                                                      },
+                                                      {
+                                                          "text":  "You didn't want that matched.",
+                                                          "start":  35.2,
+                                                          "end":  37.79
+                                                      },
+                                                      {
+                                                          "text":  "You were mistaken.",
+                                                          "start":  37.79,
+                                                          "end":  39.42
+                                                      },
+                                                      {
+                                                          "text":  "What you wanted was Turkey red — third counter to the left.",
+                                                          "start":  39.42,
+                                                          "end":  44.84
+                                                      },
+                                                      {
+                                                          "text":  "I mean, Turkey red is what they use.”",
+                                                          "start":  44.84,
+                                                          "end":  48.8
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "My wife looked at me in surprise, and then I told her my troubles.",
+                                                          "start":  48.8,
+                                                          "end":  55.55
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“Well,” said she, “this Turkey red is much nicer looking than what I had.",
+                                                          "start":  55.55,
+                                                          "end":  63.3
+                                                      },
+                                                      {
+                                                          "text":  "You've got so much of it that I don't have to use the other at all.",
+                                                          "start":  63.3,
+                                                          "end":  69.07
+                                                      },
+                                                      {
+                                                          "text":  "I wish I had thought of Turkey red before.”",
+                                                          "start":  69.07,
+                                                          "end":  73.66
+                                                      }
+                                                  ],
+                                                  [
+                                                      {
+                                                          "text":  "“I wish from the bottom of my heart you had,” said I.",
+                                                          "start":  73.66,
+                                                          "end":  80.6
+                                                      }
+                                                  ]
+                                              ],
+                         "audioDuration":  80.6
+                     }
+                 ],
+    "cards":  [
+                  {
+                      "word":  "no trouble at all",
+                      "quote":  "“I told her it would be no trouble at all.”",
+                      "syn":  "= very easy / happy to help",
+                      "fr":  "aucun souci / pas de problème"
+                  },
+                  {
+                      "word":  "we're out of it",
+                      "quote":  "“We had it, but we're out of it now.”",
+                      "syn":  "= sold out / none left",
+                      "fr":  "on n'en a plus (rupture de stock)"
+                  },
+                  {
+                      "word":  "to match",
+                      "quote":  "“I want it to match this.”",
+                      "syn":  "= be the exact same color/style",
+                      "fr":  "être assorti / correspondre exactement"
+                  },
+                  {
+                      "word":  "completely sick of",
+                      "quote":  "“I was completely sick of red calico.”",
+                      "syn":  "= totally fed up with",
+                      "fr":  "en avoir complètement marre de"
+                  },
+                  {
+                      "word":  "surrendered",
+                      "quote":  "“Turkey red again! I surrendered.”",
+                      "syn":  "= gave up",
+                      "fr":  "j'ai capitulé / j'ai laissé tomber"
+                  },
+                  {
+                      "word":  "from the bottom of my heart",
+                      "quote":  "“I wish from the bottom of my heart you had.”",
+                      "syn":  "= truly, sincerely",
+                      "fr":  "du fond du cœur"
+                  }
+              ],
+    "cdiPicks":  [
+                     {
+                         "title":  "Diary of a Wimpy Kid",
+                         "author":  "Jeff Kinney",
+                         "level":  "A2",
+                         "why":  "Humour du quotidien, phrases courtes et dessins en marge : parfait pour démarrer la lecture VO en 4e/3e."
+                     },
+                     {
+                         "title":  "Matilda",
+                         "author":  "Roald Dahl",
+                         "level":  "A2+",
+                         "why":  "Drôle, rythmé, vocabulaire concret et personnages inoubliables (disponible aussi en livre audio au CDI)."
+                     },
+                     {
+                         "title":  "The Lady, or the Tiger? (VOA Special English)",
+                         "author":  "Frank Stockton",
+                         "level":  "A2+",
+                         "why":  "Du même auteur : un dilemme royal célèbre avec une fin ouverte qui lance toujours un débat en classe !"
+                     }
+                 ]
 }
