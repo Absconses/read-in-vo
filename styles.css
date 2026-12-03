@@ -702,12 +702,8 @@ html[data-theme="night"] .icon-pill-install {
   border-radius: 4px;
   padding: 1px 0;
   transition: background-color 0.2s ease;
-  cursor: pointer;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
-}
-.sent:hover {
-  background-color: rgba(216, 150, 52, 0.09);
 }
 .sent.sent-active {
   background-color: rgba(216, 150, 52, 0.24);
@@ -716,6 +712,33 @@ html[data-theme="night"] .icon-pill-install {
 html[data-theme="night"] .sent.sent-active {
   background-color: rgba(224, 166, 75, 0.2);
   box-shadow: 0 2px 0 0 rgba(239, 127, 97, 0.55);
+}
+
+.para-play-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-right: 7px;
+  padding: 0 0 0 1px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--teal);
+  font-size: 0.68rem;
+  line-height: 1;
+  vertical-align: 0.12em;
+  cursor: pointer;
+  opacity: 0.72;
+  transition: opacity 0.15s ease, background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.para-play-btn:hover,
+.para-play-btn:focus-visible {
+  opacity: 1;
+  background: var(--teal);
+  color: #fff;
+  border-color: var(--teal);
 }
 
 /* Click-to-reveal inline English synonym (ZERO hover jump!) */

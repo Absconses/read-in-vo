@@ -1,4 +1,4 @@
-const CACHE_NAME = 'read-in-vo-v8';
+const CACHE_NAME = 'read-in-vo-v9';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -33,6 +33,30 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(fetch(event.request).catch(() => caches.match(event.request.url)));
     return;
   }
+
+  const url = new URL(event.request.url);
+  const isAppShell =
+    event.request.mode === 'navigate' ||
+    /\.(html|css|js|json|webmanifest)$/i.test(url.pathname) ||
+    url.pathname.endsWith('/');
+
+  // Network-first for app shell so new features & books show up immediately when online
+  if (isAppShell && url.origin === self.location.origin) {
+    event.respondWith(
+      fetch(event.request)
+        .then((resp) => {
+          if (resp && resp.status === 200 && resp.type === 'basic') {
+            const clone = resp.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          }
+          return resp;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
+  // Cache-first for heavy static media (images, audio)
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;

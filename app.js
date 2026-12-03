@@ -281,16 +281,22 @@
   function renderParagraph(rawText, syncedSents, glossary, ttsSents, ttsCounter) {
     const used = new Set();
     if (Array.isArray(syncedSents) && syncedSents.length) {
+      const firstStart = syncedSents[0].start;
+      const playBtn = Number.isFinite(Number(firstStart))
+        ? `<button type="button" class="para-play-btn" data-play-start="${firstStart}" aria-label="Écouter à partir de ce paragraphe" title="Écouter à partir de ce paragraphe">▶</button>`
+        : '';
       const inner = syncedSents
         .map((s) => `<span class="sent" data-start="${s.start}" data-end="${s.end}">${glossifyInline(s.text, glossary, used)}</span>`)
         .join(' ');
-      return `<p>${inner}</p>`;
+      return `<p>${playBtn}${inner}</p>`;
     }
     if (Array.isArray(ttsSents) && ttsSents.length) {
+      const firstIdx = ttsCounter.idx;
+      const playBtn = `<button type="button" class="para-play-btn" data-play-sent-idx="${firstIdx}" aria-label="Écouter à partir de ce paragraphe" title="Écouter à partir de ce paragraphe">▶</button>`;
       const inner = ttsSents
         .map((sText) => `<span class="sent" data-sent-idx="${ttsCounter.idx++}">${glossifyInline(sText, glossary, used)}</span>`)
         .join(' ');
-      return `<p>${inner}</p>`;
+      return `<p>${playBtn}${inner}</p>`;
     }
     return `<p>${glossifyInline(rawText, glossary, used)}</p>`;
   }
@@ -370,7 +376,7 @@
       <figure class="chapter-figure">
         <img src="${ch.image}" alt="Illustration du chapitre ${ch.num} : ${esc(ch.title)}">
       </figure>
-      ${idx === 0 ? `<div class="reader-tip-strip"><strong>Astuce lecture :</strong> clique sur un mot souligné pour son aide (<strong>VO</strong> en ${langSimpleName} simple ou <strong>FR</strong> en français, réglable en haut ou en cliquant sur la bulle), ou <strong>clique sur une phrase</strong> pour lancer ${audioDesc}.</div>` : ''}
+      ${idx === 0 ? `<div class="reader-tip-strip"><strong>Astuce lecture :</strong> clique sur un mot souligné pour son aide (<strong>VO</strong> en ${langSimpleName} simple ou <strong>FR</strong> en français, réglable en haut ou en cliquant sur la bulle), et clique sur <strong>▶</strong> au début d'un paragraphe (ou <strong>double-clique</strong> sur une phrase) pour lancer ${audioDesc}.</div>` : ''}
       <article class="story-paper${currentBook.isPoem ? ' poem' : ''}">${bodyHtml}${noteHtml}</article>
 
       <div class="safety-stack">
@@ -394,7 +400,7 @@
       </div>
     `;
 
-    // Bind click-to-reveal inline glosses (stopPropagation so it never jumps audio)
+    // Bind click-to-reveal inline glosses (single click is strictly for vocabulary)
     readerMain.querySelectorAll('.gl-word').forEach((el) => {
       const toggle = (e) => {
         if (e) e.stopPropagation();
@@ -429,12 +435,25 @@
       }
     });
 
-    // Bind click-any-sentence to jump audio directly to that sentence
+    // Bind discrete paragraph play buttons (1 click starts audio cleanly without touching vocab)
+    readerMain.querySelectorAll('.para-play-btn').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (ttsMode) {
+          const sentIdx = Number(btn.dataset.playSentIdx);
+          if (Number.isFinite(sentIdx)) jumpToTtsSentence(sentIdx, true);
+          return;
+        }
+        const start = Number(btn.dataset.playStart);
+        if (Number.isFinite(start)) jumpToTime(start, true);
+      });
+    });
+
+    // Bind double-click on a sentence to jump audio to that exact sentence (single click never triggers audio)
     sentenceEls = [...readerMain.querySelectorAll('.sent')];
     sentenceEls.forEach((sentEl) => {
-      sentEl.addEventListener('click', (e) => {
-        if (e.target.closest('.gl-word, .gl-syn')) return;
-        if (window.getSelection && window.getSelection().toString().trim()) return;
+      sentEl.addEventListener('dblclick', (e) => {
+        if (e.target.closest('.gl-word, .gl-syn, .para-play-btn')) return;
         if (ttsMode) {
           const sentIdx = Number(sentEl.dataset.sentIdx);
           if (Number.isFinite(sentIdx)) jumpToTtsSentence(sentIdx, true);
@@ -1654,7 +1673,15 @@
     await tryImportFromUrlHash();
     renderShelf();
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+      const hadController = !!navigator.serviceWorker.controller;
+      let swReloaded = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (hadController && !swReloaded) {
+          swReloaded = true;
+          window.location.reload();
+        }
+      });
+      navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).catch(() => {});
     }
   }
   init();

@@ -68,6 +68,23 @@
     "chaptersCount": 4
   },
   {
+    "id": "la-tortuga-gigante",
+    "lang": "es",
+    "langLabel": "Espagnol",
+    "title": "La tortuga gigante",
+    "author": "Horacio Quiroga (version A2 facile)",
+    "year": 1918,
+    "levelTag": "4e / 3e · A2 Facile",
+    "levelGroup": "a2",
+    "genre": "Conte · Aventure & Amitié",
+    "readingTime": "5 min",
+    "wordCount": 533,
+    "audioBadge": "Voix espagnole (es-ES)",
+    "cover": "books/la-tortuga-gigante/images/cover-tortuga.jpg",
+    "pitch": "Un homme malade part vivre dans la jungle et sauve une tortue géante blessée. Quand il tombe gravement malade à son tour, sa nouvelle amie tente un voyage fou pour le ramener à Buenos Aires…",
+    "chaptersCount": 4
+  },
+  {
     "id": "el-almohadon-de-plumas",
     "lang": "es",
     "langLabel": "Espagnol",
