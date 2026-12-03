@@ -32,6 +32,10 @@
             <span aria-hidden="true">⬇</span>
             <span class="pill-label">Installer l'appli</span>
           </button>
+          <button id="btn-sync-modal" class="icon-pill" type="button" aria-label="Transférer ou sauvegarder ma progression">
+            <span aria-hidden="true">⇄</span>
+            <span class="pill-label">Transférer</span>
+          </button>
           <button id="btn-vocab-drawer" class="icon-pill" type="button" aria-label="Ouvrir mon carnet de mots">
             <span class="pill-label">Carnet</span>
             <span id="vocab-count-badge" class="pill-count">0</span>
@@ -151,13 +155,75 @@
 
     <!-- ==================== MODAL: PERSONAL VOCAB NOTEBOOK ==================== -->
     <div id="vocab-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="vocab-modal-title">
+      <div id="vocab-sheet" class="modal-sheet modal-sheet-vocab">
+        <div class="modal-head">
+          <div class="modal-title-wrap">
+            <h2 id="vocab-modal-title">Mon carnet de mots VO</h2>
+            <span id="vocab-modal-count" class="vocab-modal-count"></span>
+          </div>
+          <div class="modal-head-actions">
+            <button id="btn-expand-vocab" class="top-btn" type="button" aria-pressed="false" title="Ouvrir en grand">
+              <span aria-hidden="true">⤢</span> <span class="hide-xs">En grand</span>
+            </button>
+            <button id="btn-close-vocab" class="top-btn" type="button" aria-label="Fermer">✕</button>
+          </div>
+        </div>
+        <p class="modal-desc">Chaque mot sur lequel tu cliques pendant ta lecture est gardé ici. Tu peux supprimer les mots que tu connais déjà, agrandir ton carnet ou l'exporter pour réviser.</p>
+
+        <div id="vocab-toolbar" class="vocab-toolbar" hidden>
+          <div class="vocab-filter-row">
+            <input id="vocab-search" class="vocab-search" type="search" placeholder="Chercher un mot ou un livre…" aria-label="Filtrer les mots du carnet">
+            <div class="vocab-lang-pills" role="group" aria-label="Filtrer par langue">
+              <button type="button" class="vocab-lang-pill active" data-vocab-lang="all" aria-pressed="true">Tout</button>
+              <button type="button" class="vocab-lang-pill" data-vocab-lang="en" aria-pressed="false">EN</button>
+              <button type="button" class="vocab-lang-pill" data-vocab-lang="es" aria-pressed="false">ES</button>
+              <button type="button" class="vocab-lang-pill" data-vocab-lang="de" aria-pressed="false">DE</button>
+            </div>
+          </div>
+          <div class="vocab-export-row">
+            <button id="btn-vocab-export-txt" class="vocab-action-btn" type="button">⬇ Exporter (.txt)</button>
+            <button id="btn-vocab-export-csv" class="vocab-action-btn" type="button">⬇ Tableur / Anki (.csv)</button>
+            <button id="btn-vocab-copy" class="vocab-action-btn" type="button">📋 Copier</button>
+            <button id="btn-vocab-print" class="vocab-action-btn" type="button">🖨 Imprimer</button>
+            <button id="btn-vocab-clear" class="vocab-action-btn vocab-action-danger" type="button">Tout effacer</button>
+          </div>
+        </div>
+
+        <div id="vocab-list" class="vocab-list"></div>
+      </div>
+    </div>
+
+    <!-- ==================== MODAL: CROSS-DEVICE SYNC / BACKUP ==================== -->
+    <div id="sync-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
       <div class="modal-sheet">
         <div class="modal-head">
-          <h2 id="vocab-modal-title">Mon carnet de mots VO</h2>
-          <button id="btn-close-vocab" class="top-btn" type="button" aria-label="Fermer">✕</button>
+          <h2 id="sync-modal-title">Transférer sur un autre appareil</h2>
+          <button id="btn-close-sync" class="top-btn" type="button" aria-label="Fermer">✕</button>
         </div>
-        <p class="modal-desc">Chaque mot sur lequel tu cliques pendant ta lecture est gardé ici automatiquement pour te constituer ton répertoire personnel.</p>
-        <div id="vocab-list" class="vocab-list"></div>
+        <p class="modal-desc">Retrouve ta progression de lecture, ton carnet de mots et tes réglages sur ton téléphone ou un autre PC — <strong>sans compte et sans serveur</strong>.</p>
+        <div class="sync-cards">
+          <div class="install-card highlight">
+            <h3>1. Lien de transfert instantané (Téléphone ↔ PC)</h3>
+            <p class="sync-hint">Génère un lien personnel contenant ta progression et ton carnet. Envoie-le toi (mail, message, AirDrop) et ouvre-le sur ton autre appareil pour fusionner tes données.</p>
+            <div class="sync-actions">
+              <button id="btn-sync-copy-link" class="vocab-action-btn vocab-action-primary" type="button">🔗 Copier le lien de transfert</button>
+              <button id="btn-sync-share-link" class="vocab-action-btn" type="button" hidden>📤 Partager…</button>
+            </div>
+            <p id="sync-link-status" class="sync-status" aria-live="polite"></p>
+          </div>
+          <div class="install-card">
+            <h3>2. Fichier de sauvegarde (.json)</h3>
+            <p class="sync-hint">Exporte toutes tes données dans un petit fichier, ou importe une sauvegarde précédente (tes données actuelles seront fusionnées sans rien perdre).</p>
+            <div class="sync-actions">
+              <button id="btn-sync-export-json" class="vocab-action-btn" type="button">⬇ Télécharger ma sauvegarde</button>
+              <label class="vocab-action-btn sync-file-label">
+                ⬆ Importer une sauvegarde
+                <input id="input-sync-import-json" type="file" accept=".json,application/json" hidden>
+              </label>
+            </div>
+            <p id="sync-file-status" class="sync-status" aria-live="polite"></p>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -172,6 +238,8 @@
         <div id="install-guide-body" class="install-guide"></div>
       </div>
     </div>
+
+    <div id="app-toast" class="app-toast" role="status" aria-live="polite" hidden></div>
   </div>
 
   <script src="books/books-bundle.js"></script>

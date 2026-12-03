@@ -1109,29 +1109,472 @@
     });
   });
 
-  // Vocab modal
+  // ---------------- TOAST HELPER ----------------
+  const appToast = $('#app-toast');
+  let toastTimer = null;
+  function showToast(msg) {
+    if (!appToast) return;
+    appToast.textContent = msg;
+    appToast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { appToast.hidden = true; }, 3400);
+  }
+
+  function downloadFile(filename, content, mime) {
+    const blob = new Blob([content], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  async function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+      return;
+    }
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+  }
+
+  // ---------------- VOCAB NOTEBOOK (EXPAND, FILTER, DELETE, EXPORT) ----------------
+  const vocabSheet = $('#vocab-sheet');
+  const vocabToolbar = $('#vocab-toolbar');
+  const vocabSearchInput = $('#vocab-search');
+  const vocabModalCount = $('#vocab-modal-count');
+  const btnExpandVocab = $('#btn-expand-vocab');
+  let vocabLangFilter = 'all';
+  let vocabSearchQuery = '';
+
+  function getFilteredVocabEntries() {
+    const q = vocabSearchQuery.trim().toLowerCase();
+    return state.vocab
+      .map((item, idx) => ({ item, idx }))
+      .filter(({ item }) => {
+        const lang = (item.lang || 'en').toLowerCase();
+        if (vocabLangFilter !== 'all' && lang !== vocabLangFilter) return false;
+        if (!q) return true;
+        return (
+          (item.word || '').toLowerCase().includes(q) ||
+          (item.syn || '').toLowerCase().includes(q) ||
+          (item.fr || '').toLowerCase().includes(q) ||
+          (item.bookTitle || '').toLowerCase().includes(q)
+        );
+      });
+  }
+
+  function renderVocabList() {
+    const total = state.vocab.length;
+    vocabBadge.textContent = String(total);
+    if (vocabToolbar) vocabToolbar.hidden = total === 0;
+
+    const entries = getFilteredVocabEntries();
+    if (vocabModalCount) {
+      if (total === 0) {
+        vocabModalCount.textContent = '';
+      } else if (entries.length !== total) {
+        vocabModalCount.textContent = `${entries.length} / ${total} mots`;
+      } else {
+        vocabModalCount.textContent = `${total} mot${total > 1 ? 's' : ''}`;
+      }
+    }
+
+    if (total === 0) {
+      vocabList.innerHTML = '<p style="color:var(--ink-soft);font-size:0.9rem">Tu n\'as encore cliqué sur aucun mot. Ouvre un livre et clique sur un mot souligné pour l\'ajouter ici !</p>';
+      return;
+    }
+
+    if (entries.length === 0) {
+      vocabList.innerHTML = '<p style="color:var(--ink-soft);font-size:0.9rem">Aucun mot ne correspond à ce filtre.</p>';
+      return;
+    }
+
+    vocabList.innerHTML = entries.map(({ item: v, idx }) => {
+      const langCode = (v.lang || 'en').toUpperCase();
+      const showFr = v.fr && v.fr !== v.syn;
+      return `
+        <div class="vocab-item">
+          <div class="vocab-item-main">
+            <div>
+              <span class="vocab-lang-tag">${esc(langCode)}</span><span class="vocab-en">${esc(v.word)}</span>
+              ${v.bookTitle ? `<span class="vocab-book">· ${esc(v.bookTitle)}</span>` : ''}
+            </div>
+            <div class="vocab-glosses">
+              <div class="vocab-syn">= ${esc(v.syn)}</div>
+              ${showFr ? `<div class="vocab-fr">→ ${esc(v.fr)}</div>` : ''}
+            </div>
+          </div>
+          <button type="button" class="vocab-del-btn" data-vocab-del="${idx}" aria-label="Supprimer ${esc(v.word)} du carnet" title="Supprimer ce mot">✕</button>
+        </div>`;
+    }).join('');
+  }
+
+  function buildVocabPlainText(entries) {
+    const lines = [
+      'Mon carnet de mots — Read in VO',
+      `Exporté le ${new Date().toLocaleDateString('fr-FR')} (${entries.length} mot${entries.length > 1 ? 's' : ''})`,
+      '----------------------------------------',
+    ];
+    entries.forEach(({ item: v }) => {
+      const lang = (v.lang || 'en').toUpperCase();
+      const frPart = v.fr && v.fr !== v.syn ? ` → ${v.fr}` : '';
+      const bookPart = v.bookTitle ? ` (${v.bookTitle})` : '';
+      lines.push(`[${lang}] ${v.word} = ${v.syn}${frPart}${bookPart}`);
+    });
+    return lines.join('\n');
+  }
+
+  function buildVocabCsv(entries) {
+    const csvCell = (val) => `"${String(val || '').replace(/"/g, '""')}"`;
+    const rows = [['Langue', 'Mot VO', 'Synonyme VO', 'Français', 'Livre'].map(csvCell).join(';')];
+    entries.forEach(({ item: v }) => {
+      rows.push([
+        (v.lang || 'en').toUpperCase(),
+        v.word,
+        v.syn,
+        v.fr || v.syn,
+        v.bookTitle || '',
+      ].map(csvCell).join(';'));
+    });
+    return '\uFEFF' + rows.join('\r\n');
+  }
+
   $('#btn-vocab-drawer').addEventListener('click', () => {
-    vocabList.innerHTML = state.vocab.length
-      ? state.vocab.map((v) => {
-          const langCode = (v.lang || 'en').toUpperCase();
-          const showFr = v.fr && v.fr !== v.syn;
-          return `
-            <div class="vocab-item">
-              <div>
-                <span class="vocab-lang-tag">${esc(langCode)}</span><span class="vocab-en">${esc(v.word)}</span>
-                <span style="font-size:0.76rem;color:var(--ink-soft)">· ${esc(v.bookTitle)}</span>
-              </div>
-              <div class="vocab-glosses">
-                <div class="vocab-syn">= ${esc(v.syn)}</div>
-                ${showFr ? `<div class="vocab-fr">→ ${esc(v.fr)}</div>` : ''}
-              </div>
-            </div>`;
-        }).join('')
-      : '<p style="color:var(--ink-soft);font-size:0.9rem">Tu n\'as encore cliqué sur aucun mot. Ouvre un livre et clique sur un mot souligné pour l\'ajouter ici !</p>';
+    renderVocabList();
     vocabModal.hidden = false;
   });
-  $('#btn-close-vocab').addEventListener('click', () => { vocabModal.hidden = true; });
-  vocabModal.addEventListener('click', (e) => { if (e.target === vocabModal) vocabModal.hidden = true; });
+
+  function closeVocabModal() {
+    vocabModal.hidden = true;
+  }
+
+  $('#btn-close-vocab').addEventListener('click', closeVocabModal);
+  vocabModal.addEventListener('click', (e) => { if (e.target === vocabModal) closeVocabModal(); });
+
+  if (btnExpandVocab && vocabSheet) {
+    btnExpandVocab.addEventListener('click', () => {
+      const expanded = vocabSheet.classList.toggle('expanded');
+      btnExpandVocab.setAttribute('aria-pressed', String(expanded));
+      btnExpandVocab.innerHTML = expanded
+        ? '<span aria-hidden="true">⤡</span> <span class="hide-xs">Réduire</span>'
+        : '<span aria-hidden="true">⤢</span> <span class="hide-xs">En grand</span>';
+      btnExpandVocab.title = expanded ? 'Réduire le carnet' : 'Ouvrir en grand';
+    });
+  }
+
+  vocabList.addEventListener('click', (e) => {
+    const delBtn = e.target.closest('[data-vocab-del]');
+    if (!delBtn) return;
+    const idx = Number(delBtn.dataset.vocabDel);
+    if (!Number.isInteger(idx) || idx < 0 || idx >= state.vocab.length) return;
+    const removed = state.vocab.splice(idx, 1)[0];
+    saveState();
+    renderVocabList();
+    if (removed) showToast(`« ${removed.word} » retiré du carnet.`);
+  });
+
+  if (vocabSearchInput) {
+    vocabSearchInput.addEventListener('input', () => {
+      vocabSearchQuery = vocabSearchInput.value;
+      renderVocabList();
+    });
+  }
+
+  document.querySelectorAll('.vocab-lang-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      vocabLangFilter = btn.dataset.vocabLang || 'all';
+      document.querySelectorAll('.vocab-lang-pill').forEach((b) => {
+        const active = b.dataset.vocabLang === vocabLangFilter;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      renderVocabList();
+    });
+  });
+
+  $('#btn-vocab-export-txt').addEventListener('click', () => {
+    const entries = getFilteredVocabEntries();
+    if (!entries.length) return;
+    downloadFile('mon-carnet-read-in-vo.txt', buildVocabPlainText(entries), 'text/plain;charset=utf-8');
+    showToast('Carnet exporté en .txt !');
+  });
+
+  $('#btn-vocab-export-csv').addEventListener('click', () => {
+    const entries = getFilteredVocabEntries();
+    if (!entries.length) return;
+    downloadFile('mon-carnet-read-in-vo.csv', buildVocabCsv(entries), 'text/csv;charset=utf-8');
+    showToast('Carnet exporté en .csv !');
+  });
+
+  $('#btn-vocab-copy').addEventListener('click', async () => {
+    const entries = getFilteredVocabEntries();
+    if (!entries.length) return;
+    try {
+      await copyText(buildVocabPlainText(entries));
+      showToast('Carnet copié dans le presse-papiers !');
+    } catch {
+      showToast('Impossible de copier automatiquement.');
+    }
+  });
+
+  $('#btn-vocab-print').addEventListener('click', () => {
+    if (!state.vocab.length) return;
+    window.print();
+  });
+
+  $('#btn-vocab-clear').addEventListener('click', () => {
+    if (!state.vocab.length) return;
+    if (!window.confirm(`Supprimer les ${state.vocab.length} mots de ton carnet ?`)) return;
+    state.vocab = [];
+    saveState();
+    renderVocabList();
+    showToast('Carnet vidé.');
+  });
+
+  // ---------------- CROSS-DEVICE SYNC (TRANSFER LINK + JSON BACKUP) ----------------
+  const syncModal = $('#sync-modal');
+  const syncLinkStatus = $('#sync-link-status');
+  const syncFileStatus = $('#sync-file-status');
+  const btnSyncShare = $('#btn-sync-share-link');
+
+  function bytesToBase64Url(bytes) {
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+
+  function base64UrlToBytes(str) {
+    const pad = '='.repeat((4 - (str.length % 4)) % 4);
+    const bin = atob(str.replace(/-/g, '+').replace(/_/g, '/') + pad);
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  async function encodeSyncPayload(obj) {
+    const jsonBytes = new TextEncoder().encode(JSON.stringify(obj));
+    if (typeof CompressionStream === 'function') {
+      try {
+        const cs = new CompressionStream('deflate-raw');
+        const writer = cs.writable.getWriter();
+        writer.write(jsonBytes);
+        writer.close();
+        const buf = await new Response(cs.readable).arrayBuffer();
+        return 'z.' + bytesToBase64Url(new Uint8Array(buf));
+      } catch {}
+    }
+    return 'j.' + bytesToBase64Url(jsonBytes);
+  }
+
+  async function decodeSyncPayload(token) {
+    if (!token || token.length < 3) throw new Error('Token invalide');
+    const prefix = token.slice(0, 2);
+    const raw = base64UrlToBytes(token.slice(2));
+    if (prefix === 'z.') {
+      if (typeof DecompressionStream !== 'function') throw new Error('Décompression non supportée');
+      const ds = new DecompressionStream('deflate-raw');
+      const writer = ds.writable.getWriter();
+      writer.write(raw);
+      writer.close();
+      const buf = await new Response(ds.readable).arrayBuffer();
+      return JSON.parse(new TextDecoder().decode(buf));
+    }
+    if (prefix === 'j.') {
+      return JSON.parse(new TextDecoder().decode(raw));
+    }
+    throw new Error('Format inconnu');
+  }
+
+  function buildExportStateObject() {
+    return {
+      v: 1,
+      theme: state.theme,
+      scale: state.scale,
+      dys: !!state.dys,
+      hints: !!state.hints,
+      follow: !!state.follow,
+      glossMode: state.glossMode || 'vo',
+      progress: state.progress || {},
+      vocab: Array.isArray(state.vocab) ? state.vocab : [],
+    };
+  }
+
+  function mergeIncomingState(incoming) {
+    if (!incoming || typeof incoming !== 'object') throw new Error('Données invalides');
+    const allowedThemes = ['paper', 'sepia', 'night'];
+    if (allowedThemes.includes(incoming.theme)) state.theme = incoming.theme;
+    if (typeof incoming.scale === 'number' && incoming.scale >= 0.7 && incoming.scale <= 1.8) {
+      state.scale = incoming.scale;
+    }
+    if (typeof incoming.dys === 'boolean') state.dys = incoming.dys;
+    if (typeof incoming.hints === 'boolean') state.hints = incoming.hints;
+    if (typeof incoming.follow === 'boolean') state.follow = incoming.follow;
+    if (incoming.glossMode === 'vo' || incoming.glossMode === 'fr') state.glossMode = incoming.glossMode;
+
+    // Merge book progress (keep furthest advancement per book)
+    if (incoming.progress && typeof incoming.progress === 'object') {
+      state.progress = state.progress || {};
+      Object.keys(incoming.progress).forEach((bookId) => {
+        const inc = incoming.progress[bookId];
+        if (!inc || typeof inc !== 'object') return;
+        const cur = state.progress[bookId];
+        if (!cur) {
+          state.progress[bookId] = {
+            chapterIndex: Number(inc.chapterIndex) || 0,
+            maxVisited: Number(inc.maxVisited) || 0,
+            finished: !!inc.finished,
+          };
+        } else {
+          state.progress[bookId] = {
+            chapterIndex: Math.max(Number(cur.chapterIndex) || 0, Number(inc.chapterIndex) || 0),
+            maxVisited: Math.max(Number(cur.maxVisited) || 0, Number(inc.maxVisited) || 0),
+            finished: !!cur.finished || !!inc.finished,
+          };
+        }
+      });
+    }
+
+    // Merge vocab without duplicates
+    let addedWords = 0;
+    if (Array.isArray(incoming.vocab)) {
+      const seen = new Set(
+        state.vocab.map((v) => `${(v.lang || 'en').toLowerCase()}::${(v.word || '').toLowerCase()}`)
+      );
+      incoming.vocab.forEach((v) => {
+        if (!v || typeof v.word !== 'string' || !v.word.trim()) return;
+        const key = `${(v.lang || 'en').toLowerCase()}::${v.word.toLowerCase()}`;
+        if (!seen.has(key)) {
+          seen.add(key);
+          state.vocab.push({
+            word: v.word,
+            syn: v.syn || '',
+            fr: v.fr || v.syn || '',
+            bookTitle: v.bookTitle || '',
+            lang: v.lang || 'en',
+          });
+          addedWords++;
+        }
+      });
+    }
+
+    saveState();
+    applySettings();
+    renderShelf();
+    return addedWords;
+  }
+
+  async function buildTransferUrl() {
+    const token = await encodeSyncPayload(buildExportStateObject());
+    const base = `${location.origin}${location.pathname}`;
+    return `${base}#sync=${token}`;
+  }
+
+  async function tryImportFromUrlHash() {
+    if (!location.hash || !location.hash.startsWith('#sync=')) return;
+    const token = location.hash.slice('#sync='.length);
+    try {
+      const data = await decodeSyncPayload(token);
+      const added = mergeIncomingState(data);
+      history.replaceState(null, '', `${location.pathname}${location.search}`);
+      const detail = added > 0 ? ` (+${added} mot${added > 1 ? 's' : ''})` : '';
+      showToast(`Progression et carnet synchronisés${detail} !`);
+    } catch {
+      showToast('Lien de transfert invalide ou incomplet.');
+    }
+  }
+
+  if (btnSyncShare && typeof navigator.share === 'function') {
+    btnSyncShare.hidden = false;
+  }
+
+  $('#btn-sync-modal').addEventListener('click', () => {
+    if (syncLinkStatus) { syncLinkStatus.textContent = ''; syncLinkStatus.classList.remove('error'); }
+    if (syncFileStatus) { syncFileStatus.textContent = ''; syncFileStatus.classList.remove('error'); }
+    syncModal.hidden = false;
+  });
+  $('#btn-close-sync').addEventListener('click', () => { syncModal.hidden = true; });
+  syncModal.addEventListener('click', (e) => { if (e.target === syncModal) syncModal.hidden = true; });
+
+  $('#btn-sync-copy-link').addEventListener('click', async () => {
+    try {
+      const url = await buildTransferUrl();
+      await copyText(url);
+      if (syncLinkStatus) {
+        syncLinkStatus.classList.remove('error');
+        syncLinkStatus.textContent = 'Lien copié ! Ouvre-le sur ton téléphone ou ton autre PC.';
+      }
+      showToast('Lien de transfert copié !');
+    } catch {
+      if (syncLinkStatus) {
+        syncLinkStatus.classList.add('error');
+        syncLinkStatus.textContent = 'Impossible de copier le lien. Utilise le fichier de sauvegarde ci-dessous.';
+      }
+    }
+  });
+
+  if (btnSyncShare) {
+    btnSyncShare.addEventListener('click', async () => {
+      try {
+        const url = await buildTransferUrl();
+        await navigator.share({
+          title: 'Ma sauvegarde Read in VO',
+          text: 'Ouvre ce lien pour retrouver ta progression et ton carnet Read in VO :',
+          url,
+        });
+      } catch {}
+    });
+  }
+
+  $('#btn-sync-export-json').addEventListener('click', () => {
+    const payload = JSON.stringify(buildExportStateObject(), null, 2);
+    downloadFile('read-in-vo-sauvegarde.json', payload, 'application/json;charset=utf-8');
+    if (syncFileStatus) {
+      syncFileStatus.classList.remove('error');
+      syncFileStatus.textContent = 'Fichier de sauvegarde téléchargé.';
+    }
+    showToast('Sauvegarde .json téléchargée !');
+  });
+
+  $('#input-sync-import-json').addEventListener('change', async (e) => {
+    const file = e.target.files && e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const parsed = JSON.parse(text);
+      const added = mergeIncomingState(parsed);
+      const msg = added > 0
+        ? `Sauvegarde importée et fusionnée (+${added} mot${added > 1 ? 's' : ''}) !`
+        : 'Sauvegarde importée et fusionnée !';
+      if (syncFileStatus) {
+        syncFileStatus.classList.remove('error');
+        syncFileStatus.textContent = msg;
+      }
+      showToast(msg);
+    } catch {
+      if (syncFileStatus) {
+        syncFileStatus.classList.add('error');
+        syncFileStatus.textContent = 'Fichier invalide. Choisis une sauvegarde .json exportée depuis Read in VO.';
+      }
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (!vocabModal.hidden) vocabModal.hidden = true;
+    if (syncModal && !syncModal.hidden) syncModal.hidden = true;
+    if (installModal && !installModal.hidden) installModal.hidden = true;
+  });
 
   // ---------------- PWA INSTALL BUTTON & IOS GUIDE ----------------
   const btnInstall = $('#btn-install-app');
@@ -1208,6 +1651,7 @@
   async function init() {
     applySettings();
     await loadCatalog();
+    await tryImportFromUrlHash();
     renderShelf();
     if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
       navigator.serviceWorker.register('./sw.js').catch(() => {});
