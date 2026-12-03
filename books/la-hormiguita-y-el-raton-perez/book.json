@@ -1,0 +1,368 @@
+{
+  "id": "la-hormiguita-y-el-raton-perez",
+  "lang": "es",
+  "langLabel": "Espagnol",
+  "ttsLang": "es-ES",
+  "title": "La hormiguita y el ratón Pérez",
+  "author": "D'après Fernán Caballero (version 6e A1)",
+  "year": 1859,
+  "levelTag": "6e / 5e · A1 Débutant",
+  "levelGroup": "a1",
+  "genre": "Conte traditionnel · Humour",
+  "readingTime": "3 min",
+  "wordCount": 208,
+  "audioBadge": "Voix espagnole (es-ES)",
+  "cover": "books/la-hormiguita-y-el-raton-perez/images/cover-hormiguita.jpg",
+  "pitch": "En balayant devant sa porte, une petite fourmi trouve une pièce d'or ! Elle achète un ruban rouge et reçoit la visite d'animaux très bruyants… jusqu'au gentil Ratón Pérez.",
+  "credits": "D'après le conte traditionnel espagnol recueilli par Fernán Caballero (1859), domaine public — version simplifiée niveau 6e A1. Illustrations originales CC BY-SA 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "Una moneda de oro",
+      "image": "books/la-hormiguita-y-el-raton-perez/images/ch1.jpg",
+      "paragraphs": [
+        "En un pueblo bonito de España vive una hormiguita muy limpia y trabajadora. Todas las mañanas barre la puerta de su pequeña casa.",
+        "Un día, la hormiguita encuentra una moneda de oro brillante en el suelo. ¡Qué sorpresa! —¿Qué puedo comprar con esta moneda? —piensa ella.",
+        "—Si compro caramelos, se acaban rápido. ¡Mejor compro un lazo rojo muy elegante! —dice la hormiguita. Va a la tienda, compra el lazo y se lo pone."
+      ],
+      "sentences": [
+        [
+          "En un pueblo bonito de España vive una hormiguita muy limpia y trabajadora.",
+          "Todas las mañanas barre la puerta de su pequeña casa."
+        ],
+        [
+          "Un día, la hormiguita encuentra una moneda de oro brillante en el suelo.",
+          "¡Qué sorpresa!",
+          "—¿Qué puedo comprar con esta moneda? —piensa ella."
+        ],
+        [
+          "—Si compro caramelos, se acaban rápido.",
+          "¡Mejor compro un lazo rojo muy elegante! —dice la hormiguita.",
+          "Va a la tienda, compra el lazo y se lo pone."
+        ]
+      ],
+      "glossary": [
+        [
+          "pueblo",
+          "ciudad pequeña",
+          "village"
+        ],
+        [
+          "hormiguita",
+          "pequeña hormiga",
+          "petite fourmi"
+        ],
+        [
+          "limpia",
+          "sin suciedad",
+          "propre"
+        ],
+        [
+          "barre",
+          "limpia el suelo con una escoba",
+          "balaie"
+        ],
+        [
+          "encuentra",
+          "descubre, halla",
+          "trouve"
+        ],
+        [
+          "moneda de oro",
+          "dinero amarillo y brillante",
+          "pièce d'or"
+        ],
+        [
+          "el suelo",
+          "la tierra debajo de los pies",
+          "le sol"
+        ],
+        [
+          "comprar",
+          "pagar para tener algo",
+          "acheter"
+        ],
+        [
+          "caramelos",
+          "dulces con azúcar",
+          "bonbons"
+        ],
+        [
+          "lazo rojo",
+          "cinta roja bonita",
+          "ruban rouge"
+        ],
+        [
+          "la tienda",
+          "lugar donde se compran cosas",
+          "la boutique / le magasin"
+        ]
+      ],
+      "safetyRecap": "Dans un joli village d'Espagne, une petite fourmi très travailleuse trouve une pièce d'or en balayant devant sa porte. Plutôt que des bonbons, elle achète un joli ruban rouge au magasin.",
+      "cultureNote": "Ce conte traditionnel espagnol est très célèbre en Espagne et en Amérique latine, où le personnage du « Ratón Pérez » est aussi la petite souris qui passe chercher les dents de lait des enfants !",
+      "cliffhanger": "Avec son beau ruban rouge, la petite fourmi s'assoit devant sa fenêtre… Qui va passer dans la rue ?",
+      "challenge": {
+        "type": "quiz",
+        "title": "Mini-quiz — La trouvaille de la fourmi",
+        "questions": [
+          {
+            "q": "Que trouve la petite fourmi sur le sol ?",
+            "options": [
+              "Une pomme",
+              "Une pièce d'or",
+              "Un livre"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "Pourquoi n'achète-t-elle pas de bonbons ?",
+            "options": [
+              "Ils finissent trop vite",
+              "Elle n'aime pas le sucre",
+              "La boutique est fermée"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Qu'achète-t-elle finalement ?",
+            "options": [
+              "Un chapeau bleu",
+              "Un ruban rouge",
+              "Des chaussures"
+            ],
+            "correct": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "Dos visitantes muy ruidosos",
+      "image": "books/la-hormiguita-y-el-raton-perez/images/ch2.jpg",
+      "paragraphs": [
+        "La hormiguita se sienta en su ventana. Primero pasa un gallo grande y orgulloso. —¡Hola, hormiguita! ¿Quieres ser mi amiga? —pregunta el gallo.",
+        "—¿Y cómo cantas por la mañana? —pregunta ella. —¡Kikirikí, kikirikí! —grita el gallo muy fuerte. —¡Ay, no! Haces demasiado ruido.",
+        "Después pasa un perro grande. —¿Quieres ser mi amiga? —pregunta el perro. —¿Y cómo hablas? —¡Guau, guau, guau! —ladra muy fuerte. —¡Ay, no! Me das miedo."
+      ],
+      "sentences": [
+        [
+          "La hormiguita se sienta en su ventana.",
+          "Primero pasa un gallo grande y orgulloso.",
+          "—¡Hola, hormiguita!",
+          "¿Quieres ser mi amiga? —pregunta el gallo."
+        ],
+        [
+          "—¿Y cómo cantas por la mañana? —pregunta ella.",
+          "—¡Kikirikí, kikirikí! —grita el gallo muy fuerte.",
+          "—¡Ay, no!",
+          "Haces demasiado ruido."
+        ],
+        [
+          "Después pasa un perro grande.",
+          "—¿Quieres ser mi amiga? —pregunta el perro.",
+          "—¿Y cómo hablas?",
+          "—¡Guau, guau, guau! —ladra muy fuerte.",
+          "—¡Ay, no!",
+          "Me das miedo."
+        ]
+      ],
+      "glossary": [
+        [
+          "ventana",
+          "abertura en la pared para mirar afuera",
+          "fenêtre"
+        ],
+        [
+          "gallo",
+          "ave de granja que canta al amanecer",
+          "coq"
+        ],
+        [
+          "orgulloso",
+          "muy seguro de sí mismo",
+          "fier"
+        ],
+        [
+          "Quieres",
+          "deseas",
+          "tu veux"
+        ],
+        [
+          "cantas",
+          "haces música con la voz",
+          "tu chantes"
+        ],
+        [
+          "grita",
+          "habla muy alto",
+          "crie"
+        ],
+        [
+          "demasiado ruido",
+          "mucho sonido molesto",
+          "trop de bruit"
+        ],
+        [
+          "Después",
+          "más tarde, luego",
+          "ensuite / après"
+        ],
+        [
+          "hablas",
+          "dices palabras",
+          "tu parles"
+        ],
+        [
+          "Me das miedo",
+          "me asustas",
+          "tu me fais peur"
+        ]
+      ],
+      "safetyRecap": "Assise à sa fenêtre, la fourmi voit passer un grand coq qui crie trop fort (« Kikirikí ! »), puis un grand chien qui aboie très fort (« Guau ! »). Tous deux font trop de bruit pour elle.",
+      "cultureNote": "Les cris d'animaux changent selon la langue ! En espagnol, le coq fait « kikirikí » (cocorico) et le chien fait « guau » (ouaf).",
+      "cliffhanger": "Soudain, un tout petit visiteur discret arrive sur le pas de la porte…",
+      "challenge": {
+        "type": "spot",
+        "title": "Repère les 3 animaux du conte",
+        "prompt": "Clique sur les 3 noms d'animaux en espagnol dans ce résumé.",
+        "text": "La pequeña *hormiguita* habla con un *gallo* ruidoso y un *perro* grande en la calle."
+      }
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "La voz dulce del ratón Pérez",
+      "image": "books/la-hormiguita-y-el-raton-perez/images/ch3.jpg",
+      "paragraphs": [
+        "Al final llega un pequeño ratón gris muy simpático. —Buenas tardes, hormiguita. Me llamo ratón Pérez. ¿Quieres ser mi amiga?",
+        "—¿Y cómo hablas tú? —pregunta la hormiguita. —¡Chii, chii! —responde el ratón con una voz muy dulce y suave.",
+        "—¡Sí, contigo sí! —dice la hormiguita muy contenta. Desde ese día, la hormiguita y el ratón Pérez toman el té juntos y viven felices en el pueblo."
+      ],
+      "sentences": [
+        [
+          "Al final llega un pequeño ratón gris muy simpático.",
+          "—Buenas tardes, hormiguita.",
+          "Me llamo ratón Pérez.",
+          "¿Quieres ser mi amiga?"
+        ],
+        [
+          "—¿Y cómo hablas tú? —pregunta la hormiguita.",
+          "—¡Chii, chii! —responde el ratón con una voz muy dulce y suave."
+        ],
+        [
+          "—¡Sí, contigo sí! —dice la hormiguita muy contenta.",
+          "Desde ese día, la hormiguita y el ratón Pérez toman el té juntos y viven felices en el pueblo."
+        ]
+      ],
+      "glossary": [
+        [
+          "Al final",
+          "por último",
+          "finalement / à la fin"
+        ],
+        [
+          "llega",
+          "viene hasta aquí",
+          "arrive"
+        ],
+        [
+          "ratón gris",
+          "pequeño animal de color gris",
+          "souris grise"
+        ],
+        [
+          "Buenas tardes",
+          "saludo de la tarde",
+          "bonjour (l'après-midi) / bonsoir"
+        ],
+        [
+          "voz",
+          "sonido al hablar",
+          "voix"
+        ],
+        [
+          "dulce y suave",
+          "agradable y tranquila",
+          "douce et tendre"
+        ],
+        [
+          "contigo",
+          "con tu persona",
+          "avec toi"
+        ],
+        [
+          "Desde ese día",
+          "a partir de ese momento",
+          "depuis ce jour"
+        ],
+        [
+          "toman el té",
+          "beben té",
+          "prennent le thé"
+        ],
+        [
+          "felices",
+          "muy contentos",
+          "heureux"
+        ]
+      ],
+      "safetyRecap": "Enfin arrive une petite souris grise très gentille : le Ratón Pérez. Sa voix est toute douce (« Chii, chii ! »). La petite fourmi accepte avec joie, et depuis ce jour ils prennent le thé ensemble et vivent heureux !",
+      "cultureNote": "À Madrid, il existe même un vrai musée dédié au Ratón Pérez (la Casita-Museo de Ratón Pérez), à deux pas de la Puerta del Sol !",
+      "cliffhanger": "¡Enhorabuena! Tu as terminé ce grand classique espagnol en VO !"
+    }
+  ],
+  "cards": [
+    {
+      "word": "pueblo",
+      "quote": "« En un pueblo bonito de España… »",
+      "syn": "= ciudad pequeña",
+      "fr": "village"
+    },
+    {
+      "word": "encuentra",
+      "quote": "« encuentra una moneda de oro »",
+      "syn": "= descubre",
+      "fr": "trouve"
+    },
+    {
+      "word": "ventana",
+      "quote": "« La hormiguita se sienta en su ventana. »",
+      "syn": "= abertura para mirar",
+      "fr": "fenêtre"
+    },
+    {
+      "word": "ruido",
+      "quote": "« Haces demasiado ruido. »",
+      "syn": "= sonido fuerte",
+      "fr": "bruit"
+    },
+    {
+      "word": "Buenas tardes",
+      "quote": "« Buenas tardes, hormiguita. »",
+      "syn": "= saludo de la tarde",
+      "fr": "Bonjour (après-midi)"
+    },
+    {
+      "word": "contigo",
+      "quote": "« ¡Sí, contigo sí! »",
+      "syn": "= junto a ti",
+      "fr": "avec toi"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "El pequeño perro Paco",
+      "author": "Conte du CDI (6e A1)",
+      "level": "A1",
+      "why": "Une autre histoire toute simple niveau 6e à Madrid, déjà dans Read in VO !"
+    },
+    {
+      "title": "La tortuga gigante",
+      "author": "Horacio Quiroga (A2 Facile)",
+      "level": "A2",
+      "why": "Pour passer au niveau A2 tout en douceur avec un conte tendre dans la jungle."
+    }
+  ]
+}

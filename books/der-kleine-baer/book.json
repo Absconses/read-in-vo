@@ -1,0 +1,415 @@
+{
+  "id": "der-kleine-baer",
+  "lang": "de",
+  "langLabel": "Allemand",
+  "ttsLang": "de-DE",
+  "title": "Der kleine Bär sucht seinen Freund",
+  "author": "Conte du CDI · Niveau 6e",
+  "year": 2026,
+  "levelTag": "6e / 5e · A1 Débutant",
+  "levelGroup": "a1",
+  "genre": "Histoire courte · Forêt & Amitié",
+  "readingTime": "3 min",
+  "wordCount": 159,
+  "audioBadge": "Voix allemande (de-DE)",
+  "cover": "books/der-kleine-baer/images/cover-baer.jpg",
+  "pitch": "Le printemps arrive dans la forêt ! Le petit ours Bruno prend son sac à dos bleu et part chercher son meilleur ami, le renard. Qui va-t-il croiser en chemin ?",
+  "credits": "Texte original pédagogique A1 (Read in VO / CDI). Illustrations originales CC BY-SA 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "Hallo, Frühling!",
+      "image": "books/der-kleine-baer/images/ch1.jpg",
+      "paragraphs": [
+        "Hallo! Ich heiße Bruno. Ich bin ein kleiner Bär und wohne im Wald. Heute ist der Frühling da.",
+        "Die Sonne scheint und der Himmel ist blau. Überall blühen gelbe und blaue Blumen. Ich bin sehr glücklich!",
+        "Ich nehme meinen blauen Rucksack mit Äpfeln und Honig. Ich möchte meinen besten Freund besuchen: Felix, den Fuchs. Aber wo ist Felix?"
+      ],
+      "sentences": [
+        [
+          "Hallo!",
+          "Ich heiße Bruno.",
+          "Ich bin ein kleiner Bär und wohne im Wald.",
+          "Heute ist der Frühling da."
+        ],
+        [
+          "Die Sonne scheint und der Himmel ist blau.",
+          "Überall blühen gelbe und blaue Blumen.",
+          "Ich bin sehr glücklich!"
+        ],
+        [
+          "Ich nehme meinen blauen Rucksack mit Äpfeln und Honig.",
+          "Ich möchte meinen besten Freund besuchen: Felix, den Fuchs.",
+          "Aber wo ist Felix?"
+        ]
+      ],
+      "glossary": [
+        [
+          "Ich heiße",
+          "mein Name ist",
+          "je m'appelle"
+        ],
+        [
+          "kleiner Bär",
+          "junges braunes Waldtier",
+          "petit ours"
+        ],
+        [
+          "wohne",
+          "lebe",
+          "j'habite"
+        ],
+        [
+          "im Wald",
+          "unter vielen Bäumen",
+          "dans la forêt"
+        ],
+        [
+          "Frühling",
+          "die Jahreszeit nach dem Winter",
+          "printemps"
+        ],
+        [
+          "Die Sonne scheint",
+          "es ist sonnig",
+          "le soleil brille"
+        ],
+        [
+          "Himmel",
+          "oben über den Wolken",
+          "ciel"
+        ],
+        [
+          "Blumen",
+          "bunte Pflanzen",
+          "fleurs"
+        ],
+        [
+          "glücklich",
+          "sehr froh",
+          "heureux"
+        ],
+        [
+          "Rucksack",
+          "Tasche für den Rücken",
+          "sac à dos"
+        ],
+        [
+          "Äpfeln",
+          "rote oder grüne Früchte",
+          "pommes"
+        ],
+        [
+          "Honig",
+          "süßes Essen von Bienen",
+          "miel"
+        ],
+        [
+          "Freund",
+          "guter Kamerad",
+          "ami"
+        ],
+        [
+          "Fuchs",
+          "rotes Waldtier mit großem Schwanz",
+          "renard"
+        ]
+      ],
+      "safetyRecap": "Bruno est un petit ours qui habite dans la forêt. C'est le printemps, le soleil brille et les fleurs poussent. Il prend son sac à dos bleu avec des pommes et du miel pour aller voir son meilleur ami, Felix le renard. Mais où est-il ?",
+      "cultureNote": "En allemand, TOUS les noms communs prennent une majuscule : der Bär (l'ours), der Wald (la forêt), die Sonne (le soleil), der Freund (l'ami) ! C'est un super repère visuel pour les repérer dans une phrase.",
+      "cliffhanger": "Bruno part sur le sentier de la forêt… Qui va lui indiquer où est Felix ?",
+      "challenge": {
+        "type": "quiz",
+        "title": "Mini-quiz — Le départ de Bruno",
+        "questions": [
+          {
+            "q": "Quelle saison commence aujourd'hui ?",
+            "options": [
+              "L'hiver",
+              "Le printemps",
+              "L'automne"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "Qu'y a-t-il dans le sac à dos bleu de Bruno ?",
+            "options": [
+              "Des pommes et du miel",
+              "Du pain et du fromage",
+              "Des livres"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Qui est Felix ?",
+            "options": [
+              "Un oiseau",
+              "Un renard",
+              "Un chien"
+            ],
+            "correct": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "Auf dem Waldweg",
+      "image": "books/der-kleine-baer/images/ch2.jpg",
+      "paragraphs": [
+        "Bruno geht langsam auf dem kleinen Waldweg. Auf einem Baum sitzt ein grüner Vogel und singt laut.",
+        "—Guten Morgen, Vogel! —ruft Bruno—. Siehst du meinen Freund Felix?",
+        "—Guten Morgen, Bruno! —antwortet der Vogel—. Ja, ich sehe ihn! Geh einfach geradeaus bis zu dem großen Baum am Weg."
+      ],
+      "sentences": [
+        [
+          "Bruno geht langsam auf dem kleinen Waldweg.",
+          "Auf einem Baum sitzt ein grüner Vogel und singt laut."
+        ],
+        [
+          "—Guten Morgen, Vogel! —ruft Bruno—.",
+          "Siehst du meinen Freund Felix?"
+        ],
+        [
+          "—Guten Morgen, Bruno! —antwortet der Vogel—.",
+          "Ja, ich sehe ihn!",
+          "Geh einfach geradeaus bis zu dem großen Baum am Weg."
+        ]
+      ],
+      "glossary": [
+        [
+          "geht",
+          "läuft zu Fuß",
+          "marche / va"
+        ],
+        [
+          "langsam",
+          "nicht schnell",
+          "lentement"
+        ],
+        [
+          "Waldweg",
+          "kleine Straße im Wald",
+          "sentier de forêt"
+        ],
+        [
+          "Baum",
+          "große Pflanze aus Holz",
+          "arbre"
+        ],
+        [
+          "Vogel",
+          "Tier mit Flügeln",
+          "oiseau"
+        ],
+        [
+          "singt",
+          "macht Musik mit der Stimme",
+          "chante"
+        ],
+        [
+          "Guten Morgen",
+          "Hallo am Morgen",
+          "bonjour (le matin)"
+        ],
+        [
+          "Siehst du",
+          "kannst du sehen",
+          "vois-tu"
+        ],
+        [
+          "antwortet",
+          "sagt zurück",
+          "répond"
+        ],
+        [
+          "geradeaus",
+          "immer direkt nach vorn",
+          "tout droit"
+        ]
+      ],
+      "safetyRecap": "Sur le sentier de la forêt, Bruno rencontre un oiseau vert qui chante dans un arbre. L'oiseau lui dit que Felix est tout droit, près du grand arbre au bord du chemin.",
+      "cultureNote": "L'allemand adore coller deux mots ensemble pour en créer un nouveau : der Wald (la forêt) + der Weg (le chemin) = der Waldweg (le sentier de forêt) !",
+      "cliffhanger": "Bruno avance tout droit vers le grand arbre… Une surprise l'attend !",
+      "challenge": {
+        "type": "fill",
+        "title": "Complète la rencontre dans la forêt",
+        "prompt": "Clique sur un mot de la banque, puis sur le blanc correspondant.",
+        "words": [
+          "Baum",
+          "Vogel",
+          "geradeaus",
+          "Guten Morgen"
+        ],
+        "items": [
+          {
+            "before": "Auf einem ",
+            "after": " sitzt ein Tier.",
+            "answer": "Baum",
+            "hint": "arbre"
+          },
+          {
+            "before": "Ein grüner ",
+            "after": " singt laut.",
+            "answer": "Vogel",
+            "hint": "oiseau"
+          },
+          {
+            "before": "—",
+            "after": ", Bruno! —antwortet er.",
+            "answer": "Guten Morgen",
+            "hint": "bonjour (matin)"
+          },
+          {
+            "before": "Geh einfach ",
+            "after": "!",
+            "answer": "geradeaus",
+            "hint": "tout droit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "Ein Picknick im Wald",
+      "image": "books/der-kleine-baer/images/ch3.jpg",
+      "paragraphs": [
+        "Hinter dem großen Baum lacht plötzlich jemand. —Hallo, Bruno! Hier bin ich! —ruft Felix der Fuchs.",
+        "—Felix! Endlich finde ich dich! —sagt Bruno froh—. Ich habe Äpfel und süßen Honig dabei.",
+        "—Danke schön, Bruno! Ich habe frisches Brot und Saft! —antwortet Felix. Die zwei Freunde sitzen zusammen im Gras und machen ein wunderbares Picknick."
+      ],
+      "sentences": [
+        [
+          "Hinter dem großen Baum lacht plötzlich jemand.",
+          "—Hallo, Bruno!",
+          "Hier bin ich! —ruft Felix der Fuchs."
+        ],
+        [
+          "—Felix!",
+          "Endlich finde ich dich! —sagt Bruno froh—.",
+          "Ich habe Äpfel und süßen Honig dabei."
+        ],
+        [
+          "—Danke schön, Bruno!",
+          "Ich habe frisches Brot und Saft! —antwortet Felix.",
+          "Die zwei Freunde sitzen zusammen im Gras und machen ein wunderbares Picknick."
+        ]
+      ],
+      "glossary": [
+        [
+          "Hinter",
+          "auf der anderen Seite von",
+          "derrière"
+        ],
+        [
+          "lacht",
+          "ist lustig und macht haha",
+          "rit"
+        ],
+        [
+          "plötzlich",
+          "auf einmal",
+          "soudain"
+        ],
+        [
+          "Hier bin ich",
+          "ich stehe hier",
+          "me voici / je suis là"
+        ],
+        [
+          "Endlich",
+          "nach langem Suchen",
+          "enfin"
+        ],
+        [
+          "froh",
+          "glücklich",
+          "content / joyeux"
+        ],
+        [
+          "Danke schön",
+          "vielen Dank",
+          "merci beaucoup"
+        ],
+        [
+          "Brot",
+          "Essen vom Bäcker",
+          "pain"
+        ],
+        [
+          "Saft",
+          "Getränk aus Obst",
+          "jus (de fruits)"
+        ],
+        [
+          "zusammen",
+          "miteinander",
+          "ensemble"
+        ],
+        [
+          "im Gras",
+          "auf der grünen Wiese",
+          "dans l'herbe"
+        ]
+      ],
+      "safetyRecap": "Derrière le grand arbre, Felix le renard apparaît en riant ! Bruno partage ses pommes et son miel, Felix sort du pain frais et du jus de fruits, et les deux amis font un superbe pique-nique dans l'herbe.",
+      "cultureNote": "En Allemagne, le goûter ou petit repas en plein air dans la forêt s'appelle souvent « ein Picknick » ou « eine Brotzeit » (littéralement « le temps du pain »).",
+      "cliffhanger": "Super! Tu as lu ton premier livre en allemand niveau 6e !"
+    }
+  ],
+  "cards": [
+    {
+      "word": "Ich heiße",
+      "quote": "« Hallo! Ich heiße Bruno. »",
+      "syn": "= mein Name ist",
+      "fr": "Je m'appelle"
+    },
+    {
+      "word": "im Wald",
+      "quote": "« Ich wohne im Wald. »",
+      "syn": "= unter Bäumen",
+      "fr": "dans la forêt"
+    },
+    {
+      "word": "Guten Morgen",
+      "quote": "« Guten Morgen, Vogel! »",
+      "syn": "= Hallo am Morgen",
+      "fr": "Bonjour (le matin)"
+    },
+    {
+      "word": "geradeaus",
+      "quote": "« Geh einfach geradeaus! »",
+      "syn": "= direkt nach vorn",
+      "fr": "tout droit"
+    },
+    {
+      "word": "Danke schön",
+      "quote": "« Danke schön, Bruno! »",
+      "syn": "= vielen Dank",
+      "fr": "Merci beaucoup"
+    },
+    {
+      "word": "zusammen",
+      "quote": "« Die zwei Freunde sitzen zusammen. »",
+      "syn": "= miteinander",
+      "fr": "ensemble"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "Rotkäppchen",
+      "author": "Frères Grimm (version 6e A1)",
+      "level": "A1",
+      "why": "Le Petit Chaperon rouge en allemand tout simple, déjà disponible dans Read in VO !"
+    },
+    {
+      "title": "Die Bremer Stadtmusikanten",
+      "author": "Brüder Grimm (A2 Facile)",
+      "level": "A2",
+      "why": "Pour passer au niveau A2 avec la voix humaine LibriVox en allemand."
+    }
+  ]
+}

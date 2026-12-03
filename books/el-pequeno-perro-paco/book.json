@@ -1,0 +1,432 @@
+{
+  "id": "el-pequeno-perro-paco",
+  "lang": "es",
+  "langLabel": "Espagnol",
+  "ttsLang": "es-ES",
+  "title": "El pequeño perro Paco",
+  "author": "Conte du CDI · Niveau 6e",
+  "year": 2026,
+  "levelTag": "6e / 5e · A1 Débutant",
+  "levelGroup": "a1",
+  "genre": "Histoire courte · Quotidien & Animaux",
+  "readingTime": "3 min",
+  "wordCount": 169,
+  "audioBadge": "Voix espagnole (es-ES)",
+  "cover": "books/el-pequeno-perro-paco/images/cover-paco.jpg",
+  "pitch": "Paco est un petit chien curieux qui vit à Madrid. Un matin, sa balle rouge roule jusque dans le parc du Retiro… Qui va l'aider à la retrouver ?",
+  "credits": "Texte original pédagogique A1 (Read in VO / CDI). Illustrations originales CC BY-SA 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "¡Dónde está la pelota roja?",
+      "image": "books/el-pequeno-perro-paco/images/ch1.jpg",
+      "paragraphs": [
+        "Hola. Me llamo Paco. Soy un perro pequeño, marrón y blanco. Vivo en Madrid con mi familia.",
+        "Hoy hace sol y estoy muy contento. Juego en el salón con mi pelota roja. Es mi juguete favorito.",
+        "De repente, la puerta del jardín está abierta. La pelota roja rueda muy rápido por la calle. ¡Oh, no! Corro detrás de mi pelota hasta el parque."
+      ],
+      "sentences": [
+        [
+          "Hola.",
+          "Me llamo Paco.",
+          "Soy un perro pequeño, marrón y blanco.",
+          "Vivo en Madrid con mi familia."
+        ],
+        [
+          "Hoy hace sol y estoy muy contento.",
+          "Juego en el salón con mi pelota roja.",
+          "Es mi juguete favorito."
+        ],
+        [
+          "De repente, la puerta del jardín está abierta.",
+          "La pelota roja rueda muy rápido por la calle.",
+          "¡Oh, no!",
+          "Corro detrás de mi pelota hasta el parque."
+        ]
+      ],
+      "glossary": [
+        [
+          "Me llamo",
+          "mi nombre es",
+          "je m'appelle"
+        ],
+        [
+          "perro",
+          "animal amigo del hombre",
+          "chien"
+        ],
+        [
+          "pequeño",
+          "no grande",
+          "petit"
+        ],
+        [
+          "hace sol",
+          "el sol brilla",
+          "il fait soleil"
+        ],
+        [
+          "contento",
+          "feliz, alegre",
+          "content / heureux"
+        ],
+        [
+          "Juego",
+          "me divierto",
+          "je joue"
+        ],
+        [
+          "pelota",
+          "bola para jugar",
+          "balle / ballon"
+        ],
+        [
+          "roja",
+          "de color rojo",
+          "rouge"
+        ],
+        [
+          "juguete",
+          "objeto para jugar",
+          "jouet"
+        ],
+        [
+          "De repente",
+          "sin avisar, de golpe",
+          "tout à coup"
+        ],
+        [
+          "puerta",
+          "entrada de la casa",
+          "porte"
+        ],
+        [
+          "abierta",
+          "no cerrada",
+          "ouverte"
+        ],
+        [
+          "rueda",
+          "gira por el suelo",
+          "roule"
+        ],
+        [
+          "la calle",
+          "camino de la ciudad",
+          "la rue"
+        ],
+        [
+          "Corro",
+          "voy muy rápido con las patas",
+          "je cours"
+        ]
+      ],
+      "safetyRecap": "Paco est un petit chien marron et blanc qui vit à Madrid. Il joue dans le salon avec sa balle rouge préférée. Tout à coup, la porte du jardin est ouverte et la balle roule dans la rue jusqu'au parc !",
+      "cultureNote": "Le parc du Retiro (Parque del Buen Retiro) est le plus célèbre parc de Madrid, avec un grand bassin où les familles font de la barque.",
+      "cliffhanger": "Paco arrive dans le grand parc… mais où est passée sa balle rouge ?",
+      "challenge": {
+        "type": "quiz",
+        "title": "Mini-quiz — Fais connaissance avec Paco",
+        "questions": [
+          {
+            "q": "Dans quelle ville vit Paco ?",
+            "options": [
+              "Madrid",
+              "Barcelone",
+              "Séville"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Quel temps fait-il aujourd'hui ?",
+            "options": [
+              "Il pleut",
+              "Il fait soleil",
+              "Il neige"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "De quelle couleur est sa balle ?",
+            "options": [
+              "Bleue",
+              "Verte",
+              "Rouge"
+            ],
+            "correct": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "En el parque del Retiro",
+      "image": "books/el-pequeno-perro-paco/images/ch2.jpg",
+      "paragraphs": [
+        "El parque es muy grande y verde. Hay muchos árboles, flores y un lago azul con patos.",
+        "Paco ve a un gato negro en un banco. —¡Buenos días, señor gato! ¿Ves mi pelota roja? —pregunta Paco.",
+        "—Buenos días, Paco —responde el gato—. No veo tu pelota, pero mira cerca del lago. Allí hay una niña con un vestido amarillo."
+      ],
+      "sentences": [
+        [
+          "El parque es muy grande y verde.",
+          "Hay muchos árboles, flores y un lago azul con patos."
+        ],
+        [
+          "Paco ve a un gato negro en un banco.",
+          "—¡Buenos días, señor gato!",
+          "¿Ves mi pelota roja? —pregunta Paco."
+        ],
+        [
+          "—Buenos días, Paco —responde el gato—.",
+          "No veo tu pelota, pero mira cerca del lago.",
+          "Allí hay una niña con un vestido amarillo."
+        ]
+      ],
+      "glossary": [
+        [
+          "grande",
+          "no pequeño",
+          "grand"
+        ],
+        [
+          "Hay",
+          "existen, están aquí",
+          "il y a"
+        ],
+        [
+          "árboles",
+          "plantas muy altas con hojas",
+          "arbres"
+        ],
+        [
+          "lago",
+          "agua grande en el parque",
+          "lac"
+        ],
+        [
+          "patos",
+          "aves que nadan",
+          "canards"
+        ],
+        [
+          "gato negro",
+          "felino de color negro",
+          "chat noir"
+        ],
+        [
+          "banco",
+          "asiento del parque",
+          "banc"
+        ],
+        [
+          "Buenos días",
+          "saludo de la mañana",
+          "bonjour"
+        ],
+        [
+          "pregunta",
+          "hace una pregunta",
+          "demande"
+        ],
+        [
+          "mira",
+          "observa con los ojos",
+          "regarde"
+        ],
+        [
+          "cerca del",
+          "a poca distancia del",
+          "près du"
+        ],
+        [
+          "niña",
+          "chica pequeña",
+          "petite fille"
+        ],
+        [
+          "vestido amarillo",
+          "ropa de color amarillo",
+          "robe jaune"
+        ]
+      ],
+      "safetyRecap": "Dans le grand parc vert, Paco croise un chat noir sur un banc et lui demande s'il a vu sa balle rouge. Le chat lui conseille de regarder près du lac où se trouve une petite fille en robe jaune.",
+      "cultureNote": "En espagnol, les questions commencent toujours par un point d'interrogation à l'envers (¿) et les exclamations par (¡) : ¡Buenos días! ¿Ves mi pelota?",
+      "cliffhanger": "Paco court vers le lac… La petite fille a-t-elle trouvé sa balle ?",
+      "challenge": {
+        "type": "fill",
+        "title": "Complète la scène du parc",
+        "prompt": "Clique sur un mot de la banque, puis sur le blanc correspondant.",
+        "words": [
+          "lago",
+          "gato",
+          "niña",
+          "patos"
+        ],
+        "items": [
+          {
+            "before": "En el parque hay un ",
+            "after": " azul.",
+            "answer": "lago",
+            "hint": "lac"
+          },
+          {
+            "before": "En el agua nadan muchos ",
+            "after": ".",
+            "answer": "patos",
+            "hint": "canards"
+          },
+          {
+            "before": "Un ",
+            "after": " negro está en un banco.",
+            "answer": "gato",
+            "hint": "chat"
+          },
+          {
+            "before": "Allí hay una ",
+            "after": " con un vestido amarillo.",
+            "answer": "niña",
+            "hint": "petite fille"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "¡Una nueva amiga!",
+      "image": "books/el-pequeno-perro-paco/images/ch3.jpg",
+      "paragraphs": [
+        "Paco corre hacia el lago. La niña sonríe y tiene la pelota roja en sus manos.",
+        "—¡Hola, perrito! —dice ella—. Me llamo Lucía. ¿Es tu pelota? ¡Toma!",
+        "—¡Guau, guau! ¡Muchas gracias, Lucía! —ladra Paco feliz. Ahora Paco y Lucía juegan juntos en el parque todos los domingos."
+      ],
+      "sentences": [
+        [
+          "Paco corre hacia el lago.",
+          "La niña sonríe y tiene la pelota roja en sus manos."
+        ],
+        [
+          "—¡Hola, perrito! —dice ella—.",
+          "Me llamo Lucía.",
+          "¿Es tu pelota?",
+          "¡Toma!"
+        ],
+        [
+          "—¡Guau, guau!",
+          "¡Muchas gracias, Lucía! —ladra Paco feliz.",
+          "Ahora Paco y Lucía juegan juntos en el parque todos los domingos."
+        ]
+      ],
+      "glossary": [
+        [
+          "hacia",
+          "en dirección a",
+          "vers"
+        ],
+        [
+          "sonríe",
+          "muestra una sonrisa",
+          "sourit"
+        ],
+        [
+          "manos",
+          "partes al final de los brazos",
+          "mains"
+        ],
+        [
+          "perrito",
+          "perro muy pequeño",
+          "petit chien"
+        ],
+        [
+          "Toma",
+          "coge esto",
+          "tiens / prends"
+        ],
+        [
+          "Muchas gracias",
+          "expresión para agradecer",
+          "merci beaucoup"
+        ],
+        [
+          "ladra",
+          "hace el sonido del perro",
+          "aboie"
+        ],
+        [
+          "Ahora",
+          "en este momento",
+          "maintenant"
+        ],
+        [
+          "juntos",
+          "uno con el otro",
+          "ensemble"
+        ],
+        [
+          "todos los domingos",
+          "cada domingo",
+          "tous les dimanches"
+        ]
+      ],
+      "safetyRecap": "Près du lac, la petite fille s'appelle Lucía et tient la balle rouge dans ses mains. Elle la rend à Paco, ravi ! Depuis, ils jouent ensemble au parc tous les dimanches.",
+      "cultureNote": "En espagnol, on ajoute souvent -ito / -ita pour dire « petit » ou montrer de l'affection : perro → perrito (petit chien), gato → gatito (petit chat) !",
+      "cliffhanger": "¡Muy bien! Tu as lu ton premier livre en espagnol niveau 6e !"
+    }
+  ],
+  "cards": [
+    {
+      "word": "Me llamo",
+      "quote": "« Hola. Me llamo Paco. »",
+      "syn": "= mi nombre es",
+      "fr": "Je m'appelle"
+    },
+    {
+      "word": "hace sol",
+      "quote": "« Hoy hace sol y estoy muy contento. »",
+      "syn": "= el sol brilla",
+      "fr": "il fait soleil"
+    },
+    {
+      "word": "pelota roja",
+      "quote": "« Juego con mi pelota roja. »",
+      "syn": "= bola de color rojo",
+      "fr": "balle rouge"
+    },
+    {
+      "word": "Buenos días",
+      "quote": "« ¡Buenos días, señor gato! »",
+      "syn": "= saludo de la mañana",
+      "fr": "Bonjour"
+    },
+    {
+      "word": "Muchas gracias",
+      "quote": "« ¡Muchas gracias, Lucía! »",
+      "syn": "= gracias de corazón",
+      "fr": "Merci beaucoup"
+    },
+    {
+      "word": "juntos",
+      "quote": "« Paco y Lucía juegan juntos. »",
+      "syn": "= uno con el otro",
+      "fr": "ensemble"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "La hormiguita y el ratón Pérez",
+      "author": "Conte traditionnel (6e A1)",
+      "level": "A1",
+      "why": "Un autre livre niveau 6e déjà disponible dans Read in VO, avec la célèbre petite souris espagnole !"
+    },
+    {
+      "title": "La tortuga gigante",
+      "author": "Horacio Quiroga (A2 Facile)",
+      "level": "A2",
+      "why": "L'étape suivante parfaite dans Read in VO : un conte d'aventure dans la jungle."
+    }
+  ]
+}
