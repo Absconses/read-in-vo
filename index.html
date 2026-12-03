@@ -168,7 +168,7 @@
             <button id="btn-close-vocab" class="top-btn" type="button" aria-label="Fermer">✕</button>
           </div>
         </div>
-        <p class="modal-desc">Chaque mot sur lequel tu cliques pendant ta lecture est gardé ici. Tu peux supprimer les mots que tu connais déjà, agrandir ton carnet ou l'exporter pour réviser.</p>
+        <p id="vocab-modal-desc" class="modal-desc">Chaque mot sur lequel tu cliques pendant ta lecture est gardé ici. Tu peux supprimer les mots que tu connais déjà, t'entraîner avec des flashcards ou exporter ton carnet.</p>
 
         <div id="vocab-toolbar" class="vocab-toolbar" hidden>
           <div class="vocab-filter-row">
@@ -181,8 +181,8 @@
             </div>
           </div>
           <div class="vocab-export-row">
+            <button id="btn-vocab-quiz" class="vocab-action-btn vocab-action-primary" type="button">🎴 Se tester</button>
             <button id="btn-vocab-export-txt" class="vocab-action-btn" type="button">⬇ Exporter (.txt)</button>
-            <button id="btn-vocab-export-csv" class="vocab-action-btn" type="button">⬇ Tableur / Anki (.csv)</button>
             <button id="btn-vocab-copy" class="vocab-action-btn" type="button">📋 Copier</button>
             <button id="btn-vocab-print" class="vocab-action-btn" type="button">🖨 Imprimer</button>
             <button id="btn-vocab-clear" class="vocab-action-btn vocab-action-danger" type="button">Tout effacer</button>
@@ -190,6 +190,7 @@
         </div>
 
         <div id="vocab-list" class="vocab-list"></div>
+        <div id="vocab-flashcard-stage" class="fc-stage" hidden></div>
       </div>
     </div>
 

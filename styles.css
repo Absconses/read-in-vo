@@ -1540,6 +1540,185 @@ html[data-hints="false"] .gl-word:hover { background: transparent; }
   .vocab-action-danger { margin-left: 0; }
 }
 
+/* ==================== VOCAB FLASHCARDS SELF-TEST ==================== */
+.fc-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding-top: 4px;
+}
+.fc-stage[hidden] { display: none !important; }
+.fc-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.fc-meta {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+.fc-meta strong { color: var(--ink); }
+.fc-progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  overflow: hidden;
+}
+.fc-progress-fill {
+  height: 100%;
+  background: var(--teal);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+.fc-card-scene {
+  perspective: 1100px;
+  width: 100%;
+  max-width: 540px;
+  margin: 4px auto;
+}
+.fc-card {
+  position: relative;
+  width: 100%;
+  min-height: 240px;
+  transform-style: preserve-3d;
+  transition: transform 0.45s cubic-bezier(0.22, 0.8, 0.3, 1);
+  cursor: pointer;
+}
+.fc-card.flipped {
+  transform: rotateY(180deg);
+}
+.fc-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 16px;
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+  box-shadow: 0 10px 26px rgba(15, 25, 45, 0.09);
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+.fc-back {
+  transform: rotateY(180deg);
+  background: var(--surface-2);
+  border-color: var(--teal);
+}
+.fc-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.fc-word {
+  font-family: Georgia, serif;
+  font-size: clamp(1.55rem, 4vw, 2.2rem);
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.2;
+}
+.fc-book {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.fc-speak-btn {
+  margin-top: 2px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.fc-speak-btn:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+.fc-hint {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+.fc-back-word {
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+.fc-back-syn {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.35;
+}
+.fc-back-fr {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--teal);
+  line-height: 1.35;
+}
+.fc-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+.fc-btn {
+  flex: 1 1 150px;
+  max-width: 240px;
+  padding: 11px 16px;
+  border-radius: 11px;
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.1s ease, background 0.15s ease, border-color 0.15s ease;
+}
+.fc-btn:active { transform: scale(0.98); }
+.fc-btn-again {
+  border-color: rgba(196, 74, 48, 0.45);
+  color: #b42318;
+}
+.fc-btn-again:hover {
+  background: rgba(196, 74, 48, 0.1);
+  border-color: #b42318;
+}
+.fc-btn-good {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #fff;
+}
+.fc-btn-good:hover {
+  background: var(--navy);
+  border-color: var(--navy);
+}
+.fc-done {
+  text-align: center;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.fc-done-emoji { font-size: 2.4rem; line-height: 1; }
+.fc-done h3 { margin: 0; font-family: Georgia, serif; font-size: 1.35rem; }
+.fc-done p { margin: 0; font-size: 0.92rem; color: var(--ink-soft); }
+
 @media print {
   body * { visibility: hidden; }
   #vocab-modal,

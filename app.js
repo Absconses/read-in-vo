@@ -1253,27 +1253,169 @@
     return lines.join('\n');
   }
 
-  function buildVocabCsv(entries) {
-    const csvCell = (val) => `"${String(val || '').replace(/"/g, '""')}"`;
-    const rows = [['Langue', 'Mot VO', 'Synonyme VO', 'Français', 'Livre'].map(csvCell).join(';')];
-    entries.forEach(({ item: v }) => {
-      rows.push([
-        (v.lang || 'en').toUpperCase(),
-        v.word,
-        v.syn,
-        v.fr || v.syn,
-        v.bookTitle || '',
-      ].map(csvCell).join(';'));
+  // ---------------- VOCAB FLASHCARDS SELF-TEST MODE ----------------
+  const vocabFlashcardStage = $('#vocab-flashcard-stage');
+  const vocabModalDesc = $('#vocab-modal-desc');
+  let fcActive = false;
+  let fcDeck = [];
+  let fcIdx = 0;
+  let fcFlipped = false;
+  let fcKnown = 0;
+  let fcMissed = [];
+
+  function shuffleArray(arr) {
+    const out = arr.slice();
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
+  }
+
+  function speakVocabWord(word, lang) {
+    if (!('speechSynthesis' in window) || !word) return;
+    try {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(word);
+      u.lang = lang === 'es' ? 'es-ES' : lang === 'de' ? 'de-DE' : 'en-GB';
+      u.rate = 0.92;
+      window.speechSynthesis.speak(u);
+    } catch {}
+  }
+
+  function exitFlashcardMode() {
+    fcActive = false;
+    if (vocabFlashcardStage) vocabFlashcardStage.hidden = true;
+    if (vocabList) vocabList.hidden = false;
+    if (vocabModalDesc) vocabModalDesc.hidden = false;
+    if (vocabToolbar) vocabToolbar.hidden = state.vocab.length === 0;
+    renderVocabList();
+  }
+
+  function startFlashcardSession(items) {
+    if (!items || !items.length) {
+      showToast('Aucun mot à réviser dans cette sélection.');
+      return;
+    }
+    fcActive = true;
+    fcDeck = shuffleArray(items);
+    fcIdx = 0;
+    fcFlipped = false;
+    fcKnown = 0;
+    fcMissed = [];
+    if (vocabList) vocabList.hidden = true;
+    if (vocabToolbar) vocabToolbar.hidden = true;
+    if (vocabModalDesc) vocabModalDesc.hidden = true;
+    if (vocabFlashcardStage) vocabFlashcardStage.hidden = false;
+    renderFlashcardStage();
+  }
+
+  function gradeFlashcard(known) {
+    if (!fcActive || fcIdx >= fcDeck.length) return;
+    const card = fcDeck[fcIdx];
+    if (known) {
+      fcKnown++;
+    } else {
+      fcMissed.push(card);
+    }
+    fcIdx++;
+    fcFlipped = false;
+    renderFlashcardStage();
+  }
+
+  function renderFlashcardStage() {
+    if (!vocabFlashcardStage) return;
+    const total = fcDeck.length;
+
+    if (fcIdx >= total) {
+      const pct = total ? Math.round((fcKnown / total) * 100) : 0;
+      const emoji = pct === 100 ? '🏆' : pct >= 70 ? '🎉' : '💪';
+      vocabFlashcardStage.innerHTML = `
+        <div class="fc-topbar">
+          <button type="button" id="fc-back" class="vocab-action-btn">← Retour au carnet</button>
+          <span class="fc-meta"><strong>Session terminée</strong></span>
+        </div>
+        <div class="fc-progress-track"><div class="fc-progress-fill" style="width:100%"></div></div>
+        <div class="fc-done">
+          <div class="fc-done-emoji" aria-hidden="true">${emoji}</div>
+          <h3>${fcKnown} / ${total} mot${total > 1 ? 's' : ''} maîtrisé${fcKnown > 1 ? 's' : ''} !</h3>
+          <p>${fcMissed.length ? `Il te reste ${fcMissed.length} mot${fcMissed.length > 1 ? 's' : ''} à revoir pour atteindre 100 %.` : 'Sans faute ! Tu connais tous les mots de cette série.'}</p>
+          <div class="fc-actions">
+            ${fcMissed.length ? `<button type="button" id="fc-retry-missed" class="fc-btn fc-btn-good">↻ Revoir les ${fcMissed.length} mot${fcMissed.length > 1 ? 's' : ''} raté${fcMissed.length > 1 ? 's' : ''}</button>` : ''}
+            <button type="button" id="fc-restart-all" class="fc-btn">🔀 Tout recommencer</button>
+          </div>
+        </div>`;
+      $('#fc-back').addEventListener('click', exitFlashcardMode);
+      const retryBtn = $('#fc-retry-missed');
+      if (retryBtn) retryBtn.addEventListener('click', () => startFlashcardSession(fcMissed));
+      $('#fc-restart-all').addEventListener('click', () => startFlashcardSession(fcDeck));
+      return;
+    }
+
+    const v = fcDeck[fcIdx];
+    const langCode = (v.lang || 'en').toUpperCase();
+    const showFr = v.fr && v.fr !== v.syn;
+    const progressPct = Math.round((fcIdx / total) * 100);
+    const hasTts = 'speechSynthesis' in window;
+
+    vocabFlashcardStage.innerHTML = `
+      <div class="fc-topbar">
+        <button type="button" id="fc-back" class="vocab-action-btn">← Retour au carnet</button>
+        <span class="fc-meta">Carte <strong>${fcIdx + 1} / ${total}</strong> · ✓ ${fcKnown} · ↻ ${fcMissed.length}</span>
+      </div>
+      <div class="fc-progress-track"><div class="fc-progress-fill" style="width:${progressPct}%"></div></div>
+      <div class="fc-card-scene">
+        <div id="fc-card" class="fc-card${fcFlipped ? ' flipped' : ''}" role="button" tabindex="0" aria-label="Retourner la flashcard">
+          <div class="fc-face fc-front">
+            <div class="fc-badge-row">
+              <span class="vocab-lang-tag">${esc(langCode)}</span>
+              ${v.bookTitle ? `<span class="fc-book">${esc(v.bookTitle)}</span>` : ''}
+            </div>
+            <div class="fc-word">${esc(v.word)}</div>
+            ${hasTts ? `<button type="button" id="fc-speak" class="fc-speak-btn" aria-label="Écouter la prononciation">🔊 Écouter</button>` : ''}
+            <div class="fc-hint">Clique sur la carte (ou Espace) pour voir la réponse</div>
+          </div>
+          <div class="fc-face fc-back">
+            <div class="fc-back-word">${esc(v.word)}</div>
+            <div class="fc-back-syn">= ${esc(v.syn)}</div>
+            ${showFr ? `<div class="fc-back-fr">→ ${esc(v.fr)}</div>` : ''}
+            <div class="fc-hint">Clique pour retourner</div>
+          </div>
+        </div>
+      </div>
+      <div class="fc-actions">
+        <button type="button" id="fc-again" class="fc-btn fc-btn-again">↻ À revoir</button>
+        <button type="button" id="fc-good" class="fc-btn fc-btn-good">✓ Je sais !</button>
+      </div>`;
+
+    $('#fc-back').addEventListener('click', exitFlashcardMode);
+    const cardEl = $('#fc-card');
+    const toggleFlip = () => {
+      fcFlipped = !fcFlipped;
+      cardEl.classList.toggle('flipped', fcFlipped);
+    };
+    cardEl.addEventListener('click', toggleFlip);
+    cardEl.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleFlip(); }
     });
-    return '\uFEFF' + rows.join('\r\n');
+    const speakBtn = $('#fc-speak');
+    if (speakBtn) {
+      speakBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        speakVocabWord(v.word, v.lang || 'en');
+      });
+    }
+    $('#fc-again').addEventListener('click', () => gradeFlashcard(false));
+    $('#fc-good').addEventListener('click', () => gradeFlashcard(true));
   }
 
   $('#btn-vocab-drawer').addEventListener('click', () => {
-    renderVocabList();
+    exitFlashcardMode();
     vocabModal.hidden = false;
   });
 
   function closeVocabModal() {
+    exitFlashcardMode();
     vocabModal.hidden = true;
   }
 
@@ -1321,18 +1463,16 @@
     });
   });
 
+  $('#btn-vocab-quiz').addEventListener('click', () => {
+    const items = getFilteredVocabEntries().map((e) => e.item);
+    startFlashcardSession(items);
+  });
+
   $('#btn-vocab-export-txt').addEventListener('click', () => {
     const entries = getFilteredVocabEntries();
     if (!entries.length) return;
     downloadFile('mon-carnet-read-in-vo.txt', buildVocabPlainText(entries), 'text/plain;charset=utf-8');
     showToast('Carnet exporté en .txt !');
-  });
-
-  $('#btn-vocab-export-csv').addEventListener('click', () => {
-    const entries = getFilteredVocabEntries();
-    if (!entries.length) return;
-    downloadFile('mon-carnet-read-in-vo.csv', buildVocabCsv(entries), 'text/csv;charset=utf-8');
-    showToast('Carnet exporté en .csv !');
   });
 
   $('#btn-vocab-copy').addEventListener('click', async () => {
@@ -1358,6 +1498,25 @@
     saveState();
     renderVocabList();
     showToast('Carnet vidé.');
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (!fcActive || vocabModal.hidden || fcIdx >= fcDeck.length) return;
+    if (e.target && ['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return;
+    if (e.key === ' ') {
+      e.preventDefault();
+      const cardEl = $('#fc-card');
+      if (cardEl) {
+        fcFlipped = !fcFlipped;
+        cardEl.classList.toggle('flipped', fcFlipped);
+      }
+    } else if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      gradeFlashcard(false);
+    } else if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      gradeFlashcard(true);
+    }
   });
 
   // ---------------- CROSS-DEVICE SYNC (TRANSFER LINK + JSON BACKUP) ----------------
