@@ -1,4 +1,4 @@
-const CACHE_NAME = 'read-in-vo-v10';
+const CACHE_NAME = 'read-in-vo-v11';
 const CORE_ASSETS = [
   './',
   './index.html',

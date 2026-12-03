@@ -1285,6 +1285,8 @@
 
   function exitFlashcardMode() {
     fcActive = false;
+    if (vocabSheet) vocabSheet.classList.remove('fc-mode');
+    if (vocabModalCount) vocabModalCount.hidden = false;
     if (vocabFlashcardStage) vocabFlashcardStage.hidden = true;
     if (vocabList) vocabList.hidden = false;
     if (vocabModalDesc) vocabModalDesc.hidden = false;
@@ -1303,6 +1305,8 @@
     fcFlipped = false;
     fcKnown = 0;
     fcMissed = [];
+    if (vocabSheet) vocabSheet.classList.add('fc-mode');
+    if (vocabModalCount) vocabModalCount.hidden = true;
     if (vocabList) vocabList.hidden = true;
     if (vocabToolbar) vocabToolbar.hidden = true;
     if (vocabModalDesc) vocabModalDesc.hidden = true;
