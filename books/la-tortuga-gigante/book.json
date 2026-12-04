@@ -26,7 +26,7 @@
       "audioEnd": 209.46,
       "audioDuration": 192.86,
       "paragraphs": [
-        "@media(prefers-color-scheme:dark){}abía una vez un hombre que vivía en Buenos Aires, y estaba muy contento porque era un hombre sano y trabajador. Pero un día se enfermó, y los médicos le dijeron que solamente yéndose al campo podría curarse. El no quería ir, porque tenía hermanos chicos a quienes daba de comer; y se enfermaba cada día más. Hasta que un amigo suyo, que era director del Zoológico, le dijo un día:",
+        "Había una vez un hombre que vivía en Buenos Aires, y estaba muy contento porque era un hombre sano y trabajador. Pero un día se enfermó, y los médicos le dijeron que solamente yéndose al campo podría curarse. El no quería ir, porque tenía hermanos chicos a quienes daba de comer; y se enfermaba cada día más. Hasta que un amigo suyo, que era director del Zoológico, le dijo un día:",
         "—Usted es amigo mío, y es un hombre bueno y trabajador. Por eso quiero que se vaya a vivir al monte, a hacer mucho ejercicio al aire libre para curarse. Y como usted tiene mucha puntería con la escopeta, cace bichos del monte para traerme los cueros, y yo le daré plata adelantada para que sus hermanitos puedan comer bien.",
         "El hombre enfermo aceptó, y se fué a vivir al monte, lejos, más lejos que Misiones todavía. Hacía allá mucho calor, y eso le hacía bien.",
         "Vivía solo en el bosque, y él mismo se cocinaba. Comía pájaros y bichos del monte, que cazaba con la escopeta, y después comía frutas. Dormía bajo los árboles, y cuando hacía mal tiempo construía en cinco minutos una ramada con hojas de palmera, y allí pasaba sentado y fumando, muy contento en medio del bosque que bramaba con el viento y la lluvia.",
@@ -41,7 +41,7 @@
       "syncedParagraphs": [
         [
           {
-            "text": "@media(prefers-color-scheme:dark){}abía una vez un hombre que vivía en Buenos Aires, y estaba muy contento porque era un hombre sano y trabajador.",
+            "text": "Había una vez un hombre que vivía en Buenos Aires, y estaba muy contento porque era un hombre sano y trabajador.",
             "start": 16.6,
             "end": 23.48
           },
