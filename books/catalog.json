@@ -1,5 +1,22 @@
 [
   {
+    "id": "andiswa-soccer-star",
+    "lang": "en",
+    "langLabel": "Anglais",
+    "title": "Andiswa Soccer Star",
+    "author": "Bongiwe Madlala (African Storybook)",
+    "year": 2015,
+    "levelTag": "6e / 5e · A1 Débutant",
+    "levelGroup": "a1",
+    "genre": "Histoire moderne · Sport & Égalité",
+    "readingTime": "3 min",
+    "wordCount": 184,
+    "audioBadge": "Voix humaine · Darshan Soni (CC BY-NC)",
+    "cover": "books/andiswa-soccer-star/images/cover.jpg",
+    "pitch": "Andiswa rêve de jouer au foot dans l'équipe de son école, mais l'entraîneur réserve le terrain aux garçons. Le jour du grand match, sa chance arrive enfin…",
+    "chaptersCount": 3
+  },
+  {
     "id": "a-piece-of-red-calico",
     "lang": "en",
     "langLabel": "Anglais",
@@ -79,7 +96,7 @@
     "genre": "Histoire courte · Quotidien & Animaux",
     "readingTime": "3 min",
     "wordCount": 169,
-    "audioBadge": "Voix espagnole (es-ES)",
+    "audioBadge": "Voix neurale espagnole (Álvaro)",
     "cover": "books/el-pequeno-perro-paco/images/cover-paco.jpg",
     "pitch": "Paco est un petit chien curieux qui vit à Madrid. Un matin, sa balle rouge roule jusque dans le parc du Retiro… Qui va l'aider à la retrouver ?",
     "chaptersCount": 3
@@ -96,9 +113,26 @@
     "genre": "Conte traditionnel · Humour",
     "readingTime": "3 min",
     "wordCount": 208,
-    "audioBadge": "Voix espagnole (es-ES)",
+    "audioBadge": "Voix neurale espagnole (Elvira)",
     "cover": "books/la-hormiguita-y-el-raton-perez/images/cover-hormiguita.jpg",
     "pitch": "En balayant devant sa porte, une petite fourmi trouve une pièce d'or ! Elle achète un ruban rouge et reçoit la visite d'animaux très bruyants… jusqu'au gentil Ratón Pérez.",
+    "chaptersCount": 3
+  },
+  {
+    "id": "una-pequena-semilla",
+    "lang": "es",
+    "langLabel": "Espagnol",
+    "title": "Una pequeña semilla: Wangari Maathai",
+    "author": "Nicola Rijsdijk (trad. Karina Vásquez)",
+    "year": 2014,
+    "levelTag": "4e / 3e · A2 Facile",
+    "levelGroup": "a2",
+    "genre": "Histoire vraie · Écologie & Courage",
+    "readingTime": "4 min",
+    "wordCount": 437,
+    "audioBadge": "Voix humaine · Áurea Vericat (CC BY 4.0)",
+    "cover": "books/una-pequena-semilla/images/cover.jpg",
+    "pitch": "L'histoire vraie et inspirante de Wangari Maathai : partie d'un petit village du Kenya, elle a planté des millions d'arbres avec les femmes de son pays et reçu le prix Nobel de la paix !",
     "chaptersCount": 3
   },
   {
@@ -113,7 +147,7 @@
     "genre": "Conte · Aventure & Amitié",
     "readingTime": "5 min",
     "wordCount": 533,
-    "audioBadge": "Voix espagnole (es-ES)",
+    "audioBadge": "Voix neurale espagnole (Elvira)",
     "cover": "books/la-tortuga-gigante/images/cover-tortuga.jpg",
     "pitch": "Un homme malade part vivre dans la jungle et sauve une tortue géante blessée. Quand il tombe gravement malade à son tour, sa nouvelle amie tente un voyage fou pour le ramener à Buenos Aires…",
     "chaptersCount": 4
@@ -136,6 +170,23 @@
     "chaptersCount": 4
   },
   {
+    "id": "andiswa-fussballstar",
+    "lang": "de",
+    "langLabel": "Allemand",
+    "title": "Andiswa Fußballstar",
+    "author": "Bongiwe Madlala (trad. Global Storybooks)",
+    "year": 2015,
+    "levelTag": "6e / 5e · A1 Débutant",
+    "levelGroup": "a1",
+    "genre": "Histoire moderne · Sport & Égalité",
+    "readingTime": "3 min",
+    "wordCount": 171,
+    "audioBadge": "Voix humaine · Jula Eberth (CC BY-NC)",
+    "cover": "books/andiswa-fussballstar/images/cover.jpg",
+    "pitch": "Andiswa rêve de jouer au football dans l'équipe de son école, mais l'entraîneur dit que c'est réservé aux garçons. Le jour du grand match, tout va basculer…",
+    "chaptersCount": 3
+  },
+  {
     "id": "der-kleine-baer",
     "lang": "de",
     "langLabel": "Allemand",
@@ -147,7 +198,7 @@
     "genre": "Histoire courte · Forêt & Amitié",
     "readingTime": "3 min",
     "wordCount": 159,
-    "audioBadge": "Voix allemande (de-DE)",
+    "audioBadge": "Voix neurale allemande (Conrad)",
     "cover": "books/der-kleine-baer/images/cover-baer.jpg",
     "pitch": "Le printemps arrive dans la forêt ! Le petit ours Bruno prend son sac à dos bleu et part chercher son meilleur ami, le renard. Qui va-t-il croiser en chemin ?",
     "chaptersCount": 3
@@ -164,7 +215,7 @@
     "genre": "Conte classique · Grimm",
     "readingTime": "3 min",
     "wordCount": 190,
-    "audioBadge": "Voix allemande (de-DE)",
+    "audioBadge": "Voix neurale allemande (Katja)",
     "cover": "books/rotkaeppchen/images/cover-rotkaeppchen.jpg",
     "pitch": "Le célèbre Petit Chaperon rouge des Frères Grimm en allemand tout simple au présent : idéal en 6e pour comprendre 100 % de l'histoire dès la première lecture !",
     "chaptersCount": 3

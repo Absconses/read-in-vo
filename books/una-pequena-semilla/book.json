@@ -1,0 +1,480 @@
+{
+  "id": "una-pequena-semilla",
+  "lang": "es",
+  "langLabel": "Espagnol",
+  "ttsLang": "es-ES",
+  "title": "Una pequeña semilla: Wangari Maathai",
+  "author": "Nicola Rijsdijk (trad. Karina Vásquez)",
+  "year": 2014,
+  "levelTag": "4e / 3e · A2 Facile",
+  "levelGroup": "a2",
+  "genre": "Histoire vraie · Écologie & Courage",
+  "readingTime": "4 min",
+  "wordCount": 437,
+  "audioBadge": "Voix humaine · Áurea Vericat (CC BY 4.0)",
+  "cover": "books/una-pequena-semilla/images/cover.jpg",
+  "pitch": "L'histoire vraie et inspirante de Wangari Maathai : partie d'un petit village du Kenya, elle a planté des millions d'arbres avec les femmes de son pays et reçu le prix Nobel de la paix !",
+  "credits": "Texte : Nicola Rijsdijk (African Storybook), trad. espagnole : Karina Vásquez, illustrations : Maya Marshak. Voix humaine : Áurea Vericat (Global Storybooks / UBC Studios). Licence Creative Commons CC BY 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "La niña del Monte Kenia",
+      "image": "books/una-pequena-semilla/images/ch1.jpg",
+      "audio": "books/una-pequena-semilla/audio/ch1.mp3",
+      "audioStart": 0,
+      "audioEnd": 64.6,
+      "audioDuration": 64.6,
+      "paragraphs": [
+        "En una aldea ubicada en la cuesta del Monte Kenia en África del Este, una niña pequeña trabajaba en los campos con su madre. Su nombre era Wangari.",
+        "A Wangari le encantaba estar afuera. En el huerto de su familia, ella separaba la tierra con su machete y plantaba pequeñas semillas en la tierra tibia.",
+        "Su momento favorito del día era justo después del anochecer. Cuando se ponía muy oscuro y no podía mirar las plantas. Entonces era cuando Wangari sabía que debía regresar a casa. Ella caminaba por los senderos angostos del campo, cruzando los ríos que estaban en su camino.",
+        "Wangari era una niña astuta y no podía esperar para ir a la escuela. Pero su madre y padre querían que ella se quedara para ayudarlos con los quehaceres del hogar. Cuando cumplió siete años, su hermano mayor convenció a sus padres para que ella fuera a la escuela."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "En una aldea ubicada en la cuesta del Monte Kenia en África del Este, una niña pequeña trabajaba en los campos con su madre. Su nombre era Wangari.",
+            "start": 0.0,
+            "end": 13.54
+          }
+        ],
+        [
+          {
+            "text": "A Wangari le encantaba estar afuera. En el huerto de su familia, ella separaba la tierra con su machete y plantaba pequeñas semillas en la tierra tibia.",
+            "start": 14.03,
+            "end": 25.41
+          }
+        ],
+        [
+          {
+            "text": "Su momento favorito del día era justo después del anochecer. Cuando se ponía muy oscuro y no podía mirar las plantas. Entonces era cuando Wangari sabía que debía regresar a casa. Ella caminaba por los senderos angostos del campo, cruzando los ríos que estaban en su camino.",
+            "start": 25.9,
+            "end": 45.58
+          }
+        ],
+        [
+          {
+            "text": "Wangari era una niña astuta y no podía esperar para ir a la escuela. Pero su madre y padre querían que ella se quedara para ayudarlos con los quehaceres del hogar. Cuando cumplió siete años, su hermano mayor convenció a sus padres para que ella fuera a la escuela.",
+            "start": 46.08,
+            "end": 64.82
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "aldea",
+          "pueblo pequeño",
+          "village"
+        ],
+        [
+          "cuesta",
+          "ladera de una montaña",
+          "pente / flanc"
+        ],
+        [
+          "campos",
+          "tierras de cultivo",
+          "champs"
+        ],
+        [
+          "le encantaba",
+          "le gustaba muchísimo",
+          "elle adorait"
+        ],
+        [
+          "huerto",
+          "jardín donde crecen verduras",
+          "potager"
+        ],
+        [
+          "semillas",
+          "granos para plantar",
+          "graines"
+        ],
+        [
+          "tibia",
+          "un poco caliente",
+          "tiède"
+        ],
+        [
+          "anochecer",
+          "cuando se va el sol",
+          "tombée de la nuit"
+        ],
+        [
+          "oscuro",
+          "sin luz",
+          "sombre / nuit"
+        ],
+        [
+          "senderos angostos",
+          "caminos muy estrechos",
+          "sentiers étroits"
+        ],
+        [
+          "astuta",
+          "muy inteligente",
+          "intelligente / vive"
+        ],
+        [
+          "quehaceres del hogar",
+          "tareas de la casa",
+          "tâches ménagères"
+        ],
+        [
+          "convenció",
+          "hizo cambiar de opinión",
+          "a convaincu"
+        ]
+      ],
+      "safetyRecap": "Dans un village au pied du Mont Kenya, la petite Wangari adore jardiner et planter des graines dans la terre chaude avec sa mère. Très curieuse, elle rêve d'aller à l'école : à sept ans, son grand frère convainc ses parents de l'y laisser aller.",
+      "cultureNote": "Wangari Maathai (1940–2011) est une biologiste et militante écologiste kényane. En 1977, elle a fondé le Green Belt Movement (Mouvement de la Ceinture verte) pour lutter contre la déforestation.",
+      "cliffhanger": "À l'école, Wangari est si brillante qu'une incroyable opportunité l'attend de l'autre côté de l'océan…",
+      "challenge": {
+        "type": "quiz",
+        "title": "Mini-quiz — L'enfance de Wangari",
+        "questions": [
+          {
+            "q": "Que plante Wangari dans le potager familial ?",
+            "options": [
+              "Des petites graines",
+              "Des pierres",
+              "Des fleurs en papier"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Qui convainc ses parents de la laisser aller à l'école ?",
+            "options": [
+              "Son voisin",
+              "Son grand frère",
+              "Le maire du village"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "Que signifie « senderos angostos » ?",
+            "options": [
+              "De larges autoroutes",
+              "Des sentiers étroits",
+              "Des rivières profondes"
+            ],
+            "correct": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "Aprender para cambiar el mundo",
+      "image": "books/una-pequena-semilla/images/ch2.jpg",
+      "audio": "books/una-pequena-semilla/audio/ch2.mp3",
+      "audioStart": 0,
+      "audioEnd": 70.64,
+      "audioDuration": 70.64,
+      "paragraphs": [
+        "¡A ella le gusta aprender! Wangari aprende muy rápido con cada libro que lee. A ella le iba tan bien en la escuela que la invitaron a estudiar en Estados Unidos. ¡Wangari estaba muy entusiasmada! Ella quería aprender más acerca del mundo.",
+        "En la universidad americana, Wangari aprendió muchas cosas nuevas. Ella estudió sobre las plantas y cómo ellas crecen. Y recordó cómo ella creció: jugando con su hermano bajo la sombra de árboles hermosos en los bosques de Kenia.",
+        "Mientras más aprendía, más se daba cuenta de que le encantaba la gente de Kenia. Ella quería que ellos fueran felices y libres. Mientras más aprendía, más recordaba su casa en África.",
+        "Al finalizar sus estudios, regresó a Kenia. Pero su país había cambiado. Habían granjas enormes que atravesaban todo el territorio. Las mujeres no tenían madera para hacer fogatas para cocinar. La gente era pobre y los niños tenían hambre."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "¡A ella le gusta aprender! Wangari aprende muy rápido con cada libro que lee. A ella le iba tan bien en la escuela que la invitaron a estudiar en Estados Unidos. ¡Wangari estaba muy entusiasmada! Ella quería aprender más acerca del mundo.",
+            "start": 0.0,
+            "end": 19.32
+          }
+        ],
+        [
+          {
+            "text": "En la universidad americana, Wangari aprendió muchas cosas nuevas. Ella estudió sobre las plantas y cómo ellas crecen. Y recordó cómo ella creció: jugando con su hermano bajo la sombra de árboles hermosos en los bosques de Kenia.",
+            "start": 19.82,
+            "end": 37.84
+          }
+        ],
+        [
+          {
+            "text": "Mientras más aprendía, más se daba cuenta de que le encantaba la gente de Kenia. Ella quería que ellos fueran felices y libres. Mientras más aprendía, más recordaba su casa en África.",
+            "start": 38.34,
+            "end": 52.26
+          }
+        ],
+        [
+          {
+            "text": "Al finalizar sus estudios, regresó a Kenia. Pero su país había cambiado. Habían granjas enormes que atravesaban todo el territorio. Las mujeres no tenían madera para hacer fogatas para cocinar. La gente era pobre y los niños tenían hambre.",
+            "start": 52.75,
+            "end": 70.87
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "aprender",
+          "adquirir nuevos conocimientos",
+          "apprendre"
+        ],
+        [
+          "entusiasmada",
+          "muy feliz e ilusionada",
+          "enthousiaste"
+        ],
+        [
+          "acerca del",
+          "sobre el",
+          "au sujet du / sur le"
+        ],
+        [
+          "crecen",
+          "se hacen más grandes",
+          "poussent / grandissent"
+        ],
+        [
+          "sombra",
+          "lugar fresco sin sol directo",
+          "ombre"
+        ],
+        [
+          "bosques",
+          "lugares con muchos árboles",
+          "forêts"
+        ],
+        [
+          "se daba cuenta",
+          "comprendía",
+          "se rendait compte"
+        ],
+        [
+          "libres",
+          "con libertad",
+          "libres"
+        ],
+        [
+          "regresó",
+          "volvió",
+          "est retournée"
+        ],
+        [
+          "granjas enormes",
+          "campos agrícolas muy grandes",
+          "fermes immenses"
+        ],
+        [
+          "madera",
+          "troncos y ramas de árboles",
+          "bois"
+        ],
+        [
+          "fogatas",
+          "fuegos para cocinar",
+          "feux (pour cuisiner)"
+        ],
+        [
+          "tenían hambre",
+          "necesitaban comida",
+          "avaient faim"
+        ]
+      ],
+      "safetyRecap": "Wangari part étudier les plantes à l'université aux États-Unis. Mais quand elle rentre au Kenya, son pays a changé : les forêts ont été coupées pour de grandes fermes, il n'y a plus de bois et les familles souffrent de la faim.",
+      "cultureNote": "Wangari Maathai a été la première femme d'Afrique de l'Est à obtenir un doctorat universitaire (en biologie) !",
+      "cliffhanger": "Face à la déforestation et à la pauvreté, Wangari a une idée toute simple… et géniale.",
+      "challenge": {
+        "type": "fill",
+        "title": "Complète le retour de Wangari au Kenya",
+        "prompt": "Clique sur un mot de la banque, puis sur le blanc correspondant.",
+        "words": [
+          "bosques",
+          "madera",
+          "aprender",
+          "hambre"
+        ],
+        "items": [
+          {
+            "before": "¡A Wangari le gusta ",
+            "after": "!",
+            "answer": "aprender",
+            "hint": "apprendre"
+          },
+          {
+            "before": "Jugaba a la sombra en los ",
+            "after": " de Kenia.",
+            "answer": "bosques",
+            "hint": "forêts"
+          },
+          {
+            "before": "Las mujeres no tenían ",
+            "after": " para cocinar.",
+            "answer": "madera",
+            "hint": "bois"
+          },
+          {
+            "before": "La gente era pobre y los niños tenían ",
+            "after": ".",
+            "answer": "hambre",
+            "hint": "faim"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "Millones de árboles y el Premio Nobel",
+      "image": "books/una-pequena-semilla/images/ch3.jpg",
+      "audio": "books/una-pequena-semilla/audio/ch3.mp3",
+      "audioStart": 0,
+      "audioEnd": 61.31,
+      "audioDuration": 61.31,
+      "paragraphs": [
+        "Wangari sabía qué hacer. Les enseñó a las mujeres a plantar árboles con semillas. Las mujeres vendían los árboles y usaban aquel dinero para cuidar a sus familias. Las mujeres estaban muy contentas. Wangari las había ayudado a sentirse poderosas y fuertes.",
+        "Con el paso del tiempo, los árboles nuevos siguieron creciendo hacia el bosque, y los ríos comenzaron a fluir nuevamente. El mensaje de Wangari se difundió por toda África. Hoy en día, millones de árboles han crecido gracias a las semillas de Wangari.",
+        "Wangari había trabajado muy duro. La gente de alrededor del mundo lo notó, y le otorgaron un premio famoso. Se llama Premio Nobel de la Paz ella fue la primera mujer africana en recibirlo.",
+        "Wangari murió el año 2011, pero la podemos recordar cada vez que miramos un hermoso árbol."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Wangari sabía qué hacer. Les enseñó a las mujeres a plantar árboles con semillas. Las mujeres vendían los árboles y usaban aquel dinero para cuidar a sus familias. Las mujeres estaban muy contentas. Wangari las había ayudado a sentirse poderosas y fuertes.",
+            "start": 0.0,
+            "end": 19.39
+          }
+        ],
+        [
+          {
+            "text": "Con el paso del tiempo, los árboles nuevos siguieron creciendo hacia el bosque, y los ríos comenzaron a fluir nuevamente. El mensaje de Wangari se difundió por toda África. Hoy en día, millones de árboles han crecido gracias a las semillas de Wangari.",
+            "start": 19.89,
+            "end": 38.49
+          }
+        ],
+        [
+          {
+            "text": "Wangari había trabajado muy duro. La gente de alrededor del mundo lo notó, y le otorgaron un premio famoso. Se llama Premio Nobel de la Paz ella fue la primera mujer africana en recibirlo.",
+            "start": 38.98,
+            "end": 54.08
+          }
+        ],
+        [
+          {
+            "text": "Wangari murió el año 2011, pero la podemos recordar cada vez que miramos un hermoso árbol.",
+            "start": 54.58,
+            "end": 61.54
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "enseñó",
+          "explicó cómo hacer algo",
+          "a appris / enseigné"
+        ],
+        [
+          "vendían",
+          "cambiaban por dinero",
+          "vendaient"
+        ],
+        [
+          "cuidar",
+          "proteger y ayudar",
+          "prendre soin de"
+        ],
+        [
+          "poderosas y fuertes",
+          "con fuerza y confianza",
+          "puissantes et fortes"
+        ],
+        [
+          "fluir nuevamente",
+          "correr otra vez el agua",
+          "couler de nouveau"
+        ],
+        [
+          "se difundió",
+          "llegó a muchos lugares",
+          "s'est répandu"
+        ],
+        [
+          "Hoy en día",
+          "actualmente",
+          "aujourd'hui / de nos jours"
+        ],
+        [
+          "duro",
+          "con mucho esfuerzo",
+          "dur"
+        ],
+        [
+          "otorgaron",
+          "dieron oficialmente",
+          "ont décerné"
+        ],
+        [
+          "Premio Nobel de la Paz",
+          "gran premio mundial por la paz",
+          "Prix Nobel de la Paix"
+        ],
+        [
+          "recordar",
+          "tener en la memoria",
+          "se souvenir de"
+        ]
+      ],
+      "safetyRecap": "Wangari apprend aux femmes à planter des arbres à partir de graines. Peu à peu, les forêts reviennent, les rivières coulent à nouveau et des millions d'arbres poussent en Afrique. En 2004, elle devient la première femme africaine à recevoir le Prix Nobel de la Paix.",
+      "cultureNote": "Grâce au mouvement lancé par Wangari Maathai, plus de 51 millions d'arbres ont été plantés au Kenya !",
+      "cliffhanger": "¡Bravo ! Tu as lu cette histoire contemporaine avec une vraie voix espagnole de studio !"
+    }
+  ],
+  "cards": [
+    {
+      "word": "semillas",
+      "quote": "« plantaba pequeñas semillas en la tierra tibia »",
+      "syn": "= granos para plantar",
+      "fr": "graines"
+    },
+    {
+      "word": "senderos angostos",
+      "quote": "« caminaba por los senderos angostos »",
+      "syn": "= caminos estrechos",
+      "fr": "sentiers étroits"
+    },
+    {
+      "word": "se daba cuenta",
+      "quote": "« más se daba cuenta de que le encantaba »",
+      "syn": "= comprendía",
+      "fr": "se rendait compte"
+    },
+    {
+      "word": "madera",
+      "quote": "« no tenían madera para hacer fogatas »",
+      "syn": "= troncos de árbol",
+      "fr": "bois"
+    },
+    {
+      "word": "se difundió",
+      "quote": "« El mensaje de Wangari se difundió por toda África. »",
+      "syn": "= llegó a todas partes",
+      "fr": "s'est répandu"
+    },
+    {
+      "word": "Hoy en día",
+      "quote": "« Hoy en día, millones de árboles han crecido »",
+      "syn": "= actualmente",
+      "fr": "aujourd'hui"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "La tortuga gigante",
+      "author": "Horacio Quiroga (A2 Facile)",
+      "level": "A2",
+      "why": "Déjà dans Read in VO : une autre belle histoire sur le lien entre humains et nature."
+    },
+    {
+      "title": "Andiswa Soccer Star",
+      "author": "Global Storybooks (A1/A2)",
+      "level": "A1/A2",
+      "why": "Dans la même collection moderne avec vraie voix humaine, en anglais et en allemand !"
+    }
+  ]
+}

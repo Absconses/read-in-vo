@@ -11,7 +11,7 @@
   "genre": "Conte · Aventure & Amitié",
   "readingTime": "5 min",
   "wordCount": 533,
-  "audioBadge": "Voix espagnole (es-ES)",
+  "audioBadge": "Voix neurale espagnole (Elvira)",
   "cover": "books/la-tortuga-gigante/images/cover-tortuga.jpg",
   "pitch": "Un homme malade part vivre dans la jungle et sauve une tortue géante blessée. Quand il tombe gravement malade à son tour, sa nouvelle amie tente un voyage fou pour le ramener à Buenos Aires…",
   "credits": "D'après Horacio Quiroga, « Cuentos de la selva » (1918), domaine public — version simplifiée pour niveau A2. Illustrations originales CC BY-SA 4.0.",
@@ -159,7 +159,71 @@
             "correct": 1
           }
         ]
-      }
+      },
+      "audio": "books/la-tortuga-gigante/audio/ch1.mp3",
+      "audioStart": 0,
+      "audioEnd": 55.73,
+      "audioDuration": 55.73,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Había una vez un hombre que vivía en Buenos Aires y estaba muy contento, porque era un hombre bueno y trabajador.",
+            "start": 0.0,
+            "end": 7.01
+          },
+          {
+            "text": "Pero un día se enfermó, y los médicos le dijeron que solo podía curarse en el campo.",
+            "start": 7.42,
+            "end": 13.15
+          }
+        ],
+        [
+          {
+            "text": "Él no quería irse, porque tenía hermanos pequeños a quienes daba de comer.",
+            "start": 13.56,
+            "end": 18.55
+          },
+          {
+            "text": "Sin embargo, un amigo suyo, que era director del Zoológico, le propuso una idea excelente.",
+            "start": 18.96,
+            "end": 25.51
+          }
+        ],
+        [
+          {
+            "text": "—Tú eres un buen cazador —le dijo su amigo—.",
+            "start": 25.92,
+            "end": 29.71
+          },
+          {
+            "text": "Si vas a vivir al monte, puedes enviarme pieles de animales y yo te daré dinero para tus hermanos.",
+            "start": 30.12,
+            "end": 36.46
+          },
+          {
+            "text": "Además, el aire puro te va a curar.",
+            "start": 36.86,
+            "end": 40.08
+          }
+        ],
+        [
+          {
+            "text": "El hombre aceptó y se fue a vivir a la selva de Misiones, muy lejos de la ciudad.",
+            "start": 40.49,
+            "end": 45.96
+          },
+          {
+            "text": "Allí construyó una pequeña cabaña, comía frutas del bosque y dormía tranquilo.",
+            "start": 46.37,
+            "end": 52.15
+          },
+          {
+            "text": "En poco tiempo, volvió a estar fuerte y sano.",
+            "start": 52.56,
+            "end": 56.18
+          }
+        ]
+      ]
     },
     {
       "id": "ch2",
@@ -311,7 +375,61 @@
             "hint": "reconnaissante"
           }
         ]
-      }
+      },
+      "audio": "books/la-tortuga-gigante/audio/ch2.mp3",
+      "audioStart": 0,
+      "audioEnd": 47.5,
+      "audioDuration": 47.5,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Una mañana, mientras caminaba cerca de una laguna, el hombre vio a un tigre enorme que quería comerse a una tortuga gigante.",
+            "start": 0.0,
+            "end": 8.21
+          },
+          {
+            "text": "Era una tortuga tan grande como una silla, y tenía la cabeza herida.",
+            "start": 8.62,
+            "end": 13.87
+          }
+        ],
+        [
+          {
+            "text": "El hombre disparó al aire para asustar al tigre, que huyó rápidamente entre los árboles.",
+            "start": 14.28,
+            "end": 20.33
+          },
+          {
+            "text": "Luego se acercó a la pobre tortuga y vio que sangraba mucho.",
+            "start": 20.74,
+            "end": 25.15
+          }
+        ],
+        [
+          {
+            "text": "Con mucha paciencia, la llevó hasta su cabaña.",
+            "start": 25.56,
+            "end": 29.45
+          },
+          {
+            "text": "Le lavó las heridas con agua limpia, le puso vendas suaves y le dio agua fresca y hojas verdes todos los días.",
+            "start": 29.86,
+            "end": 37.25
+          }
+        ],
+        [
+          {
+            "text": "La tortuga se curó despacio.",
+            "start": 37.66,
+            "end": 40.63
+          },
+          {
+            "text": "Como estaba muy agradecida, no quiso volver al bosque y se quedó a vivir con el hombre como una amiga fiel.",
+            "start": 41.04,
+            "end": 47.83
+          }
+        ]
+      ]
     },
     {
       "id": "ch3",
@@ -436,7 +554,81 @@
         "title": "Repère les mots du voyage",
         "prompt": "Clique sur les 4 mots espagnols qui désignent des éléments de la nature ou du paysage.",
         "text": "La tortuga caminó bajo el *sol* y bajo la *lluvia*. Cruzó *ríos* y *colinas* hasta ver la ciudad."
-      }
+      },
+      "audio": "books/la-tortuga-gigante/audio/ch3.mp3",
+      "audioStart": 0,
+      "audioEnd": 62.23,
+      "audioDuration": 62.23,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Un día, el hombre volvió a enfermarse.",
+            "start": 0.0,
+            "end": 3.48
+          },
+          {
+            "text": "Tenía mucha fiebre y casi no podía levantarse de la cama.",
+            "start": 3.89,
+            "end": 8.26
+          },
+          {
+            "text": "En voz baja, repetía siempre lo mismo: «Voy a morir aquí, porque solo en Buenos Aires hay remedios para curarme».",
+            "start": 8.66,
+            "end": 16.58
+          }
+        ],
+        [
+          {
+            "text": "La tortuga escuchó sus palabras y comprendió el peligro.",
+            "start": 16.99,
+            "end": 21.29
+          },
+          {
+            "text": "Decidió llevar a su amigo hasta la ciudad.",
+            "start": 21.7,
+            "end": 24.98
+          },
+          {
+            "text": "Primero le trajo agua y raíces dulces para que tuviera un poco de fuerza.",
+            "start": 25.39,
+            "end": 30.38
+          }
+        ],
+        [
+          {
+            "text": "Después, con mucho cuidado, subió al hombre sobre su caparazón y lo ató suavemente con lianas del bosque para que no se cayera.",
+            "start": 30.79,
+            "end": 38.74
+          },
+          {
+            "text": "Así comenzó un viaje increíble.",
+            "start": 39.14,
+            "end": 42.29
+          }
+        ],
+        [
+          {
+            "text": "La tortuga caminó días enteros y noches enteras, bajo el sol y bajo la lluvia.",
+            "start": 42.7,
+            "end": 48.41
+          },
+          {
+            "text": "Cruzó ríos, colinas y caminos interminables.",
+            "start": 48.82,
+            "end": 52.75
+          },
+          {
+            "text": "Estaba muy cansada, pero nunca se detuvo.",
+            "start": 53.16,
+            "end": 56.95
+          },
+          {
+            "text": "Una noche, por fin, vio a lo lejos las luces brillantes de Buenos Aires.",
+            "start": 57.36,
+            "end": 62.81
+          }
+        ]
+      ]
     },
     {
       "id": "ch4",
@@ -542,7 +734,66 @@
       ],
       "safetyRecap": "À bout de forces dans Buenos Aires, la tortue est aidée par une petite souris qui prévient le directeur du zoo. L'homme est soigné à l'hôpital et guérit. Comme sa maison est trop petite, la tortue reçoit le plus beau jardin du zoo, où son ami vient la voir tous les après-midis.",
       "cultureNote": "Le Zoo de Buenos Aires (aujourd'hui l'Ecoparque) existe vraiment dans le quartier de Palermo ! C'est un clin d'œil que Quiroga faisait aux enfants argentins qui pouvaient imaginer y rencontrer la tortue.",
-      "cliffhanger": "¡Bravo ! Tu as terminé « La tortuga gigante » en VO. Découvre tes cartes-pépites espagnoles !"
+      "cliffhanger": "¡Bravo ! Tu as terminé « La tortuga gigante » en VO. Découvre tes cartes-pépites espagnoles !",
+      "audio": "books/la-tortuga-gigante/audio/ch4.mp3",
+      "audioStart": 0,
+      "audioEnd": 56.38,
+      "audioDuration": 56.38,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "En las calles de Buenos Aires, la tortuga ya no tenía fuerzas.",
+            "start": 0.0,
+            "end": 4.87
+          },
+          {
+            "text": "Entonces apareció un pequeño ratón de ciudad.",
+            "start": 5.28,
+            "end": 8.9
+          },
+          {
+            "text": "Al ver al hombre enfermo sobre la tortuga, corrió enseguida a avisar al director del Zoológico.",
+            "start": 9.31,
+            "end": 15.62
+          }
+        ],
+        [
+          {
+            "text": "El director reconoció inmediatamente a su viejo amigo y lo llevó rápido al hospital.",
+            "start": 16.03,
+            "end": 21.82
+          },
+          {
+            "text": "Gracias a los médicos y a los remedios, el hombre se salvó y recuperó la salud en pocas semanas.",
+            "start": 22.22,
+            "end": 28.85
+          }
+        ],
+        [
+          {
+            "text": "Cuando supo que la tortuga había caminado cientos de kilómetros para salvarle la vida, el hombre se emocionó mucho.",
+            "start": 29.26,
+            "end": 36.48
+          },
+          {
+            "text": "Quiso quedarse con ella en su casa, pero su casa era demasiado pequeña.",
+            "start": 36.89,
+            "end": 42.12
+          }
+        ],
+        [
+          {
+            "text": "Entonces, el director del Zoológico le dio a la tortuga el jardín más bonito del parque.",
+            "start": 42.53,
+            "end": 48.41
+          },
+          {
+            "text": "Allí vive feliz todavía hoy, comiendo lechuga fresca, y su amigo va a visitarla todas las tardes para saludarla.",
+            "start": 48.82,
+            "end": 56.78
+          }
+        ]
+      ]
     }
   ],
   "cards": [

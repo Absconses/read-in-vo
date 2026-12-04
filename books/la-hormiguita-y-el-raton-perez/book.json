@@ -11,7 +11,7 @@
   "genre": "Conte traditionnel · Humour",
   "readingTime": "3 min",
   "wordCount": 208,
-  "audioBadge": "Voix espagnole (es-ES)",
+  "audioBadge": "Voix neurale espagnole (Elvira)",
   "cover": "books/la-hormiguita-y-el-raton-perez/images/cover-hormiguita.jpg",
   "pitch": "En balayant devant sa porte, une petite fourmi trouve une pièce d'or ! Elle achète un ruban rouge et reçoit la visite d'animaux très bruyants… jusqu'au gentil Ratón Pérez.",
   "credits": "D'après le conte traditionnel espagnol recueilli par Fernán Caballero (1859), domaine public — version simplifiée niveau 6e A1. Illustrations originales CC BY-SA 4.0.",
@@ -134,7 +134,59 @@
             "correct": 1
           }
         ]
-      }
+      },
+      "audio": "books/la-hormiguita-y-el-raton-perez/audio/ch1.mp3",
+      "audioStart": 0,
+      "audioEnd": 37.99,
+      "audioDuration": 37.99,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "En un pueblo bonito de España vive una hormiguita muy limpia y trabajadora.",
+            "start": 0.0,
+            "end": 5.4
+          },
+          {
+            "text": "Todas las mañanas barre la puerta de su pequeña casa.",
+            "start": 5.81,
+            "end": 10.03
+          }
+        ],
+        [
+          {
+            "text": "Un día, la hormiguita encuentra una moneda de oro brillante en el suelo.",
+            "start": 10.44,
+            "end": 15.77
+          },
+          {
+            "text": "¡Qué sorpresa!",
+            "start": 16.18,
+            "end": 18.26
+          },
+          {
+            "text": "—¿Qué puedo comprar con esta moneda? —piensa ella.",
+            "start": 18.67,
+            "end": 23.69
+          }
+        ],
+        [
+          {
+            "text": "—Si compro caramelos, se acaban rápido.",
+            "start": 24.1,
+            "end": 27.79
+          },
+          {
+            "text": "¡Mejor compro un lazo rojo muy elegante! —dice la hormiguita.",
+            "start": 28.2,
+            "end": 34.2
+          },
+          {
+            "text": "Va a la tienda, compra el lazo y se lo pone.",
+            "start": 34.61,
+            "end": 38.33
+          }
+        ]
+      ]
     },
     {
       "id": "ch2",
@@ -228,7 +280,89 @@
         "title": "Repère les 3 animaux du conte",
         "prompt": "Clique sur les 3 noms d'animaux en espagnol dans ce résumé.",
         "text": "La pequeña *hormiguita* habla con un *gallo* ruidoso y un *perro* grande en la calle."
-      }
+      },
+      "audio": "books/la-hormiguita-y-el-raton-perez/audio/ch2.mp3",
+      "audioStart": 0,
+      "audioEnd": 51.7,
+      "audioDuration": 51.7,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "La hormiguita se sienta en su ventana.",
+            "start": 0.0,
+            "end": 3.36
+          },
+          {
+            "text": "Primero pasa un gallo grande y orgulloso.",
+            "start": 3.77,
+            "end": 7.32
+          },
+          {
+            "text": "—¡Hola, hormiguita!",
+            "start": 7.73,
+            "end": 10.15
+          },
+          {
+            "text": "¿Quieres ser mi amiga? —pregunta el gallo.",
+            "start": 10.56,
+            "end": 15.07
+          }
+        ],
+        [
+          {
+            "text": "—¿Y cómo cantas por la mañana? —pregunta ella.",
+            "start": 15.48,
+            "end": 20.35
+          },
+          {
+            "text": "—¡Kikirikí, kikirikí! —grita el gallo muy fuerte.",
+            "start": 20.76,
+            "end": 26.02
+          },
+          {
+            "text": "—¡Ay, no!",
+            "start": 26.42,
+            "end": 28.3
+          },
+          {
+            "text": "Haces demasiado ruido.",
+            "start": 28.7,
+            "end": 31.37
+          }
+        ],
+        [
+          {
+            "text": "Después pasa un perro grande.",
+            "start": 31.78,
+            "end": 34.85
+          },
+          {
+            "text": "—¿Quieres ser mi amiga? —pregunta el perro.",
+            "start": 35.26,
+            "end": 39.79
+          },
+          {
+            "text": "—¿Y cómo hablas?",
+            "start": 40.2,
+            "end": 42.38
+          },
+          {
+            "text": "—¡Guau, guau, guau! —ladra muy fuerte.",
+            "start": 42.79,
+            "end": 47.59
+          },
+          {
+            "text": "—¡Ay, no!",
+            "start": 48.0,
+            "end": 49.87
+          },
+          {
+            "text": "Me das miedo.",
+            "start": 50.28,
+            "end": 52.39
+          }
+        ]
+      ]
     },
     {
       "id": "ch3",
@@ -310,7 +444,59 @@
       ],
       "safetyRecap": "Enfin arrive une petite souris grise très gentille : le Ratón Pérez. Sa voix est toute douce (« Chii, chii ! »). La petite fourmi accepte avec joie, et depuis ce jour ils prennent le thé ensemble et vivent heureux !",
       "cultureNote": "À Madrid, il existe même un vrai musée dédié au Ratón Pérez (la Casita-Museo de Ratón Pérez), à deux pas de la Puerta del Sol !",
-      "cliffhanger": "¡Enhorabuena! Tu as terminé ce grand classique espagnol en VO !"
+      "cliffhanger": "¡Enhorabuena! Tu as terminé ce grand classique espagnol en VO !",
+      "audio": "books/la-hormiguita-y-el-raton-perez/audio/ch3.mp3",
+      "audioStart": 0,
+      "audioEnd": 38.21,
+      "audioDuration": 38.21,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Al final llega un pequeño ratón gris muy simpático.",
+            "start": 0.0,
+            "end": 4.22
+          },
+          {
+            "text": "—Buenas tardes, hormiguita.",
+            "start": 4.63,
+            "end": 7.61
+          },
+          {
+            "text": "Me llamo ratón Pérez.",
+            "start": 8.02,
+            "end": 10.66
+          },
+          {
+            "text": "¿Quieres ser mi amiga?",
+            "start": 11.06,
+            "end": 13.49
+          }
+        ],
+        [
+          {
+            "text": "—¿Y cómo hablas tú? —pregunta la hormiguita.",
+            "start": 13.9,
+            "end": 18.7
+          },
+          {
+            "text": "—¡Chii, chii! —responde el ratón con una voz muy dulce y suave.",
+            "start": 19.1,
+            "end": 25.49
+          }
+        ],
+        [
+          {
+            "text": "—¡Sí, contigo sí! —dice la hormiguita muy contenta.",
+            "start": 25.9,
+            "end": 31.37
+          },
+          {
+            "text": "Desde ese día, la hormiguita y el ratón Pérez toman el té juntos y viven felices en el pueblo.",
+            "start": 31.78,
+            "end": 38.54
+          }
+        ]
+      ]
     }
   ],
   "cards": [

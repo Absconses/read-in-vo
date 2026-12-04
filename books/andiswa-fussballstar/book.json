@@ -1,0 +1,413 @@
+{
+  "id": "andiswa-fussballstar",
+  "lang": "de",
+  "langLabel": "Allemand",
+  "ttsLang": "de-DE",
+  "title": "Andiswa Fußballstar",
+  "author": "Bongiwe Madlala (trad. Global Storybooks)",
+  "year": 2015,
+  "levelTag": "6e / 5e · A1 Débutant",
+  "levelGroup": "a1",
+  "genre": "Histoire moderne · Sport & Égalité",
+  "readingTime": "3 min",
+  "wordCount": 171,
+  "audioBadge": "Voix humaine · Jula Eberth (CC BY-NC)",
+  "cover": "books/andiswa-fussballstar/images/cover.jpg",
+  "pitch": "Andiswa rêve de jouer au football dans l'équipe de son école, mais l'entraîneur dit que c'est réservé aux garçons. Le jour du grand match, tout va basculer…",
+  "credits": "Histoire originale : African Storybook (Andiswa Soccer Star), version allemande : Global Storybooks. Voix humaine : Jula Eberth (UBC Studios). Licence Creative Commons CC BY-NC 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "Nur für Jungen?",
+      "image": "books/andiswa-fussballstar/images/ch1.jpg",
+      "audio": "books/andiswa-fussballstar/audio/ch1.mp3",
+      "audioStart": 0,
+      "audioEnd": 27.59,
+      "audioDuration": 27.59,
+      "paragraphs": [
+        "Andiswa schaute den Jungen beim Fußballspielen zu. Sie wünschte, sie könnte auch in der Mannschaft sein. Sie fragte den Trainer, ob sie mit ihnen trainieren kann.",
+        "Der Trainer stemmte die Hände in die Hüften. „An dieser Schule dürfen nur Jungen Fußball spielen“, sagte er.",
+        "Die Jungen sagten, sie solle Netzball spielen. Sie sagten, Netzball sei für Mädchen und Fußball für Jungs."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Andiswa schaute den Jungen beim Fußballspielen zu. Sie wünschte, sie könnte auch in der Mannschaft sein. Sie fragte den Trainer, ob sie mit ihnen trainieren kann.",
+            "start": 0.0,
+            "end": 11.18
+          }
+        ],
+        [
+          {
+            "text": "Der Trainer stemmte die Hände in die Hüften. „An dieser Schule dürfen nur Jungen Fußball spielen“, sagte er.",
+            "start": 11.68,
+            "end": 19.07
+          }
+        ],
+        [
+          {
+            "text": "Die Jungen sagten, sie solle Netzball spielen. Sie sagten, Netzball sei für Mädchen und Fußball für Jungs.",
+            "start": 19.57,
+            "end": 27.74
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "schaute",
+          "sah zu",
+          "regardait"
+        ],
+        [
+          "Fußballspielen",
+          "Sport mit einem Ball",
+          "jouer au football"
+        ],
+        [
+          "wünschte",
+          "wollte sehr gern",
+          "souhaitait"
+        ],
+        [
+          "Mannschaft",
+          "Team, Gruppe von Spielern",
+          "équipe"
+        ],
+        [
+          "Trainer",
+          "Lehrer für Sport",
+          "entraîneur"
+        ],
+        [
+          "Hände",
+          "Teile an den Armen",
+          "mains"
+        ],
+        [
+          "Hüften",
+          "Seiten des Körpers",
+          "hanches"
+        ],
+        [
+          "Schule",
+          "Ort zum Lernen",
+          "école"
+        ],
+        [
+          "dürfen",
+          "haben die Erlaubnis",
+          "ont le droit de"
+        ],
+        [
+          "Mädchen",
+          "junge Frau, Schülerin",
+          "filles"
+        ]
+      ],
+      "safetyRecap": "Andiswa regarde les garçons jouer au football et demande à l'entraîneur si elle peut s'entraîner avec eux. Mais il refuse : à cette école, seuls les garçons ont le droit de jouer au foot, les filles doivent jouer au netball.",
+      "cultureNote": "Le football féminin (Frauenfußball) est aujourd'hui très populaire en Allemagne : l'équipe nationale allemande a gagné deux Coupes du monde et huit Championnats d'Europe !",
+      "cliffhanger": "Le lendemain, c'est le grand match… et l'entraîneur a un gros problème !",
+      "challenge": {
+        "type": "quiz",
+        "title": "Mini-quiz — Le rêve d'Andiswa",
+        "questions": [
+          {
+            "q": "Quel sport Andiswa veut-elle pratiquer ?",
+            "options": [
+              "Le football",
+              "Le tennis",
+              "La natation"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Que répond l'entraîneur (der Trainer) ?",
+            "options": [
+              "Oui, viens tout de suite !",
+              "Seuls les garçons ont le droit de jouer au foot",
+              "Il n'y a plus de ballon"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "Que signifie « die Mannschaft » ?",
+            "options": [
+              "Le stade",
+              "L'équipe",
+              "L'arbitre"
+            ],
+            "correct": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "Das große Spiel",
+      "image": "books/andiswa-fussballstar/images/ch2.jpg",
+      "audio": "books/andiswa-fussballstar/audio/ch2.mp3",
+      "audioStart": 0,
+      "audioEnd": 26.25,
+      "audioDuration": 26.25,
+      "paragraphs": [
+        "Am nächsten Tag gab es ein großes Fußballspiel. Der Trainer machte sich Sorgen, weil sein bester Spieler krank war und nicht spielen konnte.",
+        "Andiswa lief zum Trainer und flehte ihn an, sie spielen zu lassen. Der Trainer wusste nicht, was er tun sollte. Dann beschloss er, Andiswa in die Mannschaft aufzunehmen.",
+        "Das Spiel war hart. Zur Halbzeit hatte noch niemand ein Tor geschossen."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Am nächsten Tag gab es ein großes Fußballspiel. Der Trainer machte sich Sorgen, weil sein bester Spieler krank war und nicht spielen konnte.",
+            "start": 0.0,
+            "end": 9.27
+          }
+        ],
+        [
+          {
+            "text": "Andiswa lief zum Trainer und flehte ihn an, sie spielen zu lassen. Der Trainer wusste nicht, was er tun sollte. Dann beschloss er, Andiswa in die Mannschaft aufzunehmen.",
+            "start": 9.77,
+            "end": 20.61
+          }
+        ],
+        [
+          {
+            "text": "Das Spiel war hart. Zur Halbzeit hatte noch niemand ein Tor geschossen.",
+            "start": 21.11,
+            "end": 26.41
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "Am nächsten Tag",
+          "einen Tag später",
+          "le lendemain"
+        ],
+        [
+          "Fußballspiel",
+          "Match mit zwei Teams",
+          "match de football"
+        ],
+        [
+          "machte sich Sorgen",
+          "war nervös und besorgt",
+          "s'inquiétait"
+        ],
+        [
+          "bester Spieler",
+          "der stärkste Sportler",
+          "meilleur joueur"
+        ],
+        [
+          "krank",
+          "nicht gesund",
+          "malade"
+        ],
+        [
+          "flehte ihn an",
+          "bat ihn sehr stark",
+          "l'a supplié"
+        ],
+        [
+          "beschloss",
+          "entschied sich",
+          "a décidé"
+        ],
+        [
+          "hart",
+          "schwer und intensiv",
+          "difficile / serré"
+        ],
+        [
+          "Halbzeit",
+          "Mitte des Spiels",
+          "mi-temps"
+        ],
+        [
+          "Tor",
+          "Punkt beim Fußball",
+          "but"
+        ]
+      ],
+      "safetyRecap": "Le lendemain, jour du grand match, le meilleur joueur est malade ! Andiswa supplie l'entraîneur de la laisser jouer. Il finit par accepter. Le match est très serré : 0-0 à la mi-temps.",
+      "cultureNote": "En allemand, « das Tor » signifie à la fois la grande porte et le but au football ! « Ein Tor schießen » = marquer un but.",
+      "cliffhanger": "Deuxième mi-temps… Un coéquipier fait une passe à Andiswa !",
+      "challenge": {
+        "type": "fill",
+        "title": "Complète le début du match",
+        "prompt": "Clique sur un mot de la banque, puis sur le blanc correspondant.",
+        "words": [
+          "krank",
+          "Mannschaft",
+          "Halbzeit",
+          "Tor"
+        ],
+        "items": [
+          {
+            "before": "Sein bester Spieler war ",
+            "after": ".",
+            "answer": "krank",
+            "hint": "malade"
+          },
+          {
+            "before": "Er nahm Andiswa in die ",
+            "after": " auf.",
+            "answer": "Mannschaft",
+            "hint": "équipe"
+          },
+          {
+            "before": "Zur ",
+            "after": " stand es noch 0:0.",
+            "answer": "Halbzeit",
+            "hint": "mi-temps"
+          },
+          {
+            "before": "Niemand hatte ein ",
+            "after": " geschossen.",
+            "answer": "Tor",
+            "hint": "but"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "Tor für Andiswa!",
+      "image": "books/andiswa-fussballstar/images/ch3.jpg",
+      "audio": "books/andiswa-fussballstar/audio/ch3.mp3",
+      "audioStart": 0,
+      "audioEnd": 19.36,
+      "audioDuration": 19.36,
+      "paragraphs": [
+        "Während der zweiten Halbzeit spielte einer der Jungen Andiswa den Ball zu. Sie bewegte sich sehr schnell auf das Tor zu. Sie schoss den Ball mit großer Wucht und erzielte ein Tor.",
+        "Die Zuschauer jubelten begeistert. Seit diesem Tag dürfen Mädchen an der Schule auch Fußball spielen."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Während der zweiten Halbzeit spielte einer der Jungen Andiswa den Ball zu. Sie bewegte sich sehr schnell auf das Tor zu. Sie schoss den Ball mit großer Wucht und erzielte ein Tor.",
+            "start": 0.0,
+            "end": 11.86
+          }
+        ],
+        [
+          {
+            "text": "Die Zuschauer jubelten begeistert. Seit diesem Tag dürfen Mädchen an der Schule auch Fußball spielen.",
+            "start": 12.36,
+            "end": 19.44
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "Während",
+          "in der Zeit von",
+          "pendant"
+        ],
+        [
+          "spielte",
+          "gab den Ball weiter",
+          "a passé"
+        ],
+        [
+          "bewegte sich",
+          "lief vorwärts",
+          "s'est déplacée / a foncé"
+        ],
+        [
+          "sehr schnell",
+          "mit hohem Tempo",
+          "très vite"
+        ],
+        [
+          "schoss",
+          "trat kräftig gegen den Ball",
+          "a frappé / tiré"
+        ],
+        [
+          "großer Wucht",
+          "viel Kraft",
+          "grande puissance"
+        ],
+        [
+          "erzielte ein Tor",
+          "machte ein Tor",
+          "a marqué un but"
+        ],
+        [
+          "Zuschauer",
+          "Leute, die zusehen",
+          "spectateurs"
+        ],
+        [
+          "jubelten begeistert",
+          "freuten sich sehr laut",
+          "ont acclamé avec enthousiasme"
+        ],
+        [
+          "Seit diesem Tag",
+          "ab diesem Moment",
+          "depuis ce jour"
+        ]
+      ],
+      "safetyRecap": "En deuxième mi-temps, Andiswa reçoit le ballon, fonce vers le but et marque d'une frappe puissante ! Les spectateurs explosent de joie. Depuis ce jour, les filles aussi ont le droit de jouer au football à l'école.",
+      "cultureNote": "Bravo ! Tu viens d'écouter une vraie voix native allemande enregistrée en studio à l'Université de Colombie-Britannique (Global Storybooks).",
+      "cliffhanger": "Super! Tu as terminé « Andiswa Fußballstar » en VO allemande !"
+    }
+  ],
+  "cards": [
+    {
+      "word": "die Mannschaft",
+      "quote": "« sie könnte auch in der Mannschaft sein »",
+      "syn": "= das Team",
+      "fr": "l'équipe"
+    },
+    {
+      "word": "dürfen",
+      "quote": "« dürfen Mädchen auch Fußball spielen »",
+      "syn": "= die Erlaubnis haben",
+      "fr": "avoir le droit de"
+    },
+    {
+      "word": "machte sich Sorgen",
+      "quote": "« Der Trainer machte sich Sorgen »",
+      "syn": "= war besorgt",
+      "fr": "s'inquiétait"
+    },
+    {
+      "word": "Halbzeit",
+      "quote": "« Zur Halbzeit hatte noch niemand ein Tor geschossen. »",
+      "syn": "= Mitte des Spiels",
+      "fr": "mi-temps"
+    },
+    {
+      "word": "erzielte ein Tor",
+      "quote": "« Sie schoss den Ball und erzielte ein Tor. »",
+      "syn": "= machte ein Tor",
+      "fr": "a marqué un but"
+    },
+    {
+      "word": "Zuschauer",
+      "quote": "« Die Zuschauer jubelten begeistert. »",
+      "syn": "= Publikum",
+      "fr": "spectateurs"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "Andiswa Soccer Star",
+      "author": "Global Storybooks (Anglais A1)",
+      "level": "A1",
+      "why": "La même histoire en anglais dans Read in VO : génial pour comparer l'allemand et l'anglais !"
+    },
+    {
+      "title": "Die Bremer Stadtmusikanten",
+      "author": "Brüder Grimm (A2 Facile)",
+      "level": "A2",
+      "why": "Déjà dans Read in VO avec une vraie voix humaine LibriVox."
+    }
+  ]
+}

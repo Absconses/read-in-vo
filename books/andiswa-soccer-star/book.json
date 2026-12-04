@@ -1,0 +1,388 @@
+{
+  "id": "andiswa-soccer-star",
+  "lang": "en",
+  "langLabel": "Anglais",
+  "ttsLang": "en-GB",
+  "title": "Andiswa Soccer Star",
+  "author": "Bongiwe Madlala (African Storybook)",
+  "year": 2015,
+  "levelTag": "6e / 5e · A1 Débutant",
+  "levelGroup": "a1",
+  "genre": "Histoire moderne · Sport & Égalité",
+  "readingTime": "3 min",
+  "wordCount": 184,
+  "audioBadge": "Voix humaine · Darshan Soni (CC BY-NC)",
+  "cover": "books/andiswa-soccer-star/images/cover.jpg",
+  "pitch": "Andiswa rêve de jouer au foot dans l'équipe de son école, mais l'entraîneur réserve le terrain aux garçons. Le jour du grand match, sa chance arrive enfin…",
+  "credits": "Texte & illustrations : African Storybook / Global Storybooks. Voix humaine : Darshan Soni (UBC Studios). Licence Creative Commons CC BY-NC 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "Only for Boys?",
+      "image": "books/andiswa-soccer-star/images/ch1.jpg",
+      "audio": "books/andiswa-soccer-star/audio/ch1.mp3",
+      "audioStart": 0,
+      "audioEnd": 33.85,
+      "audioDuration": 33.85,
+      "paragraphs": [
+        "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
+        "The coach put his hands on his hips. “At this school, only boys are allowed to play soccer,” he said.",
+        "The boys told her to go play netball. They said that netball is for girls and soccer is for boys. Andiswa was upset."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Andiswa watched the boys play soccer. She wished that she could join them. She asked the coach if she can practise with them.",
+            "start": 0.0,
+            "end": 11.18
+          }
+        ],
+        [
+          {
+            "text": "The coach put his hands on his hips. “At this school, only boys are allowed to play soccer,” he said.",
+            "start": 11.68,
+            "end": 21.28
+          }
+        ],
+        [
+          {
+            "text": "The boys told her to go play netball. They said that netball is for girls and soccer is for boys. Andiswa was upset.",
+            "start": 21.78,
+            "end": 34.04
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "watched",
+          "looked at",
+          "regardait"
+        ],
+        [
+          "wished",
+          "really wanted",
+          "souhaitait"
+        ],
+        [
+          "join",
+          "become part of",
+          "rejoindre"
+        ],
+        [
+          "coach",
+          "sports teacher",
+          "entraîneur"
+        ],
+        [
+          "practise",
+          "train for a sport",
+          "s'entraîner"
+        ],
+        [
+          "hips",
+          "sides of the body",
+          "hanches"
+        ],
+        [
+          "allowed",
+          "given permission",
+          "autorisés"
+        ],
+        [
+          "upset",
+          "sad and angry",
+          "contrariée / triste"
+        ]
+      ],
+      "safetyRecap": "Andiswa regarde les garçons jouer au football et demande à l'entraîneur si elle peut s'entraîner avec eux. Il refuse : à son école, seuls les garçons ont le droit de jouer au foot. Andiswa est très déçue.",
+      "cultureNote": "En anglais américain, canadien et sud-africain, le football s'appelle « soccer » (alors qu'au Royaume-Uni on dit « football »).",
+      "cliffhanger": "Le lendemain, c'est le grand match de l'école… et le meilleur joueur tombe malade !",
+      "challenge": {
+        "type": "quiz",
+        "title": "Mini-quiz — Andiswa's Dream",
+        "questions": [
+          {
+            "q": "What did Andiswa ask the coach?",
+            "options": [
+              "If she could practise soccer with the boys",
+              "If she could be the referee",
+              "If she could play basketball"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "How did Andiswa feel when the boys said no?",
+            "options": [
+              "Happy",
+              "Upset",
+              "Sleepy"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "What does « allowed » mean?",
+            "options": [
+              "Autorisé",
+              "Fatigué",
+              "Rapide"
+            ],
+            "correct": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "The Big Match",
+      "image": "books/andiswa-soccer-star/images/ch2.jpg",
+      "audio": "books/andiswa-soccer-star/audio/ch2.mp3",
+      "audioStart": 0,
+      "audioEnd": 34.98,
+      "audioDuration": 34.98,
+      "paragraphs": [
+        "The next day, the school had a big soccer match. The coach was worried because his best player was sick and could not play.",
+        "Andiswa ran to the coach and begged him to let her to play. The coach was not sure what to do. Then he decided that Andiswa could join the team.",
+        "The game was tough. Nobody had scored a goal by half time."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "The next day, the school had a big soccer match. The coach was worried because his best player was sick and could not play.",
+            "start": 0.0,
+            "end": 11.28
+          }
+        ],
+        [
+          {
+            "text": "Andiswa ran to the coach and begged him to let her to play. The coach was not sure what to do. Then he decided that Andiswa could join the team.",
+            "start": 11.78,
+            "end": 27.59
+          }
+        ],
+        [
+          {
+            "text": "The game was tough. Nobody had scored a goal by half time.",
+            "start": 28.09,
+            "end": 35.14
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "worried",
+          "anxious, nervous",
+          "inquiet"
+        ],
+        [
+          "sick",
+          "ill, not well",
+          "malade"
+        ],
+        [
+          "begged",
+          "asked very strongly",
+          "a supplié"
+        ],
+        [
+          "not sure",
+          "uncertain",
+          "pas sûr"
+        ],
+        [
+          "decided",
+          "made a choice",
+          "a décidé"
+        ],
+        [
+          "team",
+          "group of players",
+          "équipe"
+        ],
+        [
+          "tough",
+          "very hard",
+          "difficile / serré"
+        ],
+        [
+          "scored a goal",
+          "put the ball in the net",
+          "marqué un but"
+        ],
+        [
+          "half time",
+          "middle break of the match",
+          "mi-temps"
+        ]
+      ],
+      "safetyRecap": "Le lendemain, le meilleur joueur est malade et l'entraîneur est inquiet. Andiswa le supplie de la laisser jouer et il accepte de la prendre dans l'équipe. Le match est très serré : personne n'a marqué à la mi-temps.",
+      "cultureNote": "Tu peux aussi lire exactement cette même histoire en allemand dans Read in VO (« Andiswa Fußballstar ») pour comparer les deux langues !",
+      "cliffhanger": "Coup d'envoi de la deuxième mi-temps… Andiswa reçoit enfin le ballon !",
+      "challenge": {
+        "type": "fill",
+        "title": "Complète la scène du match",
+        "prompt": "Clique sur un mot de la banque, puis sur le blanc correspondant.",
+        "words": [
+          "worried",
+          "sick",
+          "team",
+          "tough"
+        ],
+        "items": [
+          {
+            "before": "The coach was ",
+            "after": " before the match.",
+            "answer": "worried",
+            "hint": "inquiet"
+          },
+          {
+            "before": "His best player was ",
+            "after": " and could not play.",
+            "answer": "sick",
+            "hint": "malade"
+          },
+          {
+            "before": "Andiswa could join the ",
+            "after": ".",
+            "answer": "team",
+            "hint": "équipe"
+          },
+          {
+            "before": "The game was ",
+            "after": "!",
+            "answer": "tough",
+            "hint": "difficile"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "Goal!",
+      "image": "books/andiswa-soccer-star/images/ch3.jpg",
+      "audio": "books/andiswa-soccer-star/audio/ch3.mp3",
+      "audioStart": 0,
+      "audioEnd": 25.99,
+      "audioDuration": 25.99,
+      "paragraphs": [
+        "During the second half of the match one of the boys passed the ball to Andiswa. She moved very fast towards the goal post. She kicked the ball hard and scored a goal.",
+        "The crowd went wild with joy. Since that day, girls were also allowed to play soccer at the school."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "During the second half of the match one of the boys passed the ball to Andiswa. She moved very fast towards the goal post. She kicked the ball hard and scored a goal.",
+            "start": 0.0,
+            "end": 15.12
+          }
+        ],
+        [
+          {
+            "text": "The crowd went wild with joy. Since that day, girls were also allowed to play soccer at the school.",
+            "start": 15.62,
+            "end": 26.08
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "During",
+          "in the middle of",
+          "pendant"
+        ],
+        [
+          "passed",
+          "kicked to a teammate",
+          "a passé"
+        ],
+        [
+          "towards",
+          "in the direction of",
+          "vers"
+        ],
+        [
+          "goal post",
+          "the frame of the goal",
+          "poteau / cage de but"
+        ],
+        [
+          "kicked",
+          "hit with the foot",
+          "a frappé du pied"
+        ],
+        [
+          "crowd",
+          "all the people watching",
+          "foule / public"
+        ],
+        [
+          "went wild with joy",
+          "cheered very happily",
+          "a explosé de joie"
+        ],
+        [
+          "Since that day",
+          "from that day on",
+          "depuis ce jour"
+        ]
+      ],
+      "safetyRecap": "En deuxième mi-temps, un garçon passe le ballon à Andiswa. Elle file vers le but, frappe fort et marque ! Le public explose de joie. Depuis ce jour, les filles aussi ont le droit de jouer au foot à l'école.",
+      "cultureNote": "« The crowd went wild with joy » est une vraie expression anglaise très utilisée dans les commentaires sportifs !",
+      "cliffhanger": "Well done! Tu as lu « Andiswa Soccer Star » avec une vraie voix humaine !"
+    }
+  ],
+  "cards": [
+    {
+      "word": "allowed",
+      "quote": "« only boys are allowed to play soccer »",
+      "syn": "= given permission",
+      "fr": "autorisés"
+    },
+    {
+      "word": "upset",
+      "quote": "« Andiswa was upset. »",
+      "syn": "= sad and disappointed",
+      "fr": "contrariée / triste"
+    },
+    {
+      "word": "worried",
+      "quote": "« The coach was worried »",
+      "syn": "= anxious",
+      "fr": "inquiet"
+    },
+    {
+      "word": "tough",
+      "quote": "« The game was tough. »",
+      "syn": "= very hard",
+      "fr": "difficile / serré"
+    },
+    {
+      "word": "kicked",
+      "quote": "« She kicked the ball hard »",
+      "syn": "= hit with her foot",
+      "fr": "a frappé du pied"
+    },
+    {
+      "word": "crowd",
+      "quote": "« The crowd went wild with joy. »",
+      "syn": "= people watching",
+      "fr": "foule / public"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "A Piece of Red Calico",
+      "author": "Frank Stockton (VOA Special English)",
+      "level": "A2",
+      "why": "Déjà dans Read in VO : une comédie très drôle avec vraie voix humaine lente VOA !"
+    },
+    {
+      "title": "Andiswa Fußballstar",
+      "author": "Global Storybooks (Allemand A1)",
+      "level": "A1",
+      "why": "La version allemande de cette même histoire dans Read in VO."
+    }
+  ]
+}

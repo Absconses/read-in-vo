@@ -11,7 +11,7 @@
   "genre": "Conte classique · Grimm",
   "readingTime": "3 min",
   "wordCount": 190,
-  "audioBadge": "Voix allemande (de-DE)",
+  "audioBadge": "Voix neurale allemande (Katja)",
   "cover": "books/rotkaeppchen/images/cover-rotkaeppchen.jpg",
   "pitch": "Le célèbre Petit Chaperon rouge des Frères Grimm en allemand tout simple au présent : idéal en 6e pour comprendre 100 % de l'histoire dès la première lecture !",
   "credits": "D'après Jacob & Wilhelm Grimm, « Kinder- und Hausmärchen » (1812), domaine public — version simplifiée niveau 6e A1. Illustrations originales CC BY-SA 4.0.",
@@ -139,7 +139,59 @@
             "correct": 1
           }
         ]
-      }
+      },
+      "audio": "books/rotkaeppchen/audio/ch1.mp3",
+      "audioStart": 0,
+      "audioEnd": 37.97,
+      "audioDuration": 37.97,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Es war einmal ein kleines Mädchen.",
+            "start": 0.0,
+            "end": 3.67
+          },
+          {
+            "text": "Alle nennen es Rotkäppchen, denn es trägt immer eine rote Mütze.",
+            "start": 4.08,
+            "end": 9.62
+          }
+        ],
+        [
+          {
+            "text": "Eines Morgens sagt die Mutter: —Rotkäppchen, die Großmutter ist krank.",
+            "start": 10.03,
+            "end": 16.34
+          },
+          {
+            "text": "Bring ihr bitte diesen Korb mit Kuchen und Saft!",
+            "start": 16.75,
+            "end": 21.48
+          }
+        ],
+        [
+          {
+            "text": "—Ja, Mama! —antwortet Rotkäppchen.",
+            "start": 21.89,
+            "end": 26.95
+          },
+          {
+            "text": "Die Mutter sagt noch: —Bleib bitte immer auf dem Weg im Wald!",
+            "start": 27.36,
+            "end": 32.78
+          },
+          {
+            "text": "—Keine Sorge, Mama!",
+            "start": 33.19,
+            "end": 36.02
+          },
+          {
+            "text": "Tschüss!",
+            "start": 36.43,
+            "end": 38.3
+          }
+        ]
+      ]
     },
     {
       "id": "ch2",
@@ -237,7 +289,59 @@
         "title": "Repère les 3 parties du corps (avant le chapitre 3 !)",
         "prompt": "Clique sur les 3 mots qui désignent le loup, la forêt et la maison.",
         "text": "Der böse *Wolf* läuft sehr schnell durch den *Wald* bis zum *Haus* der Großmutter."
-      }
+      },
+      "audio": "books/rotkaeppchen/audio/ch2.mp3",
+      "audioStart": 0,
+      "audioEnd": 39.65,
+      "audioDuration": 39.65,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Im Wald trifft Rotkäppchen den bösen Wolf.",
+            "start": 0.0,
+            "end": 3.98
+          },
+          {
+            "text": "—Guten Tag, Rotkäppchen!",
+            "start": 4.39,
+            "end": 7.66
+          },
+          {
+            "text": "Wohin gehst du? —fragt der Wolf freundlich.",
+            "start": 8.06,
+            "end": 13.08
+          }
+        ],
+        [
+          {
+            "text": "—Ich gehe zu meiner Großmutter.",
+            "start": 13.49,
+            "end": 16.56
+          },
+          {
+            "text": "Sie wohnt in dem kleinen Haus unter den drei großen Bäumen —sagt Rotkäppchen.",
+            "start": 16.97,
+            "end": 23.3
+          }
+        ],
+        [
+          {
+            "text": "—Schau mal, wie schön die Blumen hier sind! —sagt der Wolf.",
+            "start": 23.71,
+            "end": 30.22
+          },
+          {
+            "text": "Rotkäppchen pflückt viele bunte Blumen.",
+            "start": 30.62,
+            "end": 34.46
+          },
+          {
+            "text": "In dieser Zeit läuft der Wolf schnell zum Haus der Großmutter.",
+            "start": 34.87,
+            "end": 39.98
+          }
+        ]
+      ]
     },
     {
       "id": "ch3",
@@ -335,7 +439,64 @@
       ],
       "safetyRecap": "Rotkäppchen s'étonne des grandes oreilles, des grands yeux et de la grande bouche de « Mamie ». Juste à ce moment, un chasseur ouvre la porte et fait fuir le loup ! Tout le monde est sauvé et partage le délicieux gâteau.",
       "cultureNote": "Grâce à ce dialogue célèbre, tu connais déjà 3 mots essentiels du visage en allemand : die Ohren (les oreilles), die Augen (les yeux) et der Mund (la bouche) !",
-      "cliffhanger": "Bravo! Tu as terminé « Rotkäppchen » en allemand !"
+      "cliffhanger": "Bravo! Tu as terminé « Rotkäppchen » en allemand !",
+      "audio": "books/rotkaeppchen/audio/ch3.mp3",
+      "audioStart": 0,
+      "audioEnd": 40.8,
+      "audioDuration": 40.8,
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Rotkäppchen kommt ins Haus und sieht den Wolf im Bett.",
+            "start": 0.0,
+            "end": 4.66
+          },
+          {
+            "text": "—Oma, warum hast du so große Ohren?",
+            "start": 5.06,
+            "end": 9.12
+          },
+          {
+            "text": "—Damit ich dich besser hören kann!",
+            "start": 9.53,
+            "end": 12.72
+          }
+        ],
+        [
+          {
+            "text": "—Oma, warum hast du so große Augen?",
+            "start": 13.13,
+            "end": 17.21
+          },
+          {
+            "text": "—Damit ich dich besser sehen kann!",
+            "start": 17.62,
+            "end": 20.66
+          },
+          {
+            "text": "—Und warum hast du so einen großen Mund?",
+            "start": 21.07,
+            "end": 24.89
+          }
+        ],
+        [
+          {
+            "text": "Gerade in diesem Moment öffnet ein Jäger die Tür.",
+            "start": 25.3,
+            "end": 30.26
+          },
+          {
+            "text": "Er verjagt den Wolf aus dem Haus!",
+            "start": 30.67,
+            "end": 34.13
+          },
+          {
+            "text": "Rotkäppchen und die Großmutter sind gerettet und essen zusammen den leckeren Kuchen.",
+            "start": 34.54,
+            "end": 41.21
+          }
+        ]
+      ]
     }
   ],
   "cards": [
