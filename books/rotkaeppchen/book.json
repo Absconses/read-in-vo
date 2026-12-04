@@ -1,0 +1,486 @@
+{
+  "id": "rotkaeppchen",
+  "lang": "de",
+  "langLabel": "Allemand",
+  "ttsLang": "de-DE",
+  "title": "Rotkäppchen",
+  "author": "Brüder Grimm",
+  "year": 1857,
+  "levelTag": "4e / 3e · A2 Facile",
+  "levelGroup": "a2",
+  "genre": "Conte · Classique de Grimm",
+  "readingTime": "8 min",
+  "wordCount": 1005,
+  "audioBadge": "Voix humaine · LibriVox (CC0)",
+  "cover": "books/rotkaeppchen/images/cover.jpg",
+  "pitch": "Le célèbre Petit Chaperon rouge dans le vrai texte des Frères Grimm, lu par une vraie voix humaine allemande : idéal pour progresser grâce à une histoire que tout le monde connaît !",
+  "credits": "Texte : Jacob & Wilhelm Grimm (1857), domaine public (Wikisource, orthographe modernisée). Audio : lecture humaine LibriVox (CC0). Illustrations originales CC BY-SA 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "Der Weg durch den Wald",
+      "image": "books/rotkaeppchen/images/ch1.jpg",
+      "audio": "books/rotkaeppchen/audio/full.mp3",
+      "audioStart": 12.14,
+      "audioEnd": 193.86,
+      "audioDuration": 181.72,
+      "paragraphs": [
+        "Es war einmal eine kleine süße Dirne, die hatte jedermann lieb, der sie nur ansah, am allerliebsten aber ihre Großmutter, die wusste gar nicht was sie alles dem Kinde geben sollte. Einmal schenkte sie ihm ein Käppchen von rotem Sammet, und weil ihm das so wohl stand, und es nichts anders mehr tragen wollte, hieß es nur das Rotkäppchen. Eines Tages sprach seine Mutter zu ihm „komm, Rotkäppchen, da hast du ein Stück Kuchen und eine Flasche Wein, bring das der Großmutter hinaus; sie ist krank und schwach und wird sich daran laben. Mach dich auf bevor es heiß wird, und wenn du hinaus kommst, so geh hübsch sittsam und lauf nicht vom Weg ab, sonst fällst du und zerbrichst das Glas und die Großmutter hat nichts. Und wenn du in ihre Stube kommst, so vergiß nicht guten Morgen zu sagen und guck nicht erst in alle Ecken herum.“",
+        "„Ich will schon alles gut machen“ sagte Rotkäppchen zur Mutter, und gab ihr die Hand darauf. Die Großmutter aber wohnte draußen im Wald, eine halbe Stunde vom Dorf. Wie nun Rotkäppchen in den Wald kam, begegnete ihm der Wolf. Rotkäppchen aber wusste nicht was das für ein böses Tier war und fürchtete sich nicht vor ihm. „Guten Tag, Rotkäppchen,“ sprach er. „Schönen Dank, Wolf.“ „Wo hinaus so früh, Rotkäppchen?“ „Zur Großmutter.“ „Was trägst du unter der Schürze?“ „Kuchen und Wein: gestern haben wir gebacken, da soll sich die kranke und schwache Großmutter etwas zu gut tun, und sich damit stärken.“ [141] „Rotkäppchen, wo wohnt deine Großmutter?“ „Noch eine gute Viertelstunde weiter im Wald, unter den drei großen Eichbäumen, da steht ihr Haus, unten sind die Nußhecken, das wirst du ja wissen“ sagte Rotkäppchen. Der Wolf dachte bei sich „das junge zarte Ding, das ist ein fetter Bissen, der wird noch besser schmecken als die Alte: du musst es listig anfangen, damit du beide erschnappst.“ Da ging er ein Weilchen neben Rotkäppchen her, dann sprach er „Rotkäppchen, sieh einmal die schönen Blumen, die rings umher stehen, warum guckst du dich nicht um? ich glaube du hörst gar nicht, wie die Vöglein so lieblich singen? du gehst ja für dich hin als wenn du zur Schule gingst, und ist so lustig haußen in dem Wald.“"
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Es war einmal eine kleine süße Dirne, die hatte jedermann lieb, der sie nur ansah, am allerliebsten aber ihre Großmutter, die wusste gar nicht was sie alles dem Kinde geben sollte.",
+            "start": 12.14,
+            "end": 25.76
+          },
+          {
+            "text": "Einmal schenkte sie ihm ein Käppchen von rotem Sammet, und weil ihm das so wohl stand, und es nichts anders mehr tragen wollte, hieß es nur das Rotkäppchen.",
+            "start": 25.76,
+            "end": 37.32
+          },
+          {
+            "text": "Eines Tages sprach seine Mutter zu ihm „komm, Rotkäppchen, da hast du ein Stück Kuchen und eine Flasche Wein, bring das der Großmutter hinaus; sie ist krank und schwach und wird sich daran laben.",
+            "start": 39.22,
+            "end": 55.24
+          },
+          {
+            "text": "Mach dich auf bevor es heiß wird, und wenn du hinaus kommst, so geh hübsch sittsam und lauf nicht vom Weg ab, sonst fällst du und zerbrichst das Glas und die Großmutter hat nichts.",
+            "start": 55.24,
+            "end": 69.74
+          },
+          {
+            "text": "Und wenn du in ihre Stube kommst, so vergiß nicht guten Morgen zu sagen und guck nicht erst in alle Ecken herum.“",
+            "start": 70.62,
+            "end": 77.76
+          }
+        ],
+        [
+          {
+            "text": "„Ich will schon alles gut machen“ sagte Rotkäppchen zur Mutter, und gab ihr die Hand darauf.",
+            "start": 78.72,
+            "end": 84.84
+          },
+          {
+            "text": "Die Großmutter aber wohnte draußen im Wald, eine halbe Stunde vom Dorf.",
+            "start": 86.64,
+            "end": 92.72
+          },
+          {
+            "text": "Wie nun Rotkäppchen in den Wald kam, begegnete ihm der Wolf.",
+            "start": 92.72,
+            "end": 98.66
+          },
+          {
+            "text": "Rotkäppchen aber wusste nicht was das für ein böses Tier war und fürchtete sich nicht vor ihm. „Guten Tag, Rotkäppchen,“ sprach er. „Schönen Dank, Wolf.“ „Wo hinaus so früh, Rotkäppchen?“ „Zur Großmutter.“ „Was trägst du unter der Schürze?“ „Kuchen und Wein: gestern haben wir gebacken, da soll sich die kranke und schwache Großmutter etwas zu gut tun, und sich damit stärken.“ [141] „Rotkäppchen, wo wohnt deine Großmutter?“ „Noch eine gute Viertelstunde weiter im Wald, unter den drei großen Eichbäumen, da steht ihr Haus, unten sind die Nußhecken, das wirst du ja wissen“ sagte Rotkäppchen.",
+            "start": 99.9,
+            "end": 152.94
+          },
+          {
+            "text": "Der Wolf dachte bei sich „das junge zarte Ding, das ist ein fetter Bissen, der wird noch besser schmecken als die Alte: du musst es listig anfangen, damit du beide erschnappst.“ Da ging er ein Weilchen neben Rotkäppchen her, dann sprach er „Rotkäppchen, sieh einmal die schönen Blumen, die rings umher stehen, warum guckst du dich nicht um? ich glaube du hörst gar nicht, wie die Vöglein so lieblich singen? du gehst ja für dich hin als wenn du zur Schule gingst, und ist so lustig haußen in dem Wald.“",
+            "start": 154.64,
+            "end": 193.86
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "Großmutter",
+          "Oma",
+          "grand-mère"
+        ],
+        [
+          "Käppchen",
+          "kleine Mütze",
+          "petit chaperon / bonnet"
+        ],
+        [
+          "Kuchen",
+          "süßes Gebäck",
+          "gâteau"
+        ],
+        [
+          "krank",
+          "nicht gesund",
+          "malade"
+        ],
+        [
+          "schwach",
+          "ohne Kraft",
+          "faible"
+        ],
+        [
+          "Weg",
+          "Pfad durch den Wald",
+          "chemin"
+        ],
+        [
+          "Wald",
+          "großes Gebiet mit Bäumen",
+          "forêt"
+        ],
+        [
+          "Wolf",
+          "großes wildes Tier",
+          "loup"
+        ],
+        [
+          "böse",
+          "schlecht, gefährlich",
+          "méchant"
+        ],
+        [
+          "Eichbäumen",
+          "großen Eichen",
+          "chênes"
+        ]
+      ],
+      "safetyRecap": "Tout le monde aime la petite fille au bonnet de velours rouge, Rotkäppchen. Sa mère l'envoie porter du gâteau et du vin à sa grand-mère malade en lui recommandant de ne pas quitter le chemin. Dans la forêt, elle croise le loup et lui indique naïvement où habite sa grand-mère.",
+      "cultureNote": "Publié par les Frères Grimm en 1812 (édition définitive 1857), « Rotkäppchen » est l'un des contes les plus connus d'Allemagne — idéal pour lire un vrai texte allemand authentique car tu connais déjà l'intrigue !",
+      "cliffhanger": "Le loup propose à Rotkäppchen de cueillir des fleurs… pendant qu'il file en courant chez la grand-mère !",
+      "challenge": {
+        "type": "quiz",
+        "title": "Mini-quiz — La rencontre dans la forêt",
+        "questions": [
+          {
+            "q": "Warum heißt das Mädchen Rotkäppchen?",
+            "options": [
+              "Sie trägt immer ein rotes Käppchen",
+              "Sie hat rote Schuhe",
+              "Sie liebt rote Äpfel"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Was bringt sie der Großmutter?",
+            "options": [
+              "Brot und Käse",
+              "Kuchen und Wein",
+              "Nur Blumen"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "Que signifie « der Wald » ?",
+            "options": [
+              "La rivière",
+              "La forêt",
+              "Le village"
+            ],
+            "correct": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "Blumen für die Großmutter",
+      "image": "books/rotkaeppchen/images/ch2.jpg",
+      "audio": "books/rotkaeppchen/audio/full.mp3",
+      "audioStart": 193.86,
+      "audioEnd": 376.98,
+      "audioDuration": 183.12,
+      "paragraphs": [
+        "Rotkäppchen schlug die Augen auf, und als es sah wie die Sonnenstrahlen durch die Bäume hin und her tanzten, und alles voll schöner Blumen stand, dachte es „wenn ich der Großmutter einen frischen Strauß mitbringe, der wird ihr auch Freude machen; es ist so früh am Tag, dass ich doch zu rechter Zeit ankomme,“ lief vom Wege ab in den Wald hinein und suchte Blumen. Und wenn es eine gebrochen hatte, meinte es weiter hinaus stände eine schönere, und lief darnach, und gerieth immer tiefer in den Wald hinein. Der Wolf aber ging geradeswegs nach dem Haus der Großmutter, und klopfte an die Türe. „Wer ist draußen?“ „Rotkäppchen, das bringt Kuchen und Wein, mach auf.“ „Drück nur auf die Klinke,“ rief die Großmutter, „ich bin zu schwach und kann nicht aufstehen.“ Der Wolf drückte auf die Klinke, die Türe sprang auf und er ging, ohne ein Wort zu sprechen, gerade zum Bett der Großmutter und verschluckte sie. Dann tat er ihre Kleider an, setzte ihre Haube auf, legte sich in ihr Bett und zog die Vorhänge vor.",
+        "Rotkäppchen aber war nach den Blumen herum gelaufen, und als es so viel zusammen hatte, dass es keine mehr tragen konnte, [142] fiel ihm die Großmutter wieder ein und es machte sich auf den Weg zu ihr. Es wunderte sich dass die Türe aufstand, und wie es in die Stube trat, so kam es ihm so seltsam darin vor, dass es dachte „ei, du mein Gott, wie ängstlich wird mirs heute zu Muth, und bin sonst so gerne bei der Großmutter!“ Es rief „guten Morgen,“ bekam aber keine Antwort. Darauf ging es zum Bett und zog die Vorhänge zurück: da lag die Großmutter, und hatte die Haube tief ins Gesicht gesetzt und sah so wunderlich aus. „Ei, Großmutter, was hast du für große Ohren!“ „Daß ich dich besser hören kann.“ „Ei, Großmutter, was hast du für große Augen!“ „Daß ich dich besser sehen kann.“ „Ei, Großmutter, was hast du für große Hände!“ „Daß ich dich besser packen kann.“ „Aber, Großmutter, was hast du für ein entsetzlich großes Maul!“ „Daß ich dich besser fressen kann.“ Kaum hatte der Wolf das gesagt, so tat er einen Satz aus dem Bette und verschlang das arme Rotkäppchen."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Rotkäppchen schlug die Augen auf, und als es sah wie die Sonnenstrahlen durch die Bäume hin und her tanzten, und alles voll schöner Blumen stand, dachte es „wenn ich der Großmutter einen frischen Strauß mitbringe, der wird ihr auch Freude machen; es ist so früh am Tag, dass ich doch zu rechter Zeit ankomme,“ lief vom Wege ab in den Wald hinein und suchte Blumen.",
+            "start": 193.86,
+            "end": 223.98
+          },
+          {
+            "text": "Und wenn es eine gebrochen hatte, meinte es weiter hinaus stände eine schönere, und lief darnach, und gerieth immer tiefer in den Wald hinein.",
+            "start": 225.64,
+            "end": 235.62
+          },
+          {
+            "text": "Der Wolf aber ging geradeswegs nach dem Haus der Großmutter, und klopfte an die Türe. „Wer ist draußen?“ „Rotkäppchen, das bringt Kuchen und Wein, mach auf.“ „Drück nur auf die Klinke,“ rief die Großmutter, „ich bin zu schwach und kann nicht aufstehen.“ Der Wolf drückte auf die Klinke, die Türe sprang auf und er ging, ohne ein Wort zu sprechen, gerade zum Bett der Großmutter und verschluckte sie.",
+            "start": 235.62,
+            "end": 271.38
+          },
+          {
+            "text": "Dann tat er ihre Kleider an, setzte ihre Haube auf, legte sich in ihr Bett und zog die Vorhänge vor.",
+            "start": 272.74,
+            "end": 281.98
+          }
+        ],
+        [
+          {
+            "text": "Rotkäppchen aber war nach den Blumen herum gelaufen, und als es so viel zusammen hatte, dass es keine mehr tragen konnte, [142] fiel ihm die Großmutter wieder ein und es machte sich auf den Weg zu ihr.",
+            "start": 281.98,
+            "end": 298.26
+          },
+          {
+            "text": "Es wunderte sich dass die Türe aufstand, und wie es in die Stube trat, so kam es ihm so seltsam darin vor, dass es dachte „ei, du mein Gott, wie ängstlich wird mirs heute zu Muth, und bin sonst so gerne bei der Großmutter!“ Es rief „guten Morgen,“ bekam aber keine Antwort.",
+            "start": 299.36,
+            "end": 323.62
+          },
+          {
+            "text": "Darauf ging es zum Bett und zog die Vorhänge zurück: da lag die Großmutter, und hatte die Haube tief ins Gesicht gesetzt und sah so wunderlich aus. „Ei, Großmutter, was hast du für große Ohren!“ „Daß ich dich besser hören kann.“ „Ei, Großmutter, was hast du für große Augen!“ „Daß ich dich besser sehen kann.“ „Ei, Großmutter, was hast du für große Hände!“ „Daß ich dich besser packen kann.“ „Aber, Großmutter, was hast du für ein entsetzlich großes Maul!“ „Daß ich dich besser fressen kann.“ Kaum hatte der Wolf das gesagt, so tat er einen Satz aus dem Bette und verschlang das arme Rotkäppchen.",
+            "start": 325.04,
+            "end": 376.98
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "Blumen",
+          "bunte Pflanzen",
+          "fleurs"
+        ],
+        [
+          "Sonnenstrahlen",
+          "Licht der Sonne",
+          "rayons de soleil"
+        ],
+        [
+          "Strauß",
+          "Bündel aus Blumen",
+          "bouquet"
+        ],
+        [
+          "Tür",
+          "Eingang zum Haus",
+          "porte"
+        ],
+        [
+          "Klinke",
+          "Griff an der Tür",
+          "poignée / loquet"
+        ],
+        [
+          "Bett",
+          "Platz zum Schlafen",
+          "lit"
+        ],
+        [
+          "Kleider",
+          "Anziehsachen",
+          "vêtements"
+        ],
+        [
+          "Haube",
+          "Nachtmütze",
+          "bonnet de nuit"
+        ],
+        [
+          "Vorhänge",
+          "Stoff vor dem Bett",
+          "rideaux"
+        ]
+      ],
+      "safetyRecap": "Tandis que Rotkäppchen s'enfonce dans la forêt pour cueillir un beau bouquet de fleurs, le loup arrive chez la grand-mère, se fait passer pour la petite fille, entre dans la maison, met les vêtements de la grand-mère et se couche dans le lit derrière les rideaux.",
+      "cultureNote": "En allemand, les diminutifs en -chen et -lein rendent tous les mots neutres (das) : das Käppchen (le petit bonnet), das Vöglein (le petit oiseau), das Mädchen (la jeune fille).",
+      "cliffhanger": "Rotkäppchen arrive enfin devant la maison… La porte est déjà ouverte !",
+      "challenge": {
+        "type": "fill",
+        "title": "Complète la scène chez la grand-mère",
+        "prompt": "Clique sur un mot de la banque, puis sur le blanc correspondant.",
+        "words": [
+          "Blumen",
+          "Tür",
+          "Bett",
+          "Kleider"
+        ],
+        "items": [
+          {
+            "before": "Rotkäppchen pflückt bunte ",
+            "after": " im Wald.",
+            "answer": "Blumen",
+            "hint": "fleurs"
+          },
+          {
+            "before": "Der Wolf öffnet die ",
+            "after": " des Hauses.",
+            "answer": "Tür",
+            "hint": "porte"
+          },
+          {
+            "before": "Er zieht die ",
+            "after": " der Großmutter an.",
+            "answer": "Kleider",
+            "hint": "vêtements"
+          },
+          {
+            "before": "Dann legt er sich ins ",
+            "after": ".",
+            "answer": "Bett",
+            "hint": "lit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "Ohren, Augen und der Jäger",
+      "image": "books/rotkaeppchen/images/ch3.jpg",
+      "audio": "books/rotkaeppchen/audio/full.mp3",
+      "audioStart": 376.98,
+      "audioEnd": 504.92,
+      "audioDuration": 127.94,
+      "paragraphs": [
+        "Wie der Wolf sein Gelüsten gestillt hatte, legte er sich wieder ins Bett, schlief ein und fing an überlaut zu schnarchen. Der Jäger ging eben an dem Haus vorbei und dachte „wie die alte Frau schnarcht, du musst doch sehen ob ihr etwas fehlt.“ Da trat er in die Stube, und wie er vor das Bette kam, so sah er dass der Wolf darin lag. „Finde ich dich hier, du alter Sünder,“ sagte er, „ich habe dich lange gesucht.“ Nun wollte er seine Büchse anlegen, da fiel ihm ein der Wolf könnte die Großmutter gefressen haben, und sie wäre noch zu retten: schoß nicht, sondern nahm eine Scheere und fing an dem schlafenden Wolf den Bauch aufzuschneiden. Wie er ein paar Schnitte gethan hatte, da sah er das rote Käppchen leuchten, und noch ein paar Schnitte, da sprang das Mädchen heraus und rief „ach, wie war ich erschrocken, wie wars so dunkel in dem Wolf seinem Leib!“ Und dann kam die alte Großmutter auch noch lebendig heraus und konnte kaum athmen. Rotkäppchen aber holte geschwind große Steine, damit füllten sie [143] dem Wolf den Leib, und wie er aufwachte, wollte er fortspringen, aber die Steine waren so schwer, dass er gleich niedersank und sich tot fiel.",
+        "Da waren alle drei vergnügt; der Jäger zog dem Wolf den Pelz ab und ging damit heim, die Großmutter aß den Kuchen und trank den Wein den Rotkäppchen gebracht hatte, und erholte sich wieder, Rotkäppchen aber dachte „du willst dein Lebtag nicht wieder allein vom Wege ab in den Wald laufen, wenn dirs die Mutter verboten hat.“"
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "Wie der Wolf sein Gelüsten gestillt hatte, legte er sich wieder ins Bett, schlief ein und fing an überlaut zu schnarchen.",
+            "start": 376.98,
+            "end": 390.0
+          },
+          {
+            "text": "Der Jäger ging eben an dem Haus vorbei und dachte „wie die alte Frau schnarcht, du musst doch sehen ob ihr etwas fehlt.“ Da trat er in die Stube, und wie er vor das Bette kam, so sah er dass der Wolf darin lag. „Finde ich dich hier, du alter Sünder,“ sagte er, „ich habe dich lange gesucht.“ Nun wollte er seine Büchse anlegen, da fiel ihm ein der Wolf könnte die Großmutter gefressen haben, und sie wäre noch zu retten: schoß nicht, sondern nahm eine Scheere und fing an dem schlafenden Wolf den Bauch aufzuschneiden.",
+            "start": 391.38,
+            "end": 434.66
+          },
+          {
+            "text": "Wie er ein paar Schnitte gethan hatte, da sah er das rote Käppchen leuchten, und noch ein paar Schnitte, da sprang das Mädchen heraus und rief „ach, wie war ich erschrocken, wie wars so dunkel in dem Wolf seinem Leib!“ Und dann kam die alte Großmutter auch noch lebendig heraus und konnte kaum athmen.",
+            "start": 435.16,
+            "end": 458.04
+          },
+          {
+            "text": "Rotkäppchen aber holte geschwind große Steine, damit füllten sie [143] dem Wolf den Leib, und wie er aufwachte, wollte er fortspringen, aber die Steine waren so schwer, dass er gleich niedersank und sich tot fiel.",
+            "start": 459.94,
+            "end": 476.06
+          }
+        ],
+        [
+          {
+            "text": "Da waren alle drei vergnügt; der Jäger zog dem Wolf den Pelz ab und ging damit heim, die Großmutter aß den Kuchen und trank den Wein den Rotkäppchen gebracht hatte, und erholte sich wieder, Rotkäppchen aber dachte „du willst dein Lebtag nicht wieder allein vom Wege ab in den Wald laufen, wenn dirs die Mutter verboten hat.“",
+            "start": 477.68,
+            "end": 504.92
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "Gelüsten",
+          "großer Appetit",
+          "appétit / envie"
+        ],
+        [
+          "schnarchen",
+          "laute Geräusche im Schlaf machen",
+          "ronfler"
+        ],
+        [
+          "Jäger",
+          "Mann im Wald",
+          "chasseur"
+        ],
+        [
+          "Stube",
+          "Zimmer im Haus",
+          "chambre / pièce"
+        ],
+        [
+          "Sünder",
+          "böser Mensch",
+          "pécheur / coquin"
+        ],
+        [
+          "Büchse",
+          "Gewehr des Jägers",
+          "fusil"
+        ],
+        [
+          "gefressen",
+          "gegessen (wie ein Tier)",
+          "dévoré"
+        ],
+        [
+          "retten",
+          "in Sicherheit bringen",
+          "sauver"
+        ],
+        [
+          "Scheere",
+          "Werkzeug zum Schneiden",
+          "ciseaux"
+        ],
+        [
+          "Bauch",
+          "Mitte des Körpers",
+          "ventre"
+        ],
+        [
+          "erschrocken",
+          "sehr ängstlich",
+          "effrayée"
+        ],
+        [
+          "Steine",
+          "harte Felsen",
+          "pierres"
+        ],
+        [
+          "vergnügt",
+          "sehr froh und glücklich",
+          "joyeux / ravis"
+        ],
+        [
+          "verboten",
+          "nicht erlaubt",
+          "interdit"
+        ]
+      ],
+      "safetyRecap": "Après le célèbre dialogue sur les grandes oreilles, les grands yeux, les grandes mains et la grande gueule, le loup s'endort en ronflant si fort qu'un chasseur passe devant la maison ! Il libère Rotkäppchen et la grand-mère, et tous trois partagent joyeusement le gâteau.",
+      "cultureNote": "Dans la version originale des Frères Grimm (contrairement à celle de Charles Perrault en français), le chasseur (der Jäger) sauve la grand-mère et Rotkäppchen : c'est la fin heureuse la plus connue aujourd'hui !",
+      "cliffhanger": "Wunderbar! Tu as lu le vrai texte de « Rotkäppchen » des Frères Grimm avec une vraie voix humaine allemande !"
+    }
+  ],
+  "cards": [
+    {
+      "word": "Käppchen",
+      "quote": "« ein Käppchen von rotem Samet »",
+      "syn": "= kleine Mütze",
+      "fr": "petit chaperon / bonnet"
+    },
+    {
+      "word": "Wald",
+      "quote": "« Wie aber Rotkäppchen in den Wald kam… »",
+      "syn": "= Gebiet mit Bäumen",
+      "fr": "forêt"
+    },
+    {
+      "word": "Strauß",
+      "quote": "« wenn ich der Großmutter einen frischen Strauß mitbringe »",
+      "syn": "= Blumenbündel",
+      "fr": "bouquet"
+    },
+    {
+      "word": "schnarchte",
+      "quote": "« fing an überlaut zu schnarchen »",
+      "syn": "= machte Geräusche im Schlaf",
+      "fr": "ronflait"
+    },
+    {
+      "word": "Jäger",
+      "quote": "« Der Jäger ging eben an dem Haus vorbei »",
+      "syn": "= Mann im Wald",
+      "fr": "chasseur"
+    },
+    {
+      "word": "vergnügt",
+      "quote": "« Da waren alle drei vergnügt »",
+      "syn": "= sehr glücklich",
+      "fr": "joyeux / ravis"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "Die Bremer Stadtmusikanten",
+      "author": "Brüder Grimm",
+      "level": "A2 Facile",
+      "why": "Déjà dans Read in VO : un autre grand conte des Frères Grimm avec vraie voix humaine LibriVox !"
+    }
+  ]
+}

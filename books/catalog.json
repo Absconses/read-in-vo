@@ -51,6 +51,23 @@
     "chaptersCount": 4
   },
   {
+    "id": "the-eyes-have-it",
+    "lang": "en",
+    "langLabel": "Anglais",
+    "title": "The Eyes Have It",
+    "author": "Philip K. Dick",
+    "year": 1953,
+    "levelTag": "3e / Lycée · B1",
+    "levelGroup": "3e",
+    "genre": "Science-fiction · Humour",
+    "readingTime": "8 min",
+    "wordCount": 1049,
+    "audioBadge": "Voix humaine · LibriVox (CC0)",
+    "cover": "books/the-eyes-have-it/images/cover.jpg",
+    "pitch": "Un homme trouve un livre dans un bus et prend au pied de la lettre toutes les expressions anglaises (« ses yeux tombèrent sur… »). Panique totale : des extraterrestres envahissent-ils la Terre ?",
+    "chaptersCount": 3
+  },
+  {
     "id": "the-open-window",
     "lang": "en",
     "langLabel": "Anglais",
@@ -66,6 +83,23 @@
     "cover": "books/the-open-window/images/cover-open-window.jpg",
     "pitch": "Dans un salon anglais, une ado de 15 ans raconte à un visiteur nerveux pourquoi la grande porte-fenêtre reste ouverte chaque soir…",
     "chaptersCount": 4
+  },
+  {
+    "id": "las-medias-de-los-flamencos",
+    "lang": "es",
+    "langLabel": "Espagnol",
+    "title": "Las medias de los flamencos",
+    "author": "Horacio Quiroga",
+    "year": 1918,
+    "levelTag": "4e / 3e · A2 Facile",
+    "levelGroup": "a2",
+    "genre": "Conte · Humour & Jungle",
+    "readingTime": "10 min",
+    "wordCount": 1415,
+    "audioBadge": "Voix humaine · LibriVox (CC0)",
+    "cover": "books/las-medias-de-los-flamencos/images/cover.jpg",
+    "pitch": "Les vipères organisent un grand bal dans la jungle. Jaloux des autres animaux, les flamants trouvent des « bas » rayés magnifiques chez la chouette… sans savoir de quoi ils sont faits !",
+    "chaptersCount": 3
   },
   {
     "id": "el-almohadon-de-plumas",
@@ -100,5 +134,22 @@
     "cover": "books/die-bremer-stadtmusikanten/images/cover-bremen.jpg",
     "pitch": "Un âne, un chien, un chat et un coq trop vieux pour leurs maîtres décident de partir devenir musiciens à Brême… En chemin, ils tombent sur une maison de brigands !",
     "chaptersCount": 4
+  },
+  {
+    "id": "rotkaeppchen",
+    "lang": "de",
+    "langLabel": "Allemand",
+    "title": "Rotkäppchen",
+    "author": "Brüder Grimm",
+    "year": 1857,
+    "levelTag": "4e / 3e · A2 Facile",
+    "levelGroup": "a2",
+    "genre": "Conte · Classique de Grimm",
+    "readingTime": "8 min",
+    "wordCount": 1005,
+    "audioBadge": "Voix humaine · LibriVox (CC0)",
+    "cover": "books/rotkaeppchen/images/cover.jpg",
+    "pitch": "Le célèbre Petit Chaperon rouge dans le vrai texte des Frères Grimm, lu par une vraie voix humaine allemande : idéal pour progresser grâce à une histoire que tout le monde connaît !",
+    "chaptersCount": 3
   }
 ]

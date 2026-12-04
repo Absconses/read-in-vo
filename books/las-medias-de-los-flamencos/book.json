@@ -1,0 +1,962 @@
+{
+  "id": "las-medias-de-los-flamencos",
+  "lang": "es",
+  "langLabel": "Espagnol",
+  "ttsLang": "es-ES",
+  "title": "Las medias de los flamencos",
+  "author": "Horacio Quiroga",
+  "year": 1918,
+  "levelTag": "4e / 3e · A2 Facile",
+  "levelGroup": "a2",
+  "genre": "Conte · Humour & Jungle",
+  "readingTime": "10 min",
+  "wordCount": 1415,
+  "audioBadge": "Voix humaine · LibriVox (CC0)",
+  "cover": "books/las-medias-de-los-flamencos/images/cover.jpg",
+  "pitch": "Les vipères organisent un grand bal dans la jungle. Jaloux des autres animaux, les flamants trouvent des « bas » rayés magnifiques chez la chouette… sans savoir de quoi ils sont faits !",
+  "credits": "Texte : Horacio Quiroga, « Cuentos de la selva » (1918), domaine public (Wikisource). Audio : lecture humaine LibriVox (CC0). Illustrations originales CC BY-SA 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "El gran baile de las víboras",
+      "image": "books/las-medias-de-los-flamencos/images/ch1.jpg",
+      "audio": "books/las-medias-de-los-flamencos/audio/full.mp3",
+      "audioStart": 19.04,
+      "audioEnd": 219.16,
+      "audioDuration": 200.12,
+      "paragraphs": [
+        ".mw-parser-output .dropinitial{float:left;display:block;line-height:1;text-indent:0;margin:0 .1em 0 0;font-size:3em}.mw-parser-output .dropinitial-indent-fix{display:block}.mw-parser-output .skin-theme-clientpref-night .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}@media(prefers-color-scheme:dark){.mw-parser-output .skin-theme-clientpref-os .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}}ierta vez las víboras dieron un gran baile. Invitaron a las ranas y los sapos, a los flamencos, y a los yacarés y los pescados. Los pescados, como no caminan, no pudieron bailar; pero siendo el baile a la orilla del río, los pescados estaban asomados a la arena, y aplaudían con la cola.",
+        "Los yacarés, para adornarse bien, se habían puesto en el pescuezo un collar de bananas, y fumaban cigarros paraguayos. Los sapos se habían pegade escamas de pescado en todo el cuerpo, y caminaban meneándose, como si nadaran. Y cada vez que pasaban muy serios por la orilla del río, los pescados les gritaban haciéndoles burla.",
+        "Las ranas se habían perfumado todo el cuerpo, y caminaban en dos pies. Además, cada una llevaba colgando como un farolito, una luciérnaga que se balanceaba.",
+        "Pero las que estaban hermosísimas eran las víboras. Todas, sin excepción, estaban vestidas con traje de bailarina, del mismo color de cada víbora. Las víboras coloradas llevaban una pollerita de tul colorado; las verdes, una de tul verde; las amarillas, otra de tul amarillo; y las yararás, una pollerita de tul gris pintada con rayas de polvo de ladrillo y ceniza, porque así es el color de las yararás.",
+        "Y las más espléndidas de todas eran las víboras de coral, que estaban vestidas con larguísimas gasas rojas, blancas y negras, y bailaban como serpentinas. Cuando las víboras danzaban y daban vueltas apoyadas en la punta de la cola, todos los invitados aplaudían como locos.",
+        "Sólo los flamencos, que entonces tenían las patas blancas, y tienen ahora como antes la nariz muy gruesa y torcida, sólo los flamencos estaban tristes, porque como tięnen muy poca inteligencia, no habían sabido cómo adornarse. Envidiaban el traje de todos, y sobre todo el de las víboras de coral. Cada vez que una víbora pasaba por delante de ellos, coqueteando y haciendo ondular las gasas de serpentina, los flamencos se morían de envidia.",
+        "Un flamenco dijo entonces:",
+        "—Yo sé lo que vamos a hacer. Vamos a ponernos medias coloradas, blancas y negras, y las víboras de coral se van a enamorar de nosotros.",
+        "Y levantando todos juntos el vuelo, cruzaron el río y fueron a golpear en un almacén del pueblo.",
+        "—¡Tán-tán!— pegaron con las patas.",
+        "—¿Quién es?— respondió el almacenero.",
+        "—-Somos los flamencos. ¿Tiene medias coloradas, blancas y negras?",
+        "—No, no hay— contestó el almacenero.",
+        "—¿Están locos? En ninguna parte van a encontrar medias así.",
+        "Los flamencos fueron entonces a otro almacén.",
+        "—¡Tán - tán!— Tiene medias coloradas, blancas y negras?"
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": ".mw-parser-output .dropinitial{float:left;display:block;line-height:1;text-indent:0;margin:0 .1em 0 0;font-size:3em}.mw-parser-output .dropinitial-indent-fix{display:block}.mw-parser-output .skin-theme-clientpref-night .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}@media(prefers-color-scheme:dark){.mw-parser-output .skin-theme-clientpref-os .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}}ierta vez las víboras dieron un gran baile.",
+            "start": 19.04,
+            "end": 30.56
+          },
+          {
+            "text": "Invitaron a las ranas y los sapos, a los flamencos, y a los yacarés y los pescados.",
+            "start": 31.2,
+            "end": 37.0
+          },
+          {
+            "text": "Los pescados, como no caminan, no pudieron bailar; pero siendo el baile a la orilla del río, los pescados estaban asomados a la arena, y aplaudían con la cola.",
+            "start": 37.6,
+            "end": 49.44
+          }
+        ],
+        [
+          {
+            "text": "Los yacarés, para adornarse bien, se habían puesto en el pescuezo un collar de bananas, y fumaban cigarros paraguayos.",
+            "start": 50.38,
+            "end": 58.38
+          },
+          {
+            "text": "Los sapos se habían pegade escamas de pescado en todo el cuerpo, y caminaban meneándose, como si nadaran.",
+            "start": 59.7,
+            "end": 66.66
+          },
+          {
+            "text": "Y cada vez que pasaban muy serios por la orilla del río, los pescados les gritaban haciéndoles burla.",
+            "start": 67.36,
+            "end": 73.98
+          }
+        ],
+        [
+          {
+            "text": "Las ranas se habían perfumado todo el cuerpo, y caminaban en dos pies.",
+            "start": 74.8,
+            "end": 79.78
+          },
+          {
+            "text": "Además, cada una llevaba colgando como un farolito, una luciérnaga que se balanceaba.",
+            "start": 80.6,
+            "end": 86.98
+          }
+        ],
+        [
+          {
+            "text": "Pero las que estaban hermosísimas eran las víboras.",
+            "start": 87.5,
+            "end": 90.72
+          },
+          {
+            "text": "Todas, sin excepción, estaban vestidas con traje de bailarina, del mismo color de cada víbora.",
+            "start": 91.58,
+            "end": 98.34
+          },
+          {
+            "text": "Las víboras coloradas llevaban una pollerita de tul colorado; las verdes, una de tul verde; las amarillas, otra de tul amarillo; y las yararás, una pollerita de tul gris pintada con rayas de polvo de ladrillo y ceniza, porque así es el color de las yararás.",
+            "start": 98.98,
+            "end": 117.56
+          }
+        ],
+        [
+          {
+            "text": "Y las más espléndidas de todas eran las víboras de coral, que estaban vestidas con larguísimas gasas rojas, blancas y negras, y bailaban como serpentinas.",
+            "start": 118.36,
+            "end": 129.92
+          },
+          {
+            "text": "Cuando las víboras danzaban y daban vueltas apoyadas en la punta de la cola, todos los invitados aplaudían como locos.",
+            "start": 129.92,
+            "end": 137.9
+          }
+        ],
+        [
+          {
+            "text": "Sólo los flamencos, que entonces tenían las patas blancas, y tienen ahora como antes la nariz muy gruesa y torcida, sólo los flamencos estaban tristes, porque como tięnen muy poca inteligencia, no habían sabido cómo adornarse.",
+            "start": 138.48,
+            "end": 155.22
+          },
+          {
+            "text": "Envidiaban el traje de todos, y sobre todo el de las víboras de coral.",
+            "start": 155.78,
+            "end": 159.96
+          },
+          {
+            "text": "Cada vez que una víbora pasaba por delante de ellos, coqueteando y haciendo ondular las gasas de serpentina, los flamencos se morían de envidia.",
+            "start": 159.96,
+            "end": 170.64
+          }
+        ],
+        [
+          {
+            "text": "Un flamenco dijo entonces:",
+            "start": 171.54,
+            "end": 173.38
+          }
+        ],
+        [
+          {
+            "text": "—Yo sé lo que vamos a hacer.",
+            "start": 174.36,
+            "end": 176.04
+          },
+          {
+            "text": "Vamos a ponernos medias coloradas, blancas y negras, y las víboras de coral se van a enamorar de nosotros.",
+            "start": 176.5,
+            "end": 183.68
+          }
+        ],
+        [
+          {
+            "text": "Y levantando todos juntos el vuelo, cruzaron el río y fueron a golpear en un almacén del pueblo.",
+            "start": 184.26,
+            "end": 190.54
+          }
+        ],
+        [
+          {
+            "text": "—¡Tán-tán!— pegaron con las patas.",
+            "start": 191.16,
+            "end": 193.98
+          }
+        ],
+        [
+          {
+            "text": "—¿Quién es?— respondió el almacenero.",
+            "start": 194.76,
+            "end": 197.2
+          }
+        ],
+        [
+          {
+            "text": "—-Somos los flamencos.",
+            "start": 197.8,
+            "end": 199.16
+          },
+          {
+            "text": "¿Tiene medias coloradas, blancas y negras?",
+            "start": 199.66,
+            "end": 202.2
+          }
+        ],
+        [
+          {
+            "text": "—No, no hay— contestó el almacenero.",
+            "start": 203.08,
+            "end": 206.04
+          }
+        ],
+        [
+          {
+            "text": "—¿Están locos?",
+            "start": 206.84,
+            "end": 207.84
+          },
+          {
+            "text": "En ninguna parte van a encontrar medias así.",
+            "start": 207.84,
+            "end": 210.54
+          }
+        ],
+        [
+          {
+            "text": "Los flamencos fueron entonces a otro almacén.",
+            "start": 211.36,
+            "end": 214.36
+          }
+        ],
+        [
+          {
+            "text": "—¡Tán - tán!— Tiene medias coloradas, blancas y negras?",
+            "start": 215.06,
+            "end": 219.16
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "víboras",
+          "serpientes venenosas",
+          "vipères / serpents"
+        ],
+        [
+          "baile",
+          "fiesta con música y danza",
+          "bal / fête dansante"
+        ],
+        [
+          "ranas",
+          "animales verdes que saltan",
+          "grenouilles"
+        ],
+        [
+          "sapos",
+          "animales parecidos a las ranas",
+          "crapauds"
+        ],
+        [
+          "yacarés",
+          "caimanes de América del Sur",
+          "caïmans"
+        ],
+        [
+          "collar",
+          "adorno alrededor del cuello",
+          "collier"
+        ],
+        [
+          "flamencos",
+          "aves rosas de patas largas",
+          "flamants roses"
+        ],
+        [
+          "envidia",
+          "deseo de tener lo que tiene otro",
+          "jalousie / envie"
+        ],
+        [
+          "medias",
+          "calcetines largos",
+          "bas / chaussettes hautes"
+        ]
+      ],
+      "safetyRecap": "Les vipères organisent un grand bal dans la jungle et invitent tous les animaux : les caïmans portent des colliers de bananes, les grenouilles des lucioles, les serpents des robes colorées. Seuls les flamants, qui avaient alors les pattes toutes blanches, ne savent pas comment s'habiller et décident de chercher des bas rayés rouge, blanc et noir !",
+      "cultureNote": "Issu des célèbres « Cuentos de la selva » (1918) d'Horacio Quiroga, ce conte explique avec humour pourquoi les flamants roses ont les pattes rouges et restent souvent debout sur une seule patte dans l'eau.",
+      "cliffhanger": "Les flamants courent chez tous les marchands du village… mais personne ne vend de tels bas ! Qui va les aider ?",
+      "challenge": {
+        "type": "quiz",
+        "title": "Mini-quiz — Le grand bal de la jungle",
+        "questions": [
+          {
+            "q": "Qui organise le grand bal ?",
+            "options": [
+              "Les flamants",
+              "Les vipères",
+              "Les hiboux"
+            ],
+            "correct": 1
+          },
+          {
+            "q": "Que portent les caïmans (yacarés) autour du cou ?",
+            "options": [
+              "Des colliers de bananes",
+              "Des écharpes rouges",
+              "Des fleurs blanches"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Que cherchent les flamants pour être les plus beaux ?",
+            "options": [
+              "Des chapeaux",
+              "Des bas rayés (medias)",
+              "Des chaussures d'or"
+            ],
+            "correct": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "El regalo de la lechuza",
+      "image": "books/las-medias-de-los-flamencos/images/ch2.jpg",
+      "audio": "books/las-medias-de-los-flamencos/audio/full.mp3",
+      "audioStart": 219.98,
+      "audioEnd": 344.36,
+      "audioDuration": 124.38,
+      "paragraphs": [
+        "El almacenero contestó:",
+        "—¡Cómo dice? Coloradas, blancas y negras? No hay medias así en ninguna parte. Ustedes están locos.—¿Quiénes son?",
+        "—Somos los flamencos— respondieron ellos.",
+        "Y el hombre dijo:",
+        "—Entonces son con seguridad flamencos locos.",
+        "Fueron entonces a otro almacén.",
+        "—¡Tán - tán!— Tiene medias coloradas, blancas y negras?",
+        "El almacenero gritó:",
+        "—¿De qué color? ¿Coloradas, blancas y negras? Solamente a pájaros narigudos como ustedes se les ocurre pedir medias así. ¡Váyanse en seguida!",
+        "Y el hombre los echó con la escoba.",
+        "Los flamencos recorrieron así todos los almacenes, y de todas partes los echaban por locos.",
+        "Entonces un tatú que había ido a tomar agua al río, se quiso burlar de los flamencos y les dijo, haciéndoles un gran saludo:",
+        "—¡Buenas noches, señores flamencos! Yo sé lo que ustedes buscan. No van a encontrar medias así en ningún almacén. Tal vez haya en Buenos Aires, pero tendrán que pedirlas por encomienda postal. Mi cuñada, la lechuza, tiene medias así. Pídanselas, y ella les va a dar las medias coloradas, blancas y negras.",
+        "Los flamencos le dieron las gracias, y se fueron volando a la cueva de la lechuza. Y le dijeron:",
+        "—¡Buenas noches, lechuza! Venimos a pedirte las medias coloradas, blancas y negras. Hoy es el gran baile de las víboras, y si nos ponenos esas medias, las víboras de coral se van a enamorar de nosotros.",
+        "—-¡Con mucho gusto! — respondió la lechuza. — Esperen un segundo, y vuelvo enseguida.",
+        "Y echando a volar, dejó solos a los flamencos; y al rato volvió con las medias. Pero no eran medias, sino cueros de víboras de coral, lindísimos cueros recién sacados a las víboras que la lechuza había cazado."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "El almacenero contestó:",
+            "start": 219.98,
+            "end": 221.44
+          }
+        ],
+        [
+          {
+            "text": "—¡Cómo dice?",
+            "start": 221.74,
+            "end": 222.32
+          },
+          {
+            "text": "Coloradas, blancas y negras?",
+            "start": 222.86,
+            "end": 224.82
+          },
+          {
+            "text": "No hay medias así en ninguna parte.",
+            "start": 225.22,
+            "end": 227.4
+          },
+          {
+            "text": "Ustedes están locos.—¿Quiénes son?",
+            "start": 227.8,
+            "end": 230.16
+          }
+        ],
+        [
+          {
+            "text": "—Somos los flamencos— respondieron ellos.",
+            "start": 230.78,
+            "end": 233.2
+          }
+        ],
+        [
+          {
+            "text": "Y el hombre dijo:",
+            "start": 233.72,
+            "end": 234.6
+          }
+        ],
+        [
+          {
+            "text": "—Entonces son con seguridad flamencos locos.",
+            "start": 235.24,
+            "end": 238.58
+          }
+        ],
+        [
+          {
+            "text": "Fueron entonces a otro almacén.",
+            "start": 239.2,
+            "end": 241.36
+          }
+        ],
+        [
+          {
+            "text": "—¡Tán - tán!— Tiene medias coloradas, blancas y negras?",
+            "start": 241.88,
+            "end": 246.18
+          }
+        ],
+        [
+          {
+            "text": "El almacenero gritó:",
+            "start": 246.8,
+            "end": 248.14
+          }
+        ],
+        [
+          {
+            "text": "—¿De qué color?",
+            "start": 248.56,
+            "end": 249.28
+          },
+          {
+            "text": "¿Coloradas, blancas y negras?",
+            "start": 249.76,
+            "end": 252.04
+          },
+          {
+            "text": "Solamente a pájaros narigudos como ustedes se les ocurre pedir medias así.",
+            "start": 252.54,
+            "end": 257.7
+          },
+          {
+            "text": "¡Váyanse en seguida!",
+            "start": 257.7,
+            "end": 259.2
+          }
+        ],
+        [
+          {
+            "text": "Y el hombre los echó con la escoba.",
+            "start": 259.74,
+            "end": 261.76
+          }
+        ],
+        [
+          {
+            "text": "Los flamencos recorrieron así todos los almacenes, y de todas partes los echaban por locos.",
+            "start": 262.78,
+            "end": 269.24
+          }
+        ],
+        [
+          {
+            "text": "Entonces un tatú que había ido a tomar agua al río, se quiso burlar de los flamencos y les dijo, haciéndoles un gran saludo:",
+            "start": 269.94,
+            "end": 278.5
+          }
+        ],
+        [
+          {
+            "text": "—¡Buenas noches, señores flamencos!",
+            "start": 279.1,
+            "end": 281.3
+          },
+          {
+            "text": "Yo sé lo que ustedes buscan.",
+            "start": 281.76,
+            "end": 283.32
+          },
+          {
+            "text": "No van a encontrar medias así en ningún almacén.",
+            "start": 283.74,
+            "end": 286.82
+          },
+          {
+            "text": "Tal vez haya en Buenos Aires, pero tendrán que pedirlas por encomienda postal.",
+            "start": 287.38,
+            "end": 292.16
+          },
+          {
+            "text": "Mi cuñada, la lechuza, tiene medias así.",
+            "start": 292.86,
+            "end": 296.02
+          },
+          {
+            "text": "Pídanselas, y ella les va a dar las medias coloradas, blancas y negras.",
+            "start": 296.92,
+            "end": 301.76
+          }
+        ],
+        [
+          {
+            "text": "Los flamencos le dieron las gracias, y se fueron volando a la cueva de la lechuza.",
+            "start": 302.72,
+            "end": 307.5
+          },
+          {
+            "text": "Y le dijeron:",
+            "start": 307.5,
+            "end": 308.8
+          }
+        ],
+        [
+          {
+            "text": "—¡Buenas noches, lechuza!",
+            "start": 309.64,
+            "end": 311.06
+          },
+          {
+            "text": "Venimos a pedirte las medias coloradas, blancas y negras.",
+            "start": 311.7,
+            "end": 315.02
+          },
+          {
+            "text": "Hoy es el gran baile de las víboras, y si nos ponenos esas medias, las víboras de coral se van a enamorar de nosotros.",
+            "start": 315.02,
+            "end": 322.4
+          }
+        ],
+        [
+          {
+            "text": "—-¡Con mucho gusto!",
+            "start": 323.14,
+            "end": 324.2
+          },
+          {
+            "text": "— respondió la lechuza.",
+            "start": 324.66,
+            "end": 325.86
+          },
+          {
+            "text": "— Esperen un segundo, y vuelvo enseguida.",
+            "start": 326.46,
+            "end": 329.02
+          }
+        ],
+        [
+          {
+            "text": "Y echando a volar, dejó solos a los flamencos; y al rato volvió con las medias.",
+            "start": 329.02,
+            "end": 334.62
+          },
+          {
+            "text": "Pero no eran medias, sino cueros de víboras de coral, lindísimos cueros recién sacados a las víboras que la lechuza había cazado.",
+            "start": 335.28,
+            "end": 344.36
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "almacén",
+          "tienda de pueblo",
+          "magasin / épicerie"
+        ],
+        [
+          "locos",
+          "sin razón",
+          "fous"
+        ],
+        [
+          "tatú",
+          "armadillo, animal con caparazón",
+          "tatou"
+        ],
+        [
+          "cuñada",
+          "hermana del esposo o esposa",
+          "belle-sœur"
+        ],
+        [
+          "lechuza",
+          "ave nocturna",
+          "chouette"
+        ],
+        [
+          "cueros",
+          "pieles de animales",
+          "peaux / cuirs"
+        ]
+      ],
+      "safetyRecap": "Moqués par tous les marchands, les flamants croisent un tatou farceur qui les envoie chez sa belle-sœur la chouette. Celle-ci leur donne des « bas » magnifiques — en réalité des peaux de serpents corail ! — en leur recommandant de ne jamais s'arrêter de danser. Au bal, les flamants font sensation… mais les serpents corail commencent à avoir des soupçons.",
+      "cultureNote": "Le « tatú » (tatou) et le « yacaré » (caïman) sont des mots d'origine guaranie très utilisés en Argentine, en Uruguay et au Paraguay.",
+      "cliffhanger": "Épuisé, un flamant finit par tomber… Les serpents corail s'approchent avec des lanternes pour regarder ses bas de près !",
+      "challenge": {
+        "type": "fill",
+        "title": "Complète la ruse de la chouette",
+        "prompt": "Clique sur un mot de la banque, puis sur le blanc correspondant.",
+        "words": [
+          "lechuza",
+          "burlarse",
+          "medias",
+          "bailar"
+        ],
+        "items": [
+          {
+            "before": "El tatú quería ",
+            "after": " de los flamencos.",
+            "answer": "burlarse",
+            "hint": "se moquer"
+          },
+          {
+            "before": "La ",
+            "after": " les dio unos cueros de víboras.",
+            "answer": "lechuza",
+            "hint": "chouette"
+          },
+          {
+            "before": "Ellos creían que eran ",
+            "after": " muy bonitas.",
+            "answer": "medias",
+            "hint": "bas"
+          },
+          {
+            "before": "No debían parar de ",
+            "after": " ni un momento.",
+            "answer": "bailar",
+            "hint": "danser"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "Por qué tienen las patas coloradas",
+      "image": "books/las-medias-de-los-flamencos/images/ch3.jpg",
+      "audio": "books/las-medias-de-los-flamencos/audio/full.mp3",
+      "audioStart": 344.8,
+      "audioEnd": 636.88,
+      "audioDuration": 292.08,
+      "paragraphs": [
+        "—Aquí están las medias— les dijo la lechuza. —No se preocupen de nada, sino de una sola cosa: bailen toda la noche, bailen sin parar un momento, bailen de costado, de pico, de cabeza, como ustedes quieran; pero no paren un momento, porque en vez de bailar van entonces a llorar.",
+        "Pero los flamencos, como son tan tontos, no comprendían bíen qué gran peligro había para ellos en eso, y locos de alegría se pusieron los cueros de las víboras de coral como medias, metiendo las patas dentro de los cueros que eran como tubos. Y muy contentos se fueron volando al baile.",
+        "Cuando vieron a los flamencos con sus hermosísimas medias, todos les tuvieron envidia. Las víboras querían bailar con ellos únicamente, y como los flamencos no dejaban un instante de mover las patas, las víboras no podían ver bien de qué estaban hechas aquellas preciosas medias.",
+        "Pero poco a poco, sin embargo, las víboras comenzaron a desconfiar. Cuando los flamencos pasaban bailando al lado de ellas, se agachaban hasta el suelo para ver bien.",
+        "Las víboras de coral, sobre todo, estaban muy inquietas. No apartaban la vista de las medias, y se agachaban también, tratando de tocar con la lengua las patas de los flamencos, porque la lengua de las víboras es como la mano de las personas. Pero los flamencos bailaban y bailaban sin cesar, aunque estaban cansadísimos y ya no podían más.",
+        "Las víboras de coral, que conocieron esto, pidieron en seguida a las ranas sus farolitos, que eran bichitos de luz, y esperaron todas juntas a que los flamencos se cayeran de cansados.",
+        "Efectivanmente, un minuto después un flamenco, que ya no podía más, tropezó con el cigarro de un yacaré, se tambaleó y cayó de costado. En seguida las víboras de coral corrieron con sus farolitos, y alumbraron bien las patas del flamenco. Y vieron qué eran aquellas medias, y lanzaron un silbido que se oyó desde la otra orilla del Paraná.",
+        "—No son medias!— gritaron las víboras. —¡Sabemos lo que es! ¡Nos han engañado! Los flamencos han matado a nuestras hermanas y se han puesto sus cueros como medias! ¡Las medias que tienen son de víboras de coral!",
+        "Al oir esto, los flamencos, llenos de miedo porque estaban descubiertos, quisieron volar; pero estaban tan cansados que no pudieron levantar una sola ala. Entonces las víboras de coral se lanzaron sobre ellos, y enroscándose en sus patas les deshicieron a mordiscones las medias. Les arrancaban las medias a pedazos, enfurecidas, y les mordían también las patas, para que murieran.",
+        "Los flamencos, locos de dolor, saltaban de un lado para otro, sin que las víboras de coral se desenroscaran de sus patas. Hasta que al fin, viendo que ya no quedaba un solo pedazo de media, las víboras los dejaron libres, cansadas y arreglándose las gasas de su traje de baile.",
+        "Además, las víboras de coral estaban seguras de que los flamencos iban a morir, porque la mitad, por lo menos, de las víboras de coral que los habían mordido, eran venenosas.",
+        "Pero los flamencos no murieron. Corrieron a echarse al agua, sintiendo un grandísimo dolor. Gritaban de dolor, y sus patas, que eran blancas, estaban entonces coloradas por el veneno de las víboras. Pasaron días y días, y siempre sentían terrible ardor en las patas, y las tenían siempre de color de sangre, porque estaban envenenadas.",
+        "Hace de esto muchísimo tiempo. Y ahora todavía están los flamencos casi todo el día con sus patas coloradas metidas en el agua, tratando de calmar el ardor que sienten en ellas.",
+        "A veces se apartan de la orilla, y dan unos pasos por tierra, para ver cómo se hallan. Pero los dolores del veneno vuelven en seguida, y corren a meterse en el agua. A veces el ardor que sienten es tan grande, que encogen una pata y quedan así horas enteras, porque no pueden estirarla.",
+        "Esta es la historia de los flamencos, que antes tenían las patas blancas y ahora las tienen coloradas. Todos los pescados saben por qué es, y se burlan de ellos. Pero los flamencos, mientras se curan en el agua, no piden ocasión de vengarse, comiéndose a cuanto pescadito se acerca demasiado a burlarse de ellos."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "—Aquí están las medias— les dijo la lechuza.",
+            "start": 344.8,
+            "end": 347.38
+          },
+          {
+            "text": "—No se preocupen de nada, sino de una sola cosa: bailen toda la noche, bailen sin parar un momento, bailen de costado, de pico, de cabeza, como ustedes quieran; pero no paren un momento, porque en vez de bailar van entonces a llorar.",
+            "start": 348.08,
+            "end": 365.6
+          }
+        ],
+        [
+          {
+            "text": "Pero los flamencos, como son tan tontos, no comprendían bíen qué gran peligro había para ellos en eso, y locos de alegría se pusieron los cueros de las víboras de coral como medias, metiendo las patas dentro de los cueros que eran como tubos.",
+            "start": 366.32,
+            "end": 382.24
+          },
+          {
+            "text": "Y muy contentos se fueron volando al baile.",
+            "start": 382.62,
+            "end": 385.24
+          }
+        ],
+        [
+          {
+            "text": "Cuando vieron a los flamencos con sus hermosísimas medias, todos les tuvieron envidia.",
+            "start": 385.72,
+            "end": 390.78
+          },
+          {
+            "text": "Las víboras querían bailar con ellos únicamente, y como los flamencos no dejaban un instante de mover las patas, las víboras no podían ver bien de qué estaban hechas aquellas preciosas medias.",
+            "start": 391.98,
+            "end": 404.18
+          }
+        ],
+        [
+          {
+            "text": "Pero poco a poco, sin embargo, las víboras comenzaron a desconfiar.",
+            "start": 404.62,
+            "end": 409.06
+          },
+          {
+            "text": "Cuando los flamencos pasaban bailando al lado de ellas, se agachaban hasta el suelo para ver bien.",
+            "start": 409.86,
+            "end": 415.6
+          }
+        ],
+        [
+          {
+            "text": "Las víboras de coral, sobre todo, estaban muy inquietas.",
+            "start": 416.14,
+            "end": 420.16
+          },
+          {
+            "text": "No apartaban la vista de las medias, y se agachaban también, tratando de tocar con la lengua las patas de los flamencos, porque la lengua de las víboras es como la mano de las personas.",
+            "start": 420.64,
+            "end": 432.08
+          },
+          {
+            "text": "Pero los flamencos bailaban y bailaban sin cesar, aunque estaban cansadísimos y ya no podían más.",
+            "start": 432.66,
+            "end": 438.7
+          }
+        ],
+        [
+          {
+            "text": "Las víboras de coral, que conocieron esto, pidieron en seguida a las ranas sus farolitos, que eran bichitos de luz, y esperaron todas juntas a que los flamencos se cayeran de cansados.",
+            "start": 439.64,
+            "end": 452.36
+          }
+        ],
+        [
+          {
+            "text": "Efectivanmente, un minuto después un flamenco, que ya no podía más, tropezó con el cigarro de un yacaré, se tambaleó y cayó de costado.",
+            "start": 452.36,
+            "end": 462.84
+          },
+          {
+            "text": "En seguida las víboras de coral corrieron con sus farolitos, y alumbraron bien las patas del flamenco.",
+            "start": 463.12,
+            "end": 469.88
+          },
+          {
+            "text": "Y vieron qué eran aquellas medias, y lanzaron un silbido que se oyó desde la otra orilla del Paraná.",
+            "start": 470.18,
+            "end": 476.78
+          }
+        ],
+        [
+          {
+            "text": "—No son medias!— gritaron las víboras.",
+            "start": 476.78,
+            "end": 480.58
+          },
+          {
+            "text": "—¡Sabemos lo que es!",
+            "start": 481.0,
+            "end": 482.38
+          },
+          {
+            "text": "¡Nos han engañado!",
+            "start": 482.62,
+            "end": 483.78
+          },
+          {
+            "text": "Los flamencos han matado a nuestras hermanas y se han puesto sus cueros como medias!",
+            "start": 484.08,
+            "end": 489.66
+          },
+          {
+            "text": "¡Las medias que tienen son de víboras de coral!",
+            "start": 490.12,
+            "end": 493.38
+          }
+        ],
+        [
+          {
+            "text": "Al oir esto, los flamencos, llenos de miedo porque estaban descubiertos, quisieron volar; pero estaban tan cansados que no pudieron levantar una sola ala.",
+            "start": 493.94,
+            "end": 505.74
+          },
+          {
+            "text": "Entonces las víboras de coral se lanzaron sobre ellos, y enroscándose en sus patas les deshicieron a mordiscones las medias.",
+            "start": 506.48,
+            "end": 515.54
+          },
+          {
+            "text": "Les arrancaban las medias a pedazos, enfurecidas, y les mordían también las patas, para que murieran.",
+            "start": 516.18,
+            "end": 523.14
+          }
+        ],
+        [
+          {
+            "text": "Los flamencos, locos de dolor, saltaban de un lado para otro, sin que las víboras de coral se desenroscaran de sus patas.",
+            "start": 523.76,
+            "end": 532.04
+          },
+          {
+            "text": "Hasta que al fin, viendo que ya no quedaba un solo pedazo de media, las víboras los dejaron libres, cansadas y arreglándose las gasas de su traje de baile.",
+            "start": 532.38,
+            "end": 543.24
+          }
+        ],
+        [
+          {
+            "text": "Además, las víboras de coral estaban seguras de que los flamencos iban a morir, porque la mitad, por lo menos, de las víboras de coral que los habían mordido, eran venenosas.",
+            "start": 543.68,
+            "end": 554.94
+          }
+        ],
+        [
+          {
+            "text": "Pero los flamencos no murieron.",
+            "start": 555.48,
+            "end": 557.46
+          },
+          {
+            "text": "Corrieron a echarse al agua, sintiendo un grandísimo dolor.",
+            "start": 557.94,
+            "end": 561.72
+          },
+          {
+            "text": "Gritaban de dolor, y sus patas, que eran blancas, estaban entonces coloradas por el veneno de las víboras.",
+            "start": 561.72,
+            "end": 570.06
+          },
+          {
+            "text": "Pasaron días y días, y siempre sentían terrible ardor en las patas, y las tenían siempre de color de sangre, porque estaban envenenadas.",
+            "start": 570.44,
+            "end": 579.54
+          }
+        ],
+        [
+          {
+            "text": "Hace de esto muchísimo tiempo.",
+            "start": 580.68,
+            "end": 582.78
+          },
+          {
+            "text": "Y ahora todavía están los flamencos casi todo el día con sus patas coloradas metidas en el agua, tratando de calmar el ardor que sienten en ellas.",
+            "start": 582.78,
+            "end": 592.52
+          }
+        ],
+        [
+          {
+            "text": "A veces se apartan de la orilla, y dan unos pasos por tierra, para ver cómo se hallan.",
+            "start": 593.66,
+            "end": 599.48
+          },
+          {
+            "text": "Pero los dolores del veneno vuelven en seguida, y corren a meterse en el agua.",
+            "start": 599.8,
+            "end": 604.6
+          },
+          {
+            "text": "A veces el ardor que sienten es tan grande, que encogen una pata y quedan así horas enteras, porque no pueden estirarla.",
+            "start": 605.72,
+            "end": 614.1
+          }
+        ],
+        [
+          {
+            "text": "Esta es la historia de los flamencos, que antes tenían las patas blancas y ahora las tienen coloradas.",
+            "start": 614.7,
+            "end": 621.1
+          },
+          {
+            "text": "Todos los pescados saben por qué es, y se burlan de ellos.",
+            "start": 621.86,
+            "end": 625.68
+          },
+          {
+            "text": "Pero los flamencos, mientras se curan en el agua, no piden ocasión de vengarse, comiéndose a cuanto pescadito se acerca demasiado a burlarse de ellos.",
+            "start": 626.5,
+            "end": 636.88
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "farolitos",
+          "pequeñas lámparas",
+          "petites lanternes"
+        ],
+        [
+          "engañado",
+          "mentido",
+          "trompé"
+        ],
+        [
+          "veneno",
+          "sustancia tóxica",
+          "venin"
+        ],
+        [
+          "dolor",
+          "sensación muy fuerte y mala",
+          "douleur"
+        ],
+        [
+          "agua",
+          "líquido del río",
+          "eau"
+        ],
+        [
+          "patas",
+          "piernas de las aves",
+          "pattes"
+        ],
+        [
+          "coloradas",
+          "de color rojo intenso",
+          "rouges / écarlates"
+        ],
+        [
+          "pescados",
+          "peces del río",
+          "poissons"
+        ],
+        [
+          "vengarse",
+          "devolver el daño",
+          "se venger"
+        ]
+      ],
+      "safetyRecap": "Les serpents corail découvrent la vérité et mordent furieusement les pattes des flamants ! Brûlés par la douleur, les flamants courent se réfugier dans l'eau fraîche du fleuve. Depuis ce jour, leurs pattes sont restées toutes rouges, et ils en lèvent souvent une pour la soulager… tout en croquant les petits poissons qui se moquent d'eux !",
+      "cultureNote": "Cette lecture humaine en espagnol a été enregistrée à Mexico par une lectrice bénévole de LibriVox (domaine public CC0).",
+      "cliffhanger": "¡Bravo ! Tu as lu un grand classique d'Horacio Quiroga avec une vraie voix humaine espagnole !"
+    }
+  ],
+  "cards": [
+    {
+      "word": "víboras",
+      "quote": "« Cierta vez las víboras dieron un gran baile. »",
+      "syn": "= serpientes",
+      "fr": "vipères / serpents"
+    },
+    {
+      "word": "medias",
+      "quote": "« Queremos medias coloradas, blancas y negras. »",
+      "syn": "= calcetines largos",
+      "fr": "bas / chaussettes hautes"
+    },
+    {
+      "word": "lechuza",
+      "quote": "« mi cuñada la lechuza tiene medias así »",
+      "syn": "= ave nocturna",
+      "fr": "chouette"
+    },
+    {
+      "word": "burlarse",
+      "quote": "« todos los pescados se burlan de ellos »",
+      "syn": "= reírse de alguien",
+      "fr": "se moquer de"
+    },
+    {
+      "word": "patas coloradas",
+      "quote": "« ahora las tienen coloradas »",
+      "syn": "= piernas rojas",
+      "fr": "pattes rouges"
+    },
+    {
+      "word": "luciérnagas",
+      "quote": "« colgados farolitos de luciérnagas »",
+      "syn": "= insectos luminosos",
+      "fr": "lucioles"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "El almohadón de plumas",
+      "author": "Horacio Quiroga",
+      "level": "A2+/B1",
+      "why": "Déjà dans Read in VO : le même auteur, en version fantastique et suspense !"
+    }
+  ]
+}

@@ -1,0 +1,975 @@
+{
+  "id": "the-eyes-have-it",
+  "lang": "en",
+  "langLabel": "Anglais",
+  "ttsLang": "en-US",
+  "title": "The Eyes Have It",
+  "author": "Philip K. Dick",
+  "year": 1953,
+  "levelTag": "3e / Lycée · B1",
+  "levelGroup": "3e",
+  "genre": "Science-fiction · Humour",
+  "readingTime": "8 min",
+  "wordCount": 1049,
+  "audioBadge": "Voix humaine · LibriVox (CC0)",
+  "cover": "books/the-eyes-have-it/images/cover.jpg",
+  "pitch": "Un homme trouve un livre dans un bus et prend au pied de la lettre toutes les expressions anglaises (« ses yeux tombèrent sur… »). Panique totale : des extraterrestres envahissent-ils la Terre ?",
+  "credits": "Texte : Philip K. Dick (Science Fiction Stories #1, 1953), domaine public (Wikisource / Project Gutenberg). Audio : lecture humaine LibriVox (CC0). Illustrations originales CC BY-SA 4.0.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "num": 1,
+      "title": "The Clue on the Bus",
+      "image": "books/the-eyes-have-it/images/ch1.jpg",
+      "audio": "books/the-eyes-have-it/audio/full.mp3",
+      "audioStart": 26.12,
+      "audioEnd": 243.18,
+      "audioDuration": 217.06,
+      "paragraphs": [
+        "It was quite by accident I discovered this incredible invasion of Earth by lifeforms from another planet. As yet, I haven't done anything about it; I can't think of anything to do. I wrote to the Government, and they sent back a pamphlet on the repair and maintenance of frame houses. Anyhow, the whole thing is known; I'm not the first to discover it. Maybe it's even under control.",
+        "I was sitting in my easy-chair, idly turning the pages of a paperbacked book someone had left on the bus, when I came across the reference that first put me on the trail. For a moment I didn't respond. It took some time for the full import to sink in. After I'd comprehended, it seemed odd I hadn't noticed it right away.",
+        "The reference was clearly to a nonhuman species of incredible properties, not indigenous to Earth. A species, I hasten to point out, customarily masquerading as ordinary human beings. Their disguise, however, became transparent in the face of the following observations by the author. It was at once obvious the author knew everything. Knew everything--and was taking it in his stride. The line (and I tremble remembering it even now) read:",
+        "Vague chills assailed me. I tried to picture the eyes. Did they roll like dimes? The passage indicated not; they seemed to move through the air, not over the surface. Rather rapidly, apparently. No one in the story was surprised. That's what tipped me off. No sign of amazement at such an outrageous thing. Later the matter was amplified.",
+        "There it was in a nutshell. The eyes had clearly come apart from the rest of him and were on their own. My heart pounded and my breath choked in my windpipe. I had stumbled on an accidental mention of a totally unfamiliar race. Obviously non-Terrestrial. Yet, to the characters in the book, it was perfectly natural--which suggested they belonged to the same species.",
+        "And the author? A slow suspicion burned in my mind. The author was taking it rather too easily in his stride. Evidently, he felt this was quite a usual thing. He made absolutely no attempt to conceal this knowledge. The story continued:",
+        "Julia, being a lady, had at least the breeding to feel indignant. She is described as blushing and knitting her brows angrily. At this, I sighed with relief. They weren't all non-Terrestrials. The narrative continues:",
+        "Great Scott! But here the girl turned and stomped off and the matter ended. I lay back in my chair gasping with horror. My wife and family regarded me in wonder.",
+        "\"What's wrong, dear?\" my wife asked."
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "It was quite by accident I discovered this incredible invasion of Earth by lifeforms from another planet.",
+            "start": 26.12,
+            "end": 34.74
+          },
+          {
+            "text": "As yet, I haven't done anything about it; I can't think of anything to do.",
+            "start": 35.24,
+            "end": 39.54
+          },
+          {
+            "text": "I wrote to the Government, and they sent back a pamphlet on the repair and maintenance of frame houses.",
+            "start": 40.16,
+            "end": 45.3
+          },
+          {
+            "text": "Anyhow, the whole thing is known; I'm not the first to discover it.",
+            "start": 46.18,
+            "end": 51.28
+          },
+          {
+            "text": "Maybe it's even under control.",
+            "start": 51.68,
+            "end": 53.76
+          }
+        ],
+        [
+          {
+            "text": "I was sitting in my easy-chair, idly turning the pages of a paperbacked book someone had left on the bus, when I came across the reference that first put me on the trail.",
+            "start": 54.48,
+            "end": 65.6
+          },
+          {
+            "text": "For a moment I didn't respond.",
+            "start": 65.6,
+            "end": 67.84
+          },
+          {
+            "text": "It took some time for the full import to sink in.",
+            "start": 68.64,
+            "end": 72.42
+          },
+          {
+            "text": "After I'd comprehended, it seemed odd I hadn't noticed it right away.",
+            "start": 73.06,
+            "end": 77.56
+          }
+        ],
+        [
+          {
+            "text": "The reference was clearly to a nonhuman species of incredible properties, not indigenous to Earth.",
+            "start": 78.5,
+            "end": 86.38
+          },
+          {
+            "text": "A species, I hasten to point out, customarily masquerading as ordinary human beings.",
+            "start": 86.86,
+            "end": 92.58
+          },
+          {
+            "text": "Their disguise, however, became transparent in the face of the following observations by the author.",
+            "start": 93.04,
+            "end": 99.0
+          },
+          {
+            "text": "It was at once obvious the author knew everything.",
+            "start": 99.66,
+            "end": 103.16
+          },
+          {
+            "text": "Knew everything--and was taking it in his stride.",
+            "start": 103.72,
+            "end": 106.6
+          },
+          {
+            "text": "The line (and I tremble remembering it even now) read:",
+            "start": 106.6,
+            "end": 111.64
+          }
+        ],
+        [
+          {
+            "text": "Vague chills assailed me.",
+            "start": 111.64,
+            "end": 118.4
+          },
+          {
+            "text": "I tried to picture the eyes.",
+            "start": 118.74,
+            "end": 120.34
+          },
+          {
+            "text": "Did they roll like dimes?",
+            "start": 120.86,
+            "end": 123.02
+          },
+          {
+            "text": "The passage indicated not; they seemed to move through the air, not over the surface.",
+            "start": 123.62,
+            "end": 130.5
+          },
+          {
+            "text": "Rather rapidly, apparently.",
+            "start": 131.14,
+            "end": 132.36
+          },
+          {
+            "text": "No one in the story was surprised.",
+            "start": 132.36,
+            "end": 135.78
+          },
+          {
+            "text": "That's what tipped me off.",
+            "start": 136.74,
+            "end": 138.28
+          },
+          {
+            "text": "No sign of amazement at such an outrageous thing.",
+            "start": 138.86,
+            "end": 141.84
+          },
+          {
+            "text": "Later the matter was amplified.",
+            "start": 142.5,
+            "end": 144.3
+          }
+        ],
+        [
+          {
+            "text": "There it was in a nutshell.",
+            "start": 148.92,
+            "end": 152.46
+          },
+          {
+            "text": "The eyes had clearly come apart from the rest of him and were on their own.",
+            "start": 153.58,
+            "end": 159.1
+          },
+          {
+            "text": "My heart pounded and my breath choked in my windpipe.",
+            "start": 159.1,
+            "end": 162.52
+          },
+          {
+            "text": "I had stumbled on an accidental mention of a totally unfamiliar race.",
+            "start": 163.14,
+            "end": 168.36
+          },
+          {
+            "text": "Obviously non-Terrestrial.",
+            "start": 168.84,
+            "end": 169.6
+          },
+          {
+            "text": "Yet, to the characters in the book, it was perfectly natural--which suggested they belonged to the same species.",
+            "start": 170.9,
+            "end": 179.24
+          }
+        ],
+        [
+          {
+            "text": "And the author?",
+            "start": 179.94,
+            "end": 181.18
+          },
+          {
+            "text": "A slow suspicion burned in my mind.",
+            "start": 181.82,
+            "end": 184.3
+          },
+          {
+            "text": "The author was taking it rather too easily in his stride.",
+            "start": 184.74,
+            "end": 189.44
+          },
+          {
+            "text": "Evidently, he felt this was quite a usual thing.",
+            "start": 189.92,
+            "end": 193.22
+          },
+          {
+            "text": "He made absolutely no attempt to conceal this knowledge.",
+            "start": 193.74,
+            "end": 197.64
+          },
+          {
+            "text": "The story continued:",
+            "start": 198.4,
+            "end": 199.58
+          }
+        ],
+        [
+          {
+            "text": "Julia, being a lady, had at least the breeding to feel indignant.",
+            "start": 205.39,
+            "end": 210.34
+          },
+          {
+            "text": "She is described as blushing and knitting her brows angrily.",
+            "start": 211.0,
+            "end": 214.72
+          },
+          {
+            "text": "At this, I sighed with relief.",
+            "start": 214.72,
+            "end": 216.9
+          },
+          {
+            "text": "They weren't all non-Terrestrials.",
+            "start": 216.9,
+            "end": 218.88
+          },
+          {
+            "text": "The narrative continues:",
+            "start": 220.22,
+            "end": 221.22
+          }
+        ],
+        [
+          {
+            "text": "Great Scott!",
+            "start": 228.12,
+            "end": 229.3
+          },
+          {
+            "text": "But here the girl turned and stomped off and the matter ended.",
+            "start": 230.0,
+            "end": 233.74
+          },
+          {
+            "text": "I lay back in my chair gasping with horror.",
+            "start": 234.3,
+            "end": 236.88
+          },
+          {
+            "text": "My wife and family regarded me in wonder.",
+            "start": 237.8,
+            "end": 240.42
+          }
+        ],
+        [
+          {
+            "text": "\"What's wrong, dear?\" my wife asked.",
+            "start": 241.02,
+            "end": 243.18
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "by accident",
+          "by chance",
+          "par hasard"
+        ],
+        [
+          "pamphlet",
+          "small printed booklet",
+          "brochure / livret"
+        ],
+        [
+          "easy-chair",
+          "big comfortable armchair",
+          "fauteuil confortable"
+        ],
+        [
+          "idly",
+          "casually, without effort",
+          "machinalement"
+        ],
+        [
+          "paperbacked",
+          "soft-cover book",
+          "de poche"
+        ],
+        [
+          "put me on the trail",
+          "gave me the first clue",
+          "m'a mis sur la piste"
+        ],
+        [
+          "sink in",
+          "be fully understood",
+          "faire son chemin / être compris"
+        ],
+        [
+          "comprehended",
+          "understood",
+          "compris"
+        ],
+        [
+          "odd",
+          "strange, unusual",
+          "étrange"
+        ],
+        [
+          "indigenous",
+          "native to a place",
+          "originaire / natif"
+        ],
+        [
+          "masquerading",
+          "pretending to be",
+          "se déguisant en"
+        ],
+        [
+          "disguise",
+          "costume to hide identity",
+          "déguisement"
+        ]
+      ],
+      "safetyRecap": "Dans un bus, le narrateur trouve un livre de poche oublié et tombe sur une phrase qui le glace : « Ses yeux se détachèrent lentement pour se poser sur la foule… » Prenant l'expression au sens littéral, il croit découvrir un indice prouvant que des extraterrestres vivent parmi nous !",
+      "cultureNote": "Publiée en 1953, « The Eyes Have It » est l'une des rares nouvelles purement comiques de Philip K. Dick (l'auteur de Blade Runner et Minority Report). Tout le ressort repose sur les expressions imagées anglaises prises au pied de la lettre !",
+      "cliffhanger": "Le narrateur tourne la page… et découvre un deuxième indice encore plus « terrifiant » !",
+      "challenge": {
+        "type": "quiz",
+        "title": "Mini-quiz — L'indice dans le bus",
+        "questions": [
+          {
+            "q": "Where does the narrator find the book?",
+            "options": [
+              "On a bus",
+              "In a spaceship",
+              "At school"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "Why is he shocked by the sentence about eyes?",
+            "options": [
+              "He takes the idiom literally",
+              "The book is blank",
+              "He lost his glasses"
+            ],
+            "correct": 0
+          },
+          {
+            "q": "What does « utterly » mean?",
+            "options": [
+              "A little bit",
+              "Completely",
+              "Never"
+            ],
+            "correct": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch2",
+      "num": 2,
+      "title": "Hands, Hearts, and Brains!",
+      "image": "books/the-eyes-have-it/images/ch2.jpg",
+      "audio": "books/the-eyes-have-it/audio/full.mp3",
+      "audioStart": 243.58,
+      "audioEnd": 406.22,
+      "audioDuration": 162.64,
+      "paragraphs": [
+        "I couldn't tell her. Knowledge like this was too much for the ordinary run-of-the-mill person. I had to keep it to myself. \"Nothing,\" I gasped. I leaped up, snatched the book, and hurried out of the room.",
+        "In the garage, I continued reading. There was more. Trembling, I read the next revealing passage:",
+        "It's not said what was done with the arm after the fellow had removed it. Maybe it was left standing upright in the corner. Maybe it was thrown away. I don't care. In any case, the full meaning was there, staring me right in the face.",
+        "Here was a race of creatures capable of removing portions of their anatomy at will. Eyes, arms--and maybe more. Without batting an eyelash. My knowledge of biology came in handy, at this point. Obviously they were simple beings, uni-cellular, some sort of primitive single-celled things. Beings no more developed than starfish. Starfish can do the same thing, you know.",
+        "I read on. And came to this incredible revelation, tossed off coolly by the author without the faintest tremor:",
+        "Binary fission, obviously. Splitting in half and forming two entities. Probably each lower half went to the cafe, it being farther, and the upper halves to the movies. I read on, hands shaking. I had really stumbled onto something here. My mind reeled as I made out this passage:",
+        "Which was followed by:",
+        "Yet Bibney got around as well as the next person. The next person, however, was just as strange. He was soon described as:",
+        "There was no doubt of the thing in the next passage. Julia, whom I had thought to be the one normal person, reveals herself as also being an alien life form, similar to the rest:"
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "I couldn't tell her.",
+            "start": 243.58,
+            "end": 245.3
+          },
+          {
+            "text": "Knowledge like this was too much for the ordinary run-of-the-mill person.",
+            "start": 245.3,
+            "end": 250.36
+          },
+          {
+            "text": "I had to keep it to myself.",
+            "start": 251.16,
+            "end": 252.5
+          },
+          {
+            "text": "\"Nothing,\"",
+            "start": 253.08,
+            "end": 253.76
+          },
+          {
+            "text": "I gasped.",
+            "start": 254.18,
+            "end": 255.2
+          },
+          {
+            "text": "I leaped up, snatched the book, and hurried out of the room.",
+            "start": 255.52,
+            "end": 258.64
+          }
+        ],
+        [
+          {
+            "text": "In the garage, I continued reading.",
+            "start": 260.16,
+            "end": 262.54
+          },
+          {
+            "text": "There was more.",
+            "start": 263.16,
+            "end": 264.36
+          },
+          {
+            "text": "Trembling, I read the next revealing passage:",
+            "start": 265.04,
+            "end": 267.54
+          }
+        ],
+        [
+          {
+            "text": "It's not said what was done with the arm after the fellow had removed it.",
+            "start": 268.12,
+            "end": 283.38
+          },
+          {
+            "text": "Maybe it was left standing upright in the corner.",
+            "start": 283.8,
+            "end": 286.38
+          },
+          {
+            "text": "Maybe it was thrown away.",
+            "start": 287.0,
+            "end": 288.16
+          },
+          {
+            "text": "I don't care.",
+            "start": 288.68,
+            "end": 289.46
+          },
+          {
+            "text": "In any case, the full meaning was there, staring me right in the face.",
+            "start": 290.02,
+            "end": 294.2
+          }
+        ],
+        [
+          {
+            "text": "Here was a race of creatures capable of removing portions of their anatomy at will.",
+            "start": 294.9,
+            "end": 301.52
+          },
+          {
+            "text": "Eyes, arms--and maybe more.",
+            "start": 302.2,
+            "end": 305.06
+          },
+          {
+            "text": "Without batting an eyelash.",
+            "start": 306.04,
+            "end": 307.26
+          },
+          {
+            "text": "My knowledge of biology came in handy, at this point.",
+            "start": 308.14,
+            "end": 310.86
+          },
+          {
+            "text": "Obviously they were simple beings, uni-cellular, some sort of primitive single-celled things.",
+            "start": 311.48,
+            "end": 318.38
+          },
+          {
+            "text": "Beings no more developed than starfish.",
+            "start": 318.92,
+            "end": 321.2
+          },
+          {
+            "text": "Starfish can do the same thing, you know.",
+            "start": 321.78,
+            "end": 323.68
+          }
+        ],
+        [
+          {
+            "text": "I read on.",
+            "start": 324.64,
+            "end": 326.54
+          },
+          {
+            "text": "And came to this incredible revelation, tossed off coolly by the author without the faintest tremor:",
+            "start": 327.04,
+            "end": 334.8
+          }
+        ],
+        [
+          {
+            "text": "Binary fission, obviously.",
+            "start": 344.2,
+            "end": 346.06
+          },
+          {
+            "text": "Splitting in half and forming two entities.",
+            "start": 346.7,
+            "end": 349.32
+          },
+          {
+            "text": "Probably each lower half went to the cafe, it being farther, and the upper halves to the movies.",
+            "start": 349.32,
+            "end": 356.52
+          },
+          {
+            "text": "I read on, hands shaking.",
+            "start": 357.12,
+            "end": 358.94
+          },
+          {
+            "text": "I had really stumbled onto something here.",
+            "start": 359.74,
+            "end": 362.52
+          },
+          {
+            "text": "My mind reeled as I made out this passage:",
+            "start": 363.0,
+            "end": 366.3
+          }
+        ],
+        [
+          {
+            "text": "Which was followed by:",
+            "start": 373.52,
+            "end": 374.48
+          }
+        ],
+        [
+          {
+            "text": "Yet Bibney got around as well as the next person.",
+            "start": 380.38,
+            "end": 383.28
+          },
+          {
+            "text": "The next person, however, was just as strange.",
+            "start": 383.84,
+            "end": 387.04
+          },
+          {
+            "text": "He was soon described as:",
+            "start": 387.78,
+            "end": 389.28
+          }
+        ],
+        [
+          {
+            "text": "There was no doubt of the thing in the next passage.",
+            "start": 393.22,
+            "end": 396.1
+          },
+          {
+            "text": "Julia, whom I had thought to be the one normal person, reveals herself as also being an alien life form, similar to the rest:",
+            "start": 396.7,
+            "end": 406.22
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "run-of-the-mill",
+          "ordinary, average",
+          "ordinaire / banal"
+        ],
+        [
+          "gasped",
+          "breathed in sharply with shock",
+          "ai haleté / suffoqué"
+        ],
+        [
+          "snatched",
+          "grabbed quickly",
+          "ai saisi brusquement"
+        ],
+        [
+          "Trembling",
+          "shaking with fear",
+          "en tremblant"
+        ],
+        [
+          "staring me right in the face",
+          "completely obvious",
+          "me sautant aux yeux"
+        ],
+        [
+          "at will",
+          "whenever they want",
+          "à volonté"
+        ],
+        [
+          "batting an eyelash",
+          "showing any surprise",
+          "ciller"
+        ],
+        [
+          "came in handy",
+          "proved very useful",
+          "s'est révélé bien utile"
+        ],
+        [
+          "primitive",
+          "very simple and ancient",
+          "primitif"
+        ],
+        [
+          "beings",
+          "living creatures",
+          "êtres"
+        ]
+      ],
+      "safetyRecap": "En poursuivant sa lecture en sueur, le narrateur accumule les « preuves » : quelqu'un « donne sa main », une autre « perd son cœur », un homme « n'a pas de tripes »… Pour lui, aucun doute : ces êtres peuvent détacher leurs organes !",
+      "cultureNote": "Toutes ces expressions sont de vrais idiomes anglais courants : « give someone your hand » (tendre la main / demander en mariage), « lose your heart » (tomber amoureux), « have no guts » (manquer de courage).",
+      "cliffhanger": "Il referme le livre, convaincu d'une invasion imminente… Que va-t-il décider de faire ?",
+      "challenge": {
+        "type": "fill",
+        "title": "Décrypte les idiomes de Philip K. Dick",
+        "prompt": "Clique sur un mot de la banque, puis sur le blanc correspondant.",
+        "words": [
+          "evidence",
+          "disguise",
+          "guts",
+          "horrified"
+        ],
+        "items": [
+          {
+            "before": "The narrator was ",
+            "after": " by every sentence.",
+            "answer": "horrified",
+            "hint": "horrifié"
+          },
+          {
+            "before": "He thought aliens wore a human ",
+            "after": ".",
+            "answer": "disguise",
+            "hint": "déguisement"
+          },
+          {
+            "before": "He collected every idiom as ",
+            "after": ".",
+            "answer": "evidence",
+            "hint": "preuve"
+          },
+          {
+            "before": "« No ",
+            "after": " » means no courage!",
+            "answer": "guts",
+            "hint": "cran / tripes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch3",
+      "num": 3,
+      "title": "No Stomach for It",
+      "image": "books/the-eyes-have-it/images/ch3.jpg",
+      "audio": "books/the-eyes-have-it/audio/full.mp3",
+      "audioStart": 412.2,
+      "audioEnd": 508.68,
+      "audioDuration": 96.48,
+      "paragraphs": [
+        "It didn't relate what the final disposition of the organ was, but I didn't really care. It was evident Julia had gone right on living in her usual manner, like all the others in the book. Without heart, arms, eyes, brains, viscera, dividing up in two when the occasion demanded. Without a qualm.",
+        "I sickened. The rascal now had her hand, as well as her heart. I shudder to think what he's done with them, by this time.",
+        "Not content to wait, he had to start dismantling her on his own. Flushing crimson, I slammed the book shut and leaped to my feet. But not in time to escape one last reference to those carefree bits of anatomy whose travels had originally thrown me on the track:",
+        "I rushed from the garage and back inside the warm house, as if the accursed things were following me. My wife and children were playing Monopoly in the kitchen. I joined them and played with frantic fervor, brow feverish, teeth chattering.",
+        "I had had enough of the thing. I want to hear no more about it. Let them come on. Let them invade Earth. I don't want to get mixed up in it.",
+        "I have absolutely no stomach for it.",
+        "Works published in 1953 could have had their copyright renewed in 1980 or 1981, i.e. between January 1st of the 27th year after publication or registration and December 31st of the 28th year. As this work's copyright was not renewed, it entered the public domain on January 1st, 1982.",
+        "The longest-living author of this work died in 1982, so this work is in the public domain in countries and areas where the copyright term is the author's life plus 43 years or less. This work may be in the public domain in countries and areas with longer native copyright terms that apply the rule of the shorter term to foreign works.",
+        "Public domainPublic domainfalsefalse"
+      ],
+      "syncedParagraphs": [
+        [
+          {
+            "text": "It didn't relate what the final disposition of the organ was, but I didn't really care.",
+            "start": 412.2,
+            "end": 417.7
+          },
+          {
+            "text": "It was evident Julia had gone right on living in her usual manner, like all the others in the book.",
+            "start": 418.3,
+            "end": 425.36
+          },
+          {
+            "text": "Without heart, arms, eyes, brains, viscera, dividing up in two when the occasion demanded.",
+            "start": 425.74,
+            "end": 433.1
+          },
+          {
+            "text": "Without a qualm.",
+            "start": 433.66,
+            "end": 435.2
+          }
+        ],
+        [
+          {
+            "text": "I sickened.",
+            "start": 439.12,
+            "end": 440.38
+          },
+          {
+            "text": "The rascal now had her hand, as well as her heart.",
+            "start": 440.8,
+            "end": 444.06
+          },
+          {
+            "text": "I shudder to think what he's done with them, by this time.",
+            "start": 444.8,
+            "end": 448.16
+          }
+        ],
+        [
+          {
+            "text": "Not content to wait, he had to start dismantling her on his own.",
+            "start": 451.46,
+            "end": 455.3
+          },
+          {
+            "text": "Flushing crimson, I slammed the book shut and leaped to my feet.",
+            "start": 456.12,
+            "end": 460.18
+          },
+          {
+            "text": "But not in time to escape one last reference to those carefree bits of anatomy whose travels had originally thrown me on the track:",
+            "start": 460.54,
+            "end": 470.68
+          }
+        ],
+        [
+          {
+            "text": "I rushed from the garage and back inside the warm house, as if the accursed things were following me.",
+            "start": 476.58,
+            "end": 483.38
+          },
+          {
+            "text": "My wife and children were playing Monopoly in the kitchen.",
+            "start": 483.96,
+            "end": 486.32
+          },
+          {
+            "text": "I joined them and played with frantic fervor, brow feverish, teeth chattering.",
+            "start": 486.86,
+            "end": 492.08
+          }
+        ],
+        [
+          {
+            "text": "I had had enough of the thing.",
+            "start": 492.68,
+            "end": 494.2
+          },
+          {
+            "text": "I want to hear no more about it.",
+            "start": 494.84,
+            "end": 497.28
+          },
+          {
+            "text": "Let them come on.",
+            "start": 497.78,
+            "end": 499.24
+          },
+          {
+            "text": "Let them invade Earth.",
+            "start": 499.42,
+            "end": 500.82
+          },
+          {
+            "text": "I don't want to get mixed up in it.",
+            "start": 501.22,
+            "end": 504.1
+          }
+        ],
+        [
+          {
+            "text": "I have absolutely no stomach for it.",
+            "start": 504.62,
+            "end": 508.68
+          }
+        ],
+        [
+          {
+            "text": "Works published in 1953 could have had their copyright renewed in 1980 or 1981, i.e. between January 1st of the 27th year after publication or registration and December 31st of the 28th year.",
+            "start": 508.22,
+            "end": 508.68
+          },
+          {
+            "text": "As this work's copyright was not renewed, it entered the public domain on January 1st, 1982.",
+            "start": 508.22,
+            "end": 508.68
+          }
+        ],
+        [
+          {
+            "text": "The longest-living author of this work died in 1982, so this work is in the public domain in countries and areas where the copyright term is the author's life plus 43 years or less.",
+            "start": 508.22,
+            "end": 508.68
+          },
+          {
+            "text": "This work may be in the public domain in countries and areas with longer native copyright terms that apply the rule of the shorter term to foreign works.",
+            "start": 508.22,
+            "end": 508.68
+          }
+        ],
+        [
+          {
+            "text": "Public domainPublic domainfalsefalse",
+            "start": 508.22,
+            "end": 508.68
+          }
+        ]
+      ],
+      "glossary": [
+        [
+          "usual manner",
+          "normal way",
+          "manière habituelle"
+        ],
+        [
+          "qualm",
+          "feeling of doubt or guilt",
+          "scrupule / remords"
+        ],
+        [
+          "sickened",
+          "felt disgusted",
+          "écoeuré"
+        ],
+        [
+          "rascal",
+          "bad or mischievous person",
+          "chenapan / coquin"
+        ],
+        [
+          "shudder",
+          "shake with fear",
+          "frissonne"
+        ],
+        [
+          "dismantling",
+          "taking apart piece by piece",
+          "démonter"
+        ],
+        [
+          "Flushing crimson",
+          "turning bright red",
+          "rougissant violemment"
+        ],
+        [
+          "slammed",
+          "shut loudly and hard",
+          "ai claqué"
+        ],
+        [
+          "accursed",
+          "terrible, cursed",
+          "maudits"
+        ],
+        [
+          "frantic fervor",
+          "nervous intense energy",
+          "ferveur frénétique"
+        ],
+        [
+          "mixed up in",
+          "involved in",
+          "mêlé à"
+        ],
+        [
+          "no stomach for",
+          "no courage or appetite for",
+          "pas le cœur / courage pour"
+        ]
+      ],
+      "safetyRecap": "Dans une chute hilarante, le narrateur renonce à combattre l'« invasion » extraterrestre et conclut lui-même par une expression idiomatique : « I have absolutely no stomach for it » (Je n'ai absolument pas le cœur/l'estomac pour ça) !",
+      "cultureNote": "Admire le clin d'œil final de Philip K. Dick : après s'être moqué des expressions corporelles prises au sérieux, le narrateur en utilise une lui-même dans la toute dernière phrase (« no stomach for it ») !",
+      "cliffhanger": "Well done! Tu as lu une vraie nouvelle de science-fiction de Philip K. Dick en VO !"
+    }
+  ],
+  "cards": [
+    {
+      "word": "by accident",
+      "quote": "« It was quite by accident I discovered this incredible invasion… »",
+      "syn": "= by chance",
+      "fr": "par hasard"
+    },
+    {
+      "word": "paperback",
+      "quote": "« a paperback book left on a bus »",
+      "syn": "= soft-cover book",
+      "fr": "livre de poche"
+    },
+    {
+      "word": "startled",
+      "quote": "« I was startled by the sentence »",
+      "syn": "= suddenly surprised",
+      "fr": "surpris / stupéfait"
+    },
+    {
+      "word": "guts",
+      "quote": "« He had no guts! »",
+      "syn": "= courage (idiom)",
+      "fr": "cran / courage"
+    },
+    {
+      "word": "mixed up in",
+      "quote": "« I don't want to get mixed up in it. »",
+      "syn": "= involved in",
+      "fr": "mêlé à"
+    },
+    {
+      "word": "no stomach for",
+      "quote": "« I have absolutely no stomach for it. »",
+      "syn": "= no appetite / courage for",
+      "fr": "pas le cœur / courage pour"
+    }
+  ],
+  "cdiPicks": [
+    {
+      "title": "After Twenty Years",
+      "author": "O. Henry",
+      "level": "A2+/B1",
+      "why": "Déjà dans Read in VO : un autre twist mémorable avec vraie voix humaine LibriVox !"
+    },
+    {
+      "title": "The Open Window",
+      "author": "Saki",
+      "level": "B1+",
+      "why": "Déjà dans Read in VO : humour britannique et chute redoutable."
+    }
+  ]
+}
