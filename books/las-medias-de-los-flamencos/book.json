@@ -26,15 +26,15 @@
       "audioEnd": 219.16,
       "audioDuration": 200.12,
       "paragraphs": [
-        ".mw-parser-output .dropinitial{float:left;display:block;line-height:1;text-indent:0;margin:0 .1em 0 0;font-size:3em}.mw-parser-output .dropinitial-indent-fix{display:block}.mw-parser-output .skin-theme-clientpref-night .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}@media(prefers-color-scheme:dark){.mw-parser-output .skin-theme-clientpref-os .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}}ierta vez las víboras dieron un gran baile. Invitaron a las ranas y los sapos, a los flamencos, y a los yacarés y los pescados. Los pescados, como no caminan, no pudieron bailar; pero siendo el baile a la orilla del río, los pescados estaban asomados a la arena, y aplaudían con la cola.",
+        "@media(prefers-color-scheme:dark){}ierta vez las víboras dieron un gran baile. Invitaron a las ranas y los sapos, a los flamencos, y a los yacarés y los pescados. Los pescados, como no caminan, no pudieron bailar; pero siendo el baile a la orilla del río, los pescados estaban asomados a la arena, y aplaudían con la cola.",
         "Los yacarés, para adornarse bien, se habían puesto en el pescuezo un collar de bananas, y fumaban cigarros paraguayos. Los sapos se habían pegade escamas de pescado en todo el cuerpo, y caminaban meneándose, como si nadaran. Y cada vez que pasaban muy serios por la orilla del río, los pescados les gritaban haciéndoles burla.",
         "Las ranas se habían perfumado todo el cuerpo, y caminaban en dos pies. Además, cada una llevaba colgando como un farolito, una luciérnaga que se balanceaba.",
         "Pero las que estaban hermosísimas eran las víboras. Todas, sin excepción, estaban vestidas con traje de bailarina, del mismo color de cada víbora. Las víboras coloradas llevaban una pollerita de tul colorado; las verdes, una de tul verde; las amarillas, otra de tul amarillo; y las yararás, una pollerita de tul gris pintada con rayas de polvo de ladrillo y ceniza, porque así es el color de las yararás.",
-        "Y las más espléndidas de todas eran las víboras de coral, que estaban vestidas con larguísimas gasas rojas, blancas y negras, y bailaban como serpentinas. Cuando las víboras danzaban y daban vueltas apoyadas en la punta de la cola, todos los invitados aplaudían como locos.",
+        "Ylas más espléndidas de todas eran las víboras de coral, que estaban vestidas con larguísimas gasas rojas, blancas y negras, y bailaban como serpentinas. Cuando las víboras danzaban y daban vueltas apoyadas en la punta de la cola, todos los invitados aplaudían como locos.",
         "Sólo los flamencos, que entonces tenían las patas blancas, y tienen ahora como antes la nariz muy gruesa y torcida, sólo los flamencos estaban tristes, porque como tięnen muy poca inteligencia, no habían sabido cómo adornarse. Envidiaban el traje de todos, y sobre todo el de las víboras de coral. Cada vez que una víbora pasaba por delante de ellos, coqueteando y haciendo ondular las gasas de serpentina, los flamencos se morían de envidia.",
         "Un flamenco dijo entonces:",
         "—Yo sé lo que vamos a hacer. Vamos a ponernos medias coloradas, blancas y negras, y las víboras de coral se van a enamorar de nosotros.",
-        "Y levantando todos juntos el vuelo, cruzaron el río y fueron a golpear en un almacén del pueblo.",
+        "Ylevantando todos juntos el vuelo, cruzaron el río y fueron a golpear en un almacén del pueblo.",
         "—¡Tán-tán!— pegaron con las patas.",
         "—¿Quién es?— respondió el almacenero.",
         "—-Somos los flamencos. ¿Tiene medias coloradas, blancas y negras?",
@@ -46,7 +46,7 @@
       "syncedParagraphs": [
         [
           {
-            "text": ".mw-parser-output .dropinitial{float:left;display:block;line-height:1;text-indent:0;margin:0 .1em 0 0;font-size:3em}.mw-parser-output .dropinitial-indent-fix{display:block}.mw-parser-output .skin-theme-clientpref-night .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}@media(prefers-color-scheme:dark){.mw-parser-output .skin-theme-clientpref-os .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}}ierta vez las víboras dieron un gran baile.",
+            "text": "@media(prefers-color-scheme:dark){}ierta vez las víboras dieron un gran baile.",
             "start": 19.04,
             "end": 30.56
           },
@@ -73,7 +73,7 @@
             "end": 66.66
           },
           {
-            "text": "Y cada vez que pasaban muy serios por la orilla del río, los pescados les gritaban haciéndoles burla.",
+            "text": "Ycada vez que pasaban muy serios por la orilla del río, los pescados les gritaban haciéndoles burla.",
             "start": 67.36,
             "end": 73.98
           }
@@ -109,7 +109,7 @@
         ],
         [
           {
-            "text": "Y las más espléndidas de todas eran las víboras de coral, que estaban vestidas con larguísimas gasas rojas, blancas y negras, y bailaban como serpentinas.",
+            "text": "Ylas más espléndidas de todas eran las víboras de coral, que estaban vestidas con larguísimas gasas rojas, blancas y negras, y bailaban como serpentinas.",
             "start": 118.36,
             "end": 129.92
           },
@@ -157,7 +157,7 @@
         ],
         [
           {
-            "text": "Y levantando todos juntos el vuelo, cruzaron el río y fueron a golpear en un almacén del pueblo.",
+            "text": "Ylevantando todos juntos el vuelo, cruzaron el río y fueron a golpear en un almacén del pueblo.",
             "start": 184.26,
             "end": 190.54
           }
@@ -319,20 +319,20 @@
         "El almacenero contestó:",
         "—¡Cómo dice? Coloradas, blancas y negras? No hay medias así en ninguna parte. Ustedes están locos.—¿Quiénes son?",
         "—Somos los flamencos— respondieron ellos.",
-        "Y el hombre dijo:",
+        "Yel hombre dijo:",
         "—Entonces son con seguridad flamencos locos.",
         "Fueron entonces a otro almacén.",
         "—¡Tán - tán!— Tiene medias coloradas, blancas y negras?",
         "El almacenero gritó:",
         "—¿De qué color? ¿Coloradas, blancas y negras? Solamente a pájaros narigudos como ustedes se les ocurre pedir medias así. ¡Váyanse en seguida!",
-        "Y el hombre los echó con la escoba.",
+        "Yel hombre los echó con la escoba.",
         "Los flamencos recorrieron así todos los almacenes, y de todas partes los echaban por locos.",
         "Entonces un tatú que había ido a tomar agua al río, se quiso burlar de los flamencos y les dijo, haciéndoles un gran saludo:",
         "—¡Buenas noches, señores flamencos! Yo sé lo que ustedes buscan. No van a encontrar medias así en ningún almacén. Tal vez haya en Buenos Aires, pero tendrán que pedirlas por encomienda postal. Mi cuñada, la lechuza, tiene medias así. Pídanselas, y ella les va a dar las medias coloradas, blancas y negras.",
         "Los flamencos le dieron las gracias, y se fueron volando a la cueva de la lechuza. Y le dijeron:",
         "—¡Buenas noches, lechuza! Venimos a pedirte las medias coloradas, blancas y negras. Hoy es el gran baile de las víboras, y si nos ponenos esas medias, las víboras de coral se van a enamorar de nosotros.",
         "—-¡Con mucho gusto! — respondió la lechuza. — Esperen un segundo, y vuelvo enseguida.",
-        "Y echando a volar, dejó solos a los flamencos; y al rato volvió con las medias. Pero no eran medias, sino cueros de víboras de coral, lindísimos cueros recién sacados a las víboras que la lechuza había cazado."
+        "Yechando a volar, dejó solos a los flamencos; y al rato volvió con las medias. Pero no eran medias, sino cueros de víboras de coral, lindísimos cueros recién sacados a las víboras que la lechuza había cazado."
       ],
       "syncedParagraphs": [
         [
@@ -373,7 +373,7 @@
         ],
         [
           {
-            "text": "Y el hombre dijo:",
+            "text": "Yel hombre dijo:",
             "start": 233.72,
             "end": 234.6
           }
@@ -430,7 +430,7 @@
         ],
         [
           {
-            "text": "Y el hombre los echó con la escoba.",
+            "text": "Yel hombre los echó con la escoba.",
             "start": 259.74,
             "end": 261.76
           }
@@ -488,7 +488,7 @@
             "end": 307.5
           },
           {
-            "text": "Y le dijeron:",
+            "text": "Yle dijeron:",
             "start": 307.5,
             "end": 308.8
           }
@@ -529,7 +529,7 @@
         ],
         [
           {
-            "text": "Y echando a volar, dejó solos a los flamencos; y al rato volvió con las medias.",
+            "text": "Yechando a volar, dejó solos a los flamencos; y al rato volvió con las medias.",
             "start": 329.02,
             "end": 334.62
           },
@@ -636,7 +636,7 @@
         "Además, las víboras de coral estaban seguras de que los flamencos iban a morir, porque la mitad, por lo menos, de las víboras de coral que los habían mordido, eran venenosas.",
         "Pero los flamencos no murieron. Corrieron a echarse al agua, sintiendo un grandísimo dolor. Gritaban de dolor, y sus patas, que eran blancas, estaban entonces coloradas por el veneno de las víboras. Pasaron días y días, y siempre sentían terrible ardor en las patas, y las tenían siempre de color de sangre, porque estaban envenenadas.",
         "Hace de esto muchísimo tiempo. Y ahora todavía están los flamencos casi todo el día con sus patas coloradas metidas en el agua, tratando de calmar el ardor que sienten en ellas.",
-        "A veces se apartan de la orilla, y dan unos pasos por tierra, para ver cómo se hallan. Pero los dolores del veneno vuelven en seguida, y corren a meterse en el agua. A veces el ardor que sienten es tan grande, que encogen una pata y quedan así horas enteras, porque no pueden estirarla.",
+        "Aveces se apartan de la orilla, y dan unos pasos por tierra, para ver cómo se hallan. Pero los dolores del veneno vuelven en seguida, y corren a meterse en el agua. A veces el ardor que sienten es tan grande, que encogen una pata y quedan así horas enteras, porque no pueden estirarla.",
         "Esta es la historia de los flamencos, que antes tenían las patas blancas y ahora las tienen coloradas. Todos los pescados saben por qué es, y se burlan de ellos. Pero los flamencos, mientras se curan en el agua, no piden ocasión de vengarse, comiéndose a cuanto pescadito se acerca demasiado a burlarse de ellos."
       ],
       "syncedParagraphs": [
@@ -659,7 +659,7 @@
             "end": 382.24
           },
           {
-            "text": "Y muy contentos se fueron volando al baile.",
+            "text": "Ymuy contentos se fueron volando al baile.",
             "start": 382.62,
             "end": 385.24
           }
@@ -724,7 +724,7 @@
             "end": 469.88
           },
           {
-            "text": "Y vieron qué eran aquellas medias, y lanzaron un silbido que se oyó desde la otra orilla del Paraná.",
+            "text": "Yvieron qué eran aquellas medias, y lanzaron un silbido que se oyó desde la otra orilla del Paraná.",
             "start": 470.18,
             "end": 476.78
           }
@@ -821,14 +821,14 @@
             "end": 582.78
           },
           {
-            "text": "Y ahora todavía están los flamencos casi todo el día con sus patas coloradas metidas en el agua, tratando de calmar el ardor que sienten en ellas.",
+            "text": "Yahora todavía están los flamencos casi todo el día con sus patas coloradas metidas en el agua, tratando de calmar el ardor que sienten en ellas.",
             "start": 582.78,
             "end": 592.52
           }
         ],
         [
           {
-            "text": "A veces se apartan de la orilla, y dan unos pasos por tierra, para ver cómo se hallan.",
+            "text": "Aveces se apartan de la orilla, y dan unos pasos por tierra, para ver cómo se hallan.",
             "start": 593.66,
             "end": 599.48
           },
@@ -838,7 +838,7 @@
             "end": 604.6
           },
           {
-            "text": "A veces el ardor que sienten es tan grande, que encogen una pata y quedan así horas enteras, porque no pueden estirarla.",
+            "text": "Aveces el ardor que sienten es tan grande, que encogen una pata y quedan así horas enteras, porque no pueden estirarla.",
             "start": 605.72,
             "end": 614.1
           }

@@ -26,7 +26,7 @@
       "audioEnd": 209.46,
       "audioDuration": 192.86,
       "paragraphs": [
-        ".mw-parser-output .dropinitial{float:left;display:block;line-height:1;text-indent:0;margin:0 .1em 0 0;font-size:3em}.mw-parser-output .dropinitial-indent-fix{display:block}.mw-parser-output .skin-theme-clientpref-night .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}@media(prefers-color-scheme:dark){.mw-parser-output .skin-theme-clientpref-os .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}}abía una vez un hombre que vivía en Buenos Aires, y estaba muy contento porque era un hombre sano y trabajador. Pero un día se enfermó, y los médicos le dijeron que solamente yéndose al campo podría curarse. El no quería ir, porque tenía hermanos chicos a quienes daba de comer; y se enfermaba cada día más. Hasta que un amigo suyo, que era director del Zoológico, le dijo un día:",
+        "@media(prefers-color-scheme:dark){}abía una vez un hombre que vivía en Buenos Aires, y estaba muy contento porque era un hombre sano y trabajador. Pero un día se enfermó, y los médicos le dijeron que solamente yéndose al campo podría curarse. El no quería ir, porque tenía hermanos chicos a quienes daba de comer; y se enfermaba cada día más. Hasta que un amigo suyo, que era director del Zoológico, le dijo un día:",
         "—Usted es amigo mío, y es un hombre bueno y trabajador. Por eso quiero que se vaya a vivir al monte, a hacer mucho ejercicio al aire libre para curarse. Y como usted tiene mucha puntería con la escopeta, cace bichos del monte para traerme los cueros, y yo le daré plata adelantada para que sus hermanitos puedan comer bien.",
         "El hombre enfermo aceptó, y se fué a vivir al monte, lejos, más lejos que Misiones todavía. Hacía allá mucho calor, y eso le hacía bien.",
         "Vivía solo en el bosque, y él mismo se cocinaba. Comía pájaros y bichos del monte, que cazaba con la escopeta, y después comía frutas. Dormía bajo los árboles, y cuando hacía mal tiempo construía en cinco minutos una ramada con hojas de palmera, y allí pasaba sentado y fumando, muy contento en medio del bosque que bramaba con el viento y la lluvia.",
@@ -34,14 +34,14 @@
         "El hombre tenía otra vez buen color, estaba fuerte y tenía apetito. Precisamente un día que tenía mucha hambre, porque hacía dos días que no cazaba nada, vió a la orilla de una gran laguna un tigre enorme que quería comer a una tortuga, y la ponía parada de canto para meter dentro una pata y sacar la carne con las uñas. Al ver al hombre, el tigre lanzó un rugido espantoso y se lanzó de un salto sobre él. Pero el cazador, que tenía una gran puntería, le apuntó entre los dos ojos, y le rompió la cabeza. Después le sacó el cuero, tan grande que él solo podía servir de alfombra para un cuarto.",
         "—Ahora —se dijo el hombre,— voy a comer tortuga, que es una carne muy rica.",
         "Pero cuando se acercó a la tortuga, vió que estaba ya herida, y tenía la cabeza casi separada del cuello, y la cabeza colgaba casi de dos o tres hilos de carne.",
-        "A pesar del hambre que sentía, el hombre tuvo lástima de la pobre tortuga, y la llevó arrastrando con una soga hasta su ramada y le vendó la cabeza con tiras de género que sacó de su camisa, porque no tenía más que una sola camisa, y no tenía trapos. La había llevado arrastrando porque la tortuga era inmensa, tan alta como una silla, y pesaba como un hombre.",
+        "Apesar del hambre que sentía, el hombre tuvo lástima de la pobre tortuga, y la llevó arrastrando con una soga hasta su ramada y le vendó la cabeza con tiras de género que sacó de su camisa, porque no tenía más que una sola camisa, y no tenía trapos. La había llevado arrastrando porque la tortuga era inmensa, tan alta como una silla, y pesaba como un hombre.",
         "La tortuga quedó arrimada a un rincón, y allí pasó días y días sin moverse.",
         "El hombre la curaba todos los días, y después le daba golpecitos con la mano sobre el lomo."
       ],
       "syncedParagraphs": [
         [
           {
-            "text": ".mw-parser-output .dropinitial{float:left;display:block;line-height:1;text-indent:0;margin:0 .1em 0 0;font-size:3em}.mw-parser-output .dropinitial-indent-fix{display:block}.mw-parser-output .skin-theme-clientpref-night .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}@media(prefers-color-scheme:dark){.mw-parser-output .skin-theme-clientpref-os .wst-drop-initial-night-mode-invert{filter:invert(1)hue-rotate(180deg)}}abía una vez un hombre que vivía en Buenos Aires, y estaba muy contento porque era un hombre sano y trabajador.",
+            "text": "@media(prefers-color-scheme:dark){}abía una vez un hombre que vivía en Buenos Aires, y estaba muy contento porque era un hombre sano y trabajador.",
             "start": 16.6,
             "end": 23.48
           },
@@ -73,7 +73,7 @@
             "end": 51.0
           },
           {
-            "text": "Y como usted tiene mucha puntería con la escopeta, cace bichos del monte para traerme los cueros, y yo le daré plata adelantada para que sus hermanitos puedan comer bien.",
+            "text": "Ycomo usted tiene mucha puntería con la escopeta, cace bichos del monte para traerme los cueros, y yo le daré plata adelantada para que sus hermanitos puedan comer bien.",
             "start": 51.0,
             "end": 60.68
           }
@@ -162,7 +162,7 @@
         ],
         [
           {
-            "text": "A pesar del hambre que sentía, el hombre tuvo lástima de la pobre tortuga, y la llevó arrastrando con una soga hasta su ramada y le vendó la cabeza con tiras de género que sacó de su camisa, porque no tenía más que una sola camisa, y no tenía trapos.",
+            "text": "Apesar del hambre que sentía, el hombre tuvo lástima de la pobre tortuga, y la llevó arrastrando con una soga hasta su ramada y le vendó la cabeza con tiras de género que sacó de su camisa, porque no tenía más que una sola camisa, y no tenía trapos.",
             "start": 171.22,
             "end": 186.82
           },
@@ -289,14 +289,14 @@
         "La tortuga sanó por fin. Pero entonces fué el hombre quien se enfermó. Tuvo fiebre, y le dolía todo el cuerpo.",
         "Después no pudo levantarse más. La fiebre aumentaba siempre, y la garganta le quemaba de tanta sed. El hombre comprendió entonces que estaba gravemente enfermó, y habló en voz alta, aunque estaba solo, porque tenía mucha fiebre.",
         "—Voy a morir —dijo el hombre.— Estoy solo, ya no puedo levantarme más, y no tengo quien me dé agua, siquiera. Voy a morir aquí de hambre y de sed.",
-        "Y al poco rato la fiebre subió más aún, y perdió el conocimiento.",
+        "Yal poco rato la fiebre subió más aún, y perdió el conocimiento.",
         "Pero la tortuga lo había oído, y entendió lo que el cazador decía. Y ella pensó entonces:",
         "—El hombre no me comió la otra vez, aunque tenía mucha hambre, y me curó. Yo lo voy a curar a él ahora.",
         "Fué entonces a la laguna, buscó una cáscara de tortuga chiquita, y después de limpiarla bien con arena y ceniza la llenó de agua y le dió de beber al hombre, que estaba tendido sobre su manta y se moría de sed. Se puso a buscar en seguida raíces ricas y yuyitos tiernos, que le llevó al hombre para que comiera. El hombre comía sin darse cuenta de quién le daba la comida, porque tenía delirio con la fiebre y no conocía a nadie.",
         "Todas las mañanas, la tortuga recorría el monte buscando raíces cada vez más ricas para darle al hombre, y sentía no poder subirse a los árboles para llevarle frutas.",
         "El cazador comió así días y días sin saber quién le daba la comida, y un día recobró el conocimiento. Miró a todos lados, y vió que estaba solo, pues allí no había más que él y la tortuga, que era un animal. Y dijo otra vez en voz alta:",
         "—Estoy solo en el bosque, la fiebre va a volver de nuevo, y voy a morir aquí, porque solamente en Buenos Aires hay remedios para curarme. Pero nunca podré ir, y voy a morir aquí.",
-        "Y como él lo había dicho, la fiebre volvió esa tarde, más fuerte que antes, y perdió de nuevo el conocimiento."
+        "Ycomo él lo había dicho, la fiebre volvió esa tarde, más fuerte que antes, y perdió de nuevo el conocimiento."
       ],
       "syncedParagraphs": [
         [
@@ -347,7 +347,7 @@
         ],
         [
           {
-            "text": "Y al poco rato la fiebre subió más aún, y perdió el conocimiento.",
+            "text": "Yal poco rato la fiebre subió más aún, y perdió el conocimiento.",
             "start": 247.54,
             "end": 252.72
           }
@@ -359,7 +359,7 @@
             "end": 258.38
           },
           {
-            "text": "Y ella pensó entonces:",
+            "text": "Yella pensó entonces:",
             "start": 258.38,
             "end": 260.4
           }
@@ -412,7 +412,7 @@
             "end": 324.6
           },
           {
-            "text": "Y dijo otra vez en voz alta:",
+            "text": "Ydijo otra vez en voz alta:",
             "start": 324.6,
             "end": 326.86
           }
@@ -431,7 +431,7 @@
         ],
         [
           {
-            "text": "Y como él lo había dicho, la fiebre volvió esa tarde, más fuerte que antes, y perdió de nuevo el conocimiento.",
+            "text": "Ycomo él lo había dicho, la fiebre volvió esa tarde, más fuerte que antes, y perdió de nuevo el conocimiento.",
             "start": 339.22,
             "end": 341.14
           }
@@ -520,13 +520,13 @@
         "Dicho esto, cortó enredaderas finas y fuertes, que son como piolas, acostó con mucho cuidado al hombre encima de su lomo, y lo sujetó bien con las enredaderas para que no se cayese. Hizo muchas pruebas para acomodar bien la escopeta, los cueros y el mate con víboras, y al fin consiguió lo que quería, sin molestar al cazador, y emprendió entonces el viaje.",
         "La tortuga, cargada así, caminó, caminó y caminó de día y de noche. Atravesó montes, campos, cruzó a nado ríos de una legua de ancho, y atravesó pantanos en que quedaba casi enterrada, siempre con el hombre moribundo encima. Después de ocho o diez horas de caminar se detenía, deshacía los nudos, y acostaba al hombre con mucho cuidado, en un lugar donde hubiera pasto bien seco.",
         "Iba entonces a buscar agua y raíces tiernas, y le daba al hombre enfermo. Ella comía también, aunque estaba tan cansada que prefería dormir.",
-        "A veces tenía que caminar al sol; y como era verano, el cazador tenía tanta fiebre que deliraba y se moría de sed. Gritaba: ¡agua! ¡agua!, a cada rato. Y cada vez la tortuga tenía que darle de beber.",
+        "Aveces tenía que caminar al sol; y como era verano, el cazador tenía tanta fiebre que deliraba y se moría de sed. Gritaba: ¡agua! ¡agua!, a cada rato. Y cada vez la tortuga tenía que darle de beber.",
         "Así anduvo días y días, semana tras semana. Cada vez estaban más cerca de Buenos Aires, pero también cada día la tortuga se iba debilitando, cada día tenía menos fuerzas, aunque ella no se quejaba. A veces quedaba tendida, completamente sin fuerzas, y el hombre recobraba a medias el conocimiento. Y decía, en voz alta:",
         "—Voy a morir, estoy cada vez más enfermo, y sólo en Buenos Aires me podría curar. Pero voy a morir aquí, solo en el monte.",
         "El creía que estaba siempre en la ramada, por que no se daba cuenta de nada. La tortuga se levantaba entonces, y emprendía de nuevo el camino.",
         "Pero llegó un día, un atardecer, en que la pobre tortuga no pudo más. Había llegado al límite de sus fuerzas, y no podía más. No había comido desde hacía una semana para llegar más pronto. No tenía más fuerza para nada.",
         "Cuando cayó del todo la noche, vió una luz lejana en el horizonte, un resplandor que iluminaba el cielo, y no supo qué era. Se sentía cada vez más débil, y cerró entonces los ojos para morir junto con el cazador, pensando con tristeza que no había podido salvar al hombre que había sido bueno con ella.",
-        "Y sin embargo, estaba ya en Buenos Aires, y ella no lo sabía. Aquella luz que veía en el cielo era el resplandor de la ciudad, e iba a morir cuando estaba ya al fin de su heroico viaje."
+        "Ysin embargo, estaba ya en Buenos Aires, y ella no lo sabía. Aquella luz que veía en el cielo era el resplandor de la ciudad, e iba a morir cuando estaba ya al fin de su heroico viaje."
       ],
       "syncedParagraphs": [
         [
@@ -586,7 +586,7 @@
         ],
         [
           {
-            "text": "A veces tenía que caminar al sol; y como era verano, el cazador tenía tanta fiebre que deliraba y se moría de sed.",
+            "text": "Aveces tenía que caminar al sol; y como era verano, el cazador tenía tanta fiebre que deliraba y se moría de sed.",
             "start": 421.16,
             "end": 428.46
           },
@@ -601,7 +601,7 @@
             "end": 432.96
           },
           {
-            "text": "Y cada vez la tortuga tenía que darle de beber.",
+            "text": "Ycada vez la tortuga tenía que darle de beber.",
             "start": 432.96,
             "end": 436.32
           }
@@ -618,12 +618,12 @@
             "end": 454.78
           },
           {
-            "text": "A veces quedaba tendida, completamente sin fuerzas, y el hombre recobraba a medias el conocimiento.",
+            "text": "Aveces quedaba tendida, completamente sin fuerzas, y el hombre recobraba a medias el conocimiento.",
             "start": 454.78,
             "end": 463.5
           },
           {
-            "text": "Y decía, en voz alta:",
+            "text": "Ydecía, en voz alta:",
             "start": 463.5,
             "end": 465.18
           }
@@ -688,7 +688,7 @@
         ],
         [
           {
-            "text": "Y sin embargo, estaba ya en Buenos Aires, y ella no lo sabía.",
+            "text": "Ysin embargo, estaba ya en Buenos Aires, y ella no lo sabía.",
             "start": 526.84,
             "end": 531.9
           },
@@ -758,9 +758,9 @@
         "—Voy... voy... quería ir a Buenos Aires —respondió la pobre tortuga en una voz tan baja que apenas se oía.— Pero vamos a morir aquí, porque nunca llegaré...",
         "—¡Ah, zonza, zonza! —dijo riendo el ratoncito.— ¡Nunca vi una tortuga más zonza! ¡Si ya has llegado a Buenos Aires! Esa luz que ves allá, es Buenos Aires.",
         "Al oir esto, la tortuga se sintió con una fuerza inmensa porque aún tenía tiempo de salvar al cazador, y emprendió la marcha.",
-        "Y cuando era de madrugada todavía, el director del Jardín Zoológico vió llegar a una tortuga embarrada y sumamente flaca, que traía acostado en su lomo y atado con enredaderas, para que no se cayera, a un hombre que se estaba muriendo. El director reconoció a su amigo, y él mismo fué corriendo a buscar remedios, con los que el cazador se curó en seguida.",
+        "Ycuando era de madrugada todavía, el director del Jardín Zoológico vió llegar a una tortuga embarrada y sumamente flaca, que traía acostado en su lomo y atado con enredaderas, para que no se cayera, a un hombre que se estaba muriendo. El director reconoció a su amigo, y él mismo fué corriendo a buscar remedios, con los que el cazador se curó en seguida.",
         "Cuando el cazador supo cómo lo había salvado la tortuga, cómo había hecho un viaje de trescientas leguas para que tomara remedios, no quiso separarse más de ella. Y como él no podía tenerla en su casa, que era muy chica, el director del Zoológico se comprometió a tenerla en el jardín, y a cuidarla como si fuera su propia hija.",
-        "Y así pasó. La tortuga, feliz y contenta con el cariño que le tienen, pasea por todo el jardín, y es la misma gran tortuga que vemos todos los días comiendo el pastito alrededor de las jaulas de los monos.",
+        "Yasí pasó. La tortuga, feliz y contenta con el cariño que le tienen, pasea por todo el jardín, y es la misma gran tortuga que vemos todos los días comiendo el pastito alrededor de las jaulas de los monos.",
         "El cazador la va a ver todas las tardes y ella conoce de lejos a su amigo, por los pasos. Pasan un par de horas juntos, y ella no quiere nunca que él se vaya sin que le dé antes una palmadita de cariño en el lomo."
       ],
       "syncedParagraphs": [
@@ -850,7 +850,7 @@
         ],
         [
           {
-            "text": "Y cuando era de madrugada todavía, el director del Jardín Zoológico vió llegar a una tortuga embarrada y sumamente flaca, que traía acostado en su lomo y atado con enredaderas, para que no se cayera, a un hombre que se estaba muriendo.",
+            "text": "Ycuando era de madrugada todavía, el director del Jardín Zoológico vió llegar a una tortuga embarrada y sumamente flaca, que traía acostado en su lomo y atado con enredaderas, para que no se cayera, a un hombre que se estaba muriendo.",
             "start": 610.5,
             "end": 628.76
           },
@@ -867,14 +867,14 @@
             "end": 647.98
           },
           {
-            "text": "Y como él no podía tenerla en su casa, que era muy chica, el director del Zoológico se comprometió a tenerla en el jardín, y a cuidarla como si fuera su propia hija.",
+            "text": "Ycomo él no podía tenerla en su casa, que era muy chica, el director del Zoológico se comprometió a tenerla en el jardín, y a cuidarla como si fuera su propia hija.",
             "start": 647.98,
             "end": 658.8
           }
         ],
         [
           {
-            "text": "Y así pasó.",
+            "text": "Yasí pasó.",
             "start": 659.64,
             "end": 660.58
           },
